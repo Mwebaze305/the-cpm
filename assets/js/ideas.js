@@ -18,8 +18,104 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-11-28",
+  updated: "2026-11-29",
   items: [
+    {
+      id: "sudan-talks-host",
+      date: "2026-11-27",
+      for: ["aaron", "ohn"],
+      focus: "peace",
+      photo: "au-addis",
+      dispatch: "sudan-ethiopia-talks",
+      title: "Who hosts the talks? Sudan's conditions for a mediator",
+      story: "Sudan's government has rejected an offer by Ethiopia's prime minister, Abiy Ahmed, to host and facilitate an inclusive dialogue among Sudan's military, political and civilian parties, Radio Dabanga reported on 25 November. In a statement carried by the Sudan News Agency, it said Ethiopia lacked the neutrality needed to host talks, citing allegations that Ethiopia supported the RSF and that drones had been launched from its territory, and urged the African Union to exclude Ethiopia from any arrangements to host or facilitate them, Asharq Al-Awsat and The New Arab reported. It called for an independent investigation and said Sudanese must agree on the venue, agenda and facilitator themselves. Ethiopia denies the allegations, Radio Dabanga reported. Abiy said the dialogue would aim to end the war, launch a political process and agree on a broadly accepted national unity government, and recalled Ethiopia's role in bringing Sudan's military and civilian leaders together in 2019; his statement gave no start date or ceasefire mechanism, Asharq Al-Awsat reported. The RSF-aligned Tasis alliance and the civilian coalition Sumoud welcomed the offer.",
+      why: "Who may host and facilitate talks, and who decides, is a question of intergovernmental relations and mediation through the African Union, in a war whose fighting has reached Sudan's border with Ethiopia.",
+      angles: [
+        "Set out the conditions Sudan's government named for a host, and what each would mean in practice for any mediator.",
+        "Map the platforms for talks on Sudan's war and who has taken part in each, without judging which is right.",
+        "What has helped mediation go forward when a neighbouring government was accused of backing one side, in the Great Lakes or in ASEAN's approach to Myanmar, and could it help in Sudan?"
+      ],
+      titles: [
+        "A Table Without a Host: Sudan's Conditions for Talks",
+        "Neutral Ground: Who Can Mediate Sudan's War?",
+        "Venue, Agenda, Facilitator: The Three Questions Before Any Sudan Talks"
+      ],
+      outline: [
+        "What Ethiopia offered and what Sudan replied",
+        "The conditions for a host",
+        "The platforms for talks so far",
+        "What mediation elsewhere shows",
+        "What should be done"
+      ],
+      sources: [
+        { name: "The New Arab (SUNA)", date: "2026-11-27", url: "https://www.newarab.com/news/sudan-rules-out-ethiopia-host-national-dialogue" },
+        { name: "Asharq Al-Awsat (SUNA)", date: "2026-11-26", url: "https://english.aawsat.com/arab-world/5345876-khartoum-rejects-addis-ababa%E2%80%99s-initiative-end-sudan%E2%80%99s-war" },
+        { name: "Radio Dabanga", date: "2026-11-25", url: "https://www.dabangasudan.org/en/all-news/article/sudan-rejects-ethiopias-initiative-to-host-peace-talks" }
+      ]
+    },
+    {
+      id: "uganda-self-reliance",
+      date: "2026-11-18",
+      for: ["albert", "yidnekachew"],
+      focus: "health",
+      photo: "bidibidi",
+      dispatch: "uganda-refugee-funding",
+      title: "From food rations to a living: Uganda's refugees as aid falls",
+      story: "Uganda's Minister for Relief, Disaster Preparedness and Refugees, Sam Engola, urged humanitarian agencies on 18 November to move from mainly emergency food aid towards helping refugees earn a living, through commercial farming, formal jobs and vocational training, Nile Post reported. He said emergency aid is still needed for the most vulnerable, and that refugees who earn an income could also support host communities. He spoke at a Finn Church Aid relief distribution in Nakivale settlement in Isingiro district, which hosts more than 288,000 people. At the launch of the UK–Uganda RESET programme, reported by Nile Post on 17 November, Engola said the withdrawal of US aid had already affected refugee support and that rising fuel prices and a stronger US dollar were raising costs. Phil Elks of the British High Commission said global humanitarian funding had fallen by about 30 per cent from a peak of about $45 billion in 2022. Uganda hosts about 2.035 million refugees, Nile Post reported.",
+      why: "How refugees move from rations to income, and what that means for household welfare and for host communities, is a question for migration and development economics in a country hosting refugees for years as aid shrinks.",
+      angles: [
+        "What self-reliance looks like for a household in Nakivale: farming, jobs, training, and what still stands in the way.",
+        "Who gains when refugees earn: what the minister said about host communities and local taxes, and what evidence exists.",
+        "What has helped refugees and migrant workers earn a living alongside host communities in Thailand, and could it work in Uganda's settlements?"
+      ],
+      titles: [
+        "After the Ration Card: Earning a Living in Nakivale",
+        "Thirty Per Cent Less: Uganda's Refugee Response Looks for New Money",
+        "A Plot, a Job, a Trade: What Self-Reliance Asks of Uganda's Partners"
+      ],
+      outline: [
+        "What the minister asked for",
+        "Life in Nakivale as aid falls",
+        "What self-reliance needs",
+        "Lessons from Southeast Asia",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Nile Post", date: "2026-11-18", url: "https://nilepost.co.ug/news/388648/engola-urges-shift-from-refugee-relief-aid-to-economic-self-reliance" },
+        { name: "Nile Post", date: "2026-11-17", url: "https://nilepost.co.ug/news/388289/ugandas-refugee-response-faces-funding-crisis-as-global-aid-declines" }
+      ]
+    },
+    {
+      id: "uganda-reset-structures",
+      date: "2026-11-17",
+      for: ["badri", "albert"],
+      focus: "health",
+      photo: "bidibidi",
+      dispatch: "uganda-refugee-funding",
+      title: "National, not parallel: running Uganda's refugee response with less money",
+      story: "At the launch of the five-year UK–Uganda Refugee Support, Empowerment and Transformation (RESET) programme, reported by Nile Post on 17 November, Uganda's refugee minister, Sam Engola, said the government wants the programme to strengthen existing national structures rather than create parallel ones. He said the withdrawal of US aid had already affected refugee support, cited a £24 million commitment from the British government and $1 million from China, and said Uganda is preparing to open its 14th settlement, with new arrivals from Sudan, DR Congo, Ethiopia and Burundi. Phil Elks of the British High Commission said aid may not return to earlier levels, urged Uganda to diversify funding through development finance, private investment and philanthropy, and pointed to the World Bank's Window for Host Communities and Refugees, a $2.4 billion global envelope. He also called for better evidence of which programmes work, better data and cash transfers.",
+      why: "Who runs a refugee response, and through which public institutions, is a question of public administration and governance, and it matters more as outside funding falls.",
+      angles: [
+        "What 'national structures rather than parallel ones' means for how refugee services are planned, staffed and paid for.",
+        "The funding options named at the launch, from development finance to the World Bank window, and what each asks of government.",
+        "What has worked to bring refugee services into national systems in Thailand or elsewhere in Southeast Asia, and could Uganda adopt it?"
+      ],
+      titles: [
+        "One System, Not Two: Uganda's Refugee Response After US Aid",
+        "The Fourteenth Settlement: Planning for New Arrivals With Less Money",
+        "Data, Cash and Evidence: What RESET Asks of Uganda's Institutions"
+      ],
+      outline: [
+        "What RESET is",
+        "National and parallel structures",
+        "Paying for hosting",
+        "Lessons from Southeast Asia",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Nile Post", date: "2026-11-17", url: "https://nilepost.co.ug/news/388289/ugandas-refugee-response-faces-funding-crisis-as-global-aid-declines" }
+      ]
+    },
     {
       id: "nile-two-texts",
       date: "2026-11-24",
@@ -243,37 +339,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "busia-simple-papers",
-      date: "2026-11-17",
-      for: ["yidnekachew", "badri"],
-      focus: "trade",
-      photo: "mombasa-port",
-      dispatch: "busia-str",
-      title: "Simpler papers for small traders: the Simplified Trade Regime at Busia",
-      story: "COMESA, the EAC and SADC began a two-day workshop on 16 November at the Busia One Stop Border Post between Kenya and Uganda on the Tripartite Simplified Trade Regime, which offers small traders a Simplified Certificate of Origin and a Simplified Customs Declaration, SADC reported. Government representatives, border agencies, trade information desk officers, cross-border traders' associations, joint border committees and small-scale traders covered eligibility, product lists, consignment thresholds, rules of origin and customs procedures, and discussed standard operating procedures for trade information desks. The project is funded by the Alliance for a Green Revolution in Africa (AGRA) and supports the regime along the Northern and Nacala trade corridors. SADC says the Tripartite region has 29 member states and more than 800 million people, that trade within it remains below its potential, and that the initiative places particular emphasis on women and young people, who account for a significant share of small-scale cross-border traders.",
-      why: "Small traders are where regional integration meets household income: simpler customs rules can lower the cost of trading across a border, and how they are run is a question for development economics and for public administration at the border.",
-      angles: [
-        "From rules to practice: how a small trader at Busia uses the simplified certificate and declaration, and where the process still slows down.",
-        "Who runs it: the role of trade information desks, joint border committees and traders' associations, and how they are funded.",
-        "What has made simplified trade rules work for small traders at other borders, in East Africa or at Southeast Asian crossings such as Mae Sot, and could Busia adopt it?"
-      ],
-      titles: [
-        "One Page Instead of Ten: Simpler Customs for Busia's Small Traders",
-        "Below Its Potential: What Small Traders Need From the Tripartite Region",
-        "The Desk at the Border: Trade Information Officers and Small Traders"
-      ],
-      outline: [
-        "What the Simplified Trade Regime offers",
-        "Who trades small at Busia",
-        "Where the rules meet practice",
-        "Lessons from other borders",
-        "What should be done"
-      ],
-      sources: [
-        { name: "SADC (via allAfrica)", date: "2026-11-17", url: "https://allafrica.com/stories/202611170226.html" }
-      ]
-    },
-    {
       id: "ebola-vaccine-trials",
       date: "2026-11-19",
       for: ["pavious", "dominick"],
@@ -400,67 +465,6 @@ window.CPM_IDEAS = {
       sources: [
         { name: "UN News (WHO)", date: "2026-11-17", url: "https://news.un.org/en/story/2026/11/1168827" },
         { name: "Al Jazeera (Reuters, Africa CDC)", date: "2026-11-15", url: "https://www.aljazeera.com/news/2026/11/15/africa-cdc-says-ebola-outbreak-in-dr-congo-still-not-under-control" }
-      ]
-    },
-    {
-      id: "child-labour-refugees-ethiopia",
-      date: "2026-11-16",
-      for: ["pavious"],
-      focus: "health",
-      photo: "au-addis",
-      dispatch: "ethiopia-refugee-children",
-      title: "In the fields and the mines: the health of refugee children at work in Ethiopia",
-      story: "A study by UNHCR and Oxford University, reported by UN News on 16 November, finds that children are 52 per cent of Ethiopia's 1.1 million refugees and that 31,000 children are separated from their parents or guardians. In 2025 UNHCR's Ethiopia operation was less than one-third funded and only 18 per cent of planned child protection needs were covered. Funding shortfalls affected 57 primary schools serving some 110,000 refugee children, and field observations point to more child labour, including in farming and informal mining.",
-      why: "Work in farming and informal mining exposes children to health risks, which makes child labour in refugee settings a question of occupational health and disease prevention as well as of protection and hosting as aid shrinks.",
-      angles: [
-        "What health risks children face in farming and informal mining, using what health and labour agencies have published.",
-        "How school funding gaps and child labour are linked in refugee households, and what the field observations show.",
-        "What has kept refugee children out of hazardous work elsewhere, for example in Uganda's settlements or on the Thai–Myanmar border, that could work in Ethiopia?"
-      ],
-      titles: [
-        "Too Young for the Mine",
-        "When the School Closes, the Work Begins",
-        "The Health Cost of Aid Cuts for Refugee Children"
-      ],
-      outline: [
-        "What the UNHCR study found",
-        "The work children are doing and its health risks",
-        "Why aid cuts push children into work",
-        "What should be done"
-      ],
-      sources: [
-        { name: "UN News (UNHCR)", date: "2026-11-16", url: "https://news.un.org/en/story/2026/11/1168811" }
-      ]
-    },
-    {
-      id: "refugee-children-ethiopia",
-      date: "2026-11-16",
-      for: ["albert", "yidnekachew"],
-      focus: "health",
-      photo: "au-addis",
-      dispatch: "ethiopia-refugee-children",
-      title: "Fewer hands to find a family: refugee children in Ethiopia as aid falls",
-      story: "A study by UNHCR and Oxford University, reported by UN News on 16 November, finds that children are 52 per cent of Ethiopia's 1.1 million refugees, who come mostly from South Sudan, Somalia, Eritrea and Sudan, and that 31,000 children are separated from their parents or guardians. In 2025 UNHCR's Ethiopia operation was less than one-third funded and only 18 per cent of planned child protection needs were covered. Children supported with family tracing and reunification fell from 4,071 in 2024 to 1,887 in 2025, and alternative care for unaccompanied children fell by around half. Funding shortfalls affected 57 primary schools serving some 110,000 refugee children, and field observations point to more child labour, including in farming and informal mining.",
-      why: "How refugee households cope when protection, schooling and care shrink is a question of humanitarian support and of welfare, and it sits at the heart of the border health and displacement focus area: hosting people for years as aid falls.",
-      angles: [
-        "What happens to separated children when family tracing support halves: who looks after them, and for how long.",
-        "How school funding gaps and child labour are linked in refugee households, and what the field observations show.",
-        "What has kept refugee children in school and out of work elsewhere, for example in Uganda's settlements or on the Thai–Myanmar border, that could work in Ethiopia?"
-      ],
-      titles: [
-        "31,000 Children Waiting to Be Found",
-        "From Classroom to Mine: What Aid Cuts Mean for Refugee Children in Ethiopia",
-        "Half the Tracing, Half the Care"
-      ],
-      outline: [
-        "What the study found",
-        "Separated children and the care gap",
-        "Schools, work and household budgets",
-        "What has worked elsewhere",
-        "What should be done"
-      ],
-      sources: [
-        { name: "UN News (UNHCR)", date: "2026-11-16", url: "https://news.un.org/en/story/2026/11/1168811" }
       ]
     },
     {

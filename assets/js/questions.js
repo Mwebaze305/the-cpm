@@ -13,22 +13,30 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-11-28",
+  updated: "2026-11-29",
   items: {
+    "sudan-ethiopia-talks": {
+      dept: "gov", focus: "peace", contested: true,
+      questions: [
+        "Sudan's government set conditions for any host of talks: neutrality, respect for Sudan's sovereignty, and a venue, agenda and facilitator agreed by Sudanese. Which platforms for talks on Sudan's war exist, and who has taken part in each?",
+        "Khartoum urged the African Union to exclude Ethiopia from any arrangements to host or facilitate talks. What role does the AU have in choosing hosts and facilitators for such talks, and how has it made those choices before?",
+        "What has helped mediation go forward when a neighbouring government was accused of backing one side, in the Great Lakes or in ASEAN's approach to Myanmar, and could any of it apply to Sudan?"
+      ]
+    },
+    "uganda-refugee-funding": {
+      dept: "gov", focus: "health",
+      questions: [
+        "Uganda's refugee minister called for investment in commercial farming, formal jobs and vocational training for refugees. Which self-reliance programmes already run in Nakivale, and what do they report about refugees' incomes?",
+        "What will the five-year UK–Uganda RESET programme fund, and how will it strengthen national structures rather than create parallel ones, as the government asked?",
+        "What has helped refugees earn a living alongside host communities in Thailand or elsewhere in Southeast Asia, and could it work in Uganda's settlements?"
+      ]
+    },
     "icj-rohingya": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
         "The court ordered Myanmar to pay restitution and compensation, to investigate and, if warranted, prosecute those suspected of involvement, and to enable displaced Rohingya to return. What happens next in the case, and how can the court follow whether its orders are carried out?",
         "What would safe, voluntary return need for Rohingya refugees in camps near Cox's Bazar, and who would have to agree to it?",
         "What has helped people displaced for years return home or settle safely elsewhere, in the Great Lakes or Southeast Asia, and could any of it apply to the Rohingya?"
-      ]
-    },
-    "busia-str": {
-      dept: "gov", focus: "trade",
-      questions: [
-        "The Tripartite Simplified Trade Regime gives small traders a Simplified Certificate of Origin and a Simplified Customs Declaration. How many traders at Busia use them, and what stops others from doing so?",
-        "SADC says the initiative puts particular emphasis on women and young people. What do trade information desks and cross-border traders' associations at Busia offer them?",
-        "What has made simplified trade rules work for small traders at other borders, in East Africa or at Southeast Asian crossings such as Mae Sot, and could Busia adopt it?"
       ]
     },
     "sudan-blue-nile": {
@@ -69,14 +77,6 @@ window.CPM_DESK_QUESTIONS = {
         "The UN Human Rights Office verified at least 2,230 civilian deaths in Sudan from January to October, more than 1,630 of them in drone strikes, and says the real toll is likely higher. How does it verify deaths, and what does it say limits its counts?",
         "Drones damaged a UN building in Khartoum on 22 November while UN staff were inside, and OCHA says Sudan's humanitarian appeal is only 51 per cent funded. What protection do humanitarian staff and premises have under international humanitarian law, and what has the UN asked of the parties?",
         "What has helped protect markets, clinics and other civilian sites during conflicts elsewhere, for example in eastern DR Congo or along the Thai–Myanmar border, and could any of it apply in Sudan?"
-      ]
-    },
-    "ethiopia-refugee-children": {
-      dept: "gov", focus: "health",
-      questions: [
-        "UNHCR says 31,000 refugee children in Ethiopia are separated from their parents or guardians, and family tracing support fell by more than half from 2024 to 2025. Who now provides tracing and alternative care, and where are the biggest gaps?",
-        "Funding shortfalls affected 57 primary schools serving some 110,000 refugee children. How are these schools funded, and what happens to the children when classes shrink or stop?",
-        "What has kept refugee children in school and out of work as aid falls elsewhere, for example in Uganda's settlements or the camps on the Thai–Myanmar border, and could it work in Ethiopia?"
       ]
     },
     "kenya-drc-ties": {
