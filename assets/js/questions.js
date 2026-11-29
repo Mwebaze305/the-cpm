@@ -13,8 +13,32 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-11-29",
+  updated: "2026-11-30",
   items: {
+    "kordofan-displacement": {
+      dept: "gov", focus: "peace", contested: true,
+      questions: [
+        "IOM says more than 383,000 people have fled Kordofan in a year, nearly nine in ten of them from West Kordofan. Where have they gone, and what shelter and services do the places receiving them report?",
+        "FAO and WFP say up to 13 areas in North Darfur and South Kordofan could face famine conditions by January 2027. What early warning and anticipatory action is planned for those areas, and how is it funded?",
+        "What has helped families displaced again and again keep access to food and services, in the Great Lakes or on the Thai–Myanmar border, and could any of it work in Kordofan?"
+      ]
+    },
+    "ethiopia-tigray-border": {
+      dept: "gov", focus: "peace", contested: true,
+      questions: [
+        "What did the November 2022 Pretoria agreement provide for, and which of its mechanisms for monitoring and dialogue are still in place?",
+        "Which regional and international bodies have spoken on the renewed fighting in northern Ethiopia and along the Ethiopia–Eritrea border, and what have they proposed?",
+        "What has helped keep tensions between neighbouring governments from turning into open war, in the Great Lakes or in Southeast Asia, and could any of it apply to Ethiopia and Eritrea?"
+      ]
+    },
+    "hunger-hotspots": {
+      dept: "gov", focus: "health",
+      questions: [
+        "The Hunger Hotspots report warns that drier and hotter conditions threaten crops in north-eastern Uganda as El Niño builds. What early warning and anticipatory action systems does Uganda have for the region, and how did they work in past El Niño years?",
+        "Which households in South Sudan does the report say face the greatest risk, and what assistance reaches them now?",
+        "What anticipatory action against drought has worked in Southeast Asia or elsewhere in Africa, and could it work in north-eastern Uganda or South Sudan?"
+      ]
+    },
     "sudan-ethiopia-talks": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
@@ -63,28 +87,12 @@ window.CPM_DESK_QUESTIONS = {
         "What has worked to speed up trade at Thailand's land borders that could work at East African border posts such as Busia and Malaba, and what has worked there that Thailand could use?"
       ]
     },
-    "eac-borders": {
-      dept: "gov", focus: "trade",
-      questions: [
-        "Afrobarometer found that the share of people who say crossing borders is difficult rose by 25 points in Kenya and 14 in Uganda since 2017. What does the survey ask, and which groups find crossing hardest?",
-        "The EAC approved a common labour-migration regime in 2024. What does it provide, and how far have Kenya, Tanzania and Uganda put it into practice?",
-        "What has made borders easier to cross for workers and small traders in one region, such as ASEAN's arrangements or one-stop border posts in East Africa, and could it work in the other?"
-      ]
-    },
     "sudan-drones": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
         "The UN Human Rights Office verified at least 2,230 civilian deaths in Sudan from January to October, more than 1,630 of them in drone strikes, and says the real toll is likely higher. How does it verify deaths, and what does it say limits its counts?",
         "Drones damaged a UN building in Khartoum on 22 November while UN staff were inside, and OCHA says Sudan's humanitarian appeal is only 51 per cent funded. What protection do humanitarian staff and premises have under international humanitarian law, and what has the UN asked of the parties?",
         "What has helped protect markets, clinics and other civilian sites during conflicts elsewhere, for example in eastern DR Congo or along the Thai–Myanmar border, and could any of it apply in Sudan?"
-      ]
-    },
-    "kenya-drc-ties": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "What does resuming the Joint Grand Commission for Cooperation involve, and what did Kenya and DR Congo cooperate on before Kinshasa recalled its ambassador in December 2023?",
-        "The two presidents called for closer work on preventing and controlling Ebola. What could cooperation between Kenya and DR Congo on Ebola, including screening at points of entry, look like?",
-        "How have neighbours in Africa or ASEAN restored relations after a dispute with help from a regional mediator, and what made the restored relations last?"
       ]
     },
     "ebola": {
@@ -116,13 +124,6 @@ window.CPM_DESK_QUESTIONS = {
         "Thailand and Myanmar agreed in principle on joint sampling at four points on the Kok and two on the Sai in each country, with data exchanged at least twice a year. What would make that plan work, and who would see the results?",
         "Thailand plans to ban exports and transit shipments of mining chemicals to Myanmar and has asked China to help shut mines for at least six months. How would such measures be enforced, and what would they need from each government?",
         "What has worked elsewhere when pollution from mining crosses a border into a shared river, for example on the Mekong or on rivers shared in the Great Lakes, and could it work here?"
-      ]
-    },
-    "asean-summit": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "What does a phased, progress-based engagement with Myanmar ask for under the Five-Point Consensus, and who judges progress?",
-        "How has the AU handled the return of suspended members, and what could ASEAN and the AU learn from each other?"
       ]
     },
     "nile-water-use": {
