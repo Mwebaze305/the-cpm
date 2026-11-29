@@ -18,8 +18,99 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-11-29",
+  updated: "2026-11-30",
   items: [
+    {
+      id: "kordofan-again",
+      date: "2026-11-27",
+      for: ["albert", "ohn"],
+      focus: "peace",
+      photo: "khartoum-confluence",
+      dispatch: "kordofan-displacement",
+      title: "Fleeing time and again: Kordofan's displaced families",
+      story: "More than 383,000 people have fled Sudan's Kordofan region in the past year, and renewed insecurity forced a further 15,000 to flee in November alone, IOM said on 26 November, UN News reported. Nearly nine in ten of those uprooted came from West Kordofan, including more than 12,700 people from Abu Zabad locality. IOM's chief of mission in Sudan, Mohamed Refaat, said families across Kordofan \"are being forced to flee time and again\", and called for greater protection of civilians and more humanitarian access. FAO and WFP said on 27 November that up to 13 areas in North Darfur and South Kordofan could face famine conditions by January 2027.",
+      why: "Repeated displacement tests how humanitarian and community support reaches people who keep moving, and how security and conflict shape where they can go, in a war whose effects cross Sudan's borders.",
+      angles: [
+        "Follow what repeated displacement means for a family's shelter, food and services, using IOM's figures for Kordofan.",
+        "Set out what IOM and the UN agencies say is needed, protection, access and funding, and what stands in the way of each.",
+        "What has helped families displaced again and again keep access to support, in the Great Lakes or on the Thai–Myanmar border, and could it work in Kordofan?"
+      ],
+      titles: [
+        "Fleeing Time and Again: Kordofan's Year on the Move",
+        "383,000 Departures: What Kordofan's Displaced Need",
+        "No Second Shelter: Repeated Displacement in West Kordofan"
+      ],
+      outline: [
+        "Who has fled, and from where",
+        "What repeated displacement costs a family",
+        "Famine warnings for Kordofan and Darfur",
+        "What should be done"
+      ],
+      sources: [
+        { name: "UN News (IOM, FAO, WFP)", date: "2026-11-27", url: "https://news.un.org/en/story/2026/11/1168893" }
+      ]
+    },
+    {
+      id: "tigray-border-front",
+      date: "2026-11-28",
+      for: ["aaron", "ohn"],
+      focus: "peace",
+      photo: "au-addis",
+      dispatch: "ethiopia-tigray-border",
+      title: "Near Badme again: fighting on Ethiopia's border with Eritrea",
+      story: "Clashes between Ethiopian federal forces and Tigrayan troops have been reported near the Eritrean border, in Gual Gemhalo and Nafra, Ethiopia Observer reported on 28 November. Citing ACLED, it said federal forces took control of Gual Gemhalo, between Shiraro and Badme, on 26 November, and that Ethiopian drones struck suspected Eritrean positions near Badme on 12 November, prompting Eritrean artillery fire. Fighting in Tigray resumed in September, undermining the November 2022 Pretoria agreement, Anadolu Agency reported; Ethiopia and Eritrea have reinforced their forces along their shared border, and Prime Minister Abiy Ahmed accused Eritrea of arming groups hostile to his government while dismissing claims that Ethiopia intended to invade.",
+      why: "Fighting near a border that two governments once went to war over is a question of intergovernmental relations, peace agreements and conflict resolution in the Nile Basin.",
+      angles: [
+        "Set out what the Pretoria agreement provided for, and which parts the sources say the renewed fighting has undermined.",
+        "Map the reported clashes and what each side has said, without taking a side.",
+        "What has helped keep tensions between neighbouring governments from becoming open war, in the Great Lakes or in Southeast Asia, and could it apply here?"
+      ],
+      titles: [
+        "Near Badme Again: Ethiopia, Eritrea and a Fragile Border",
+        "After Pretoria: Fighting Returns to Tigray's Northern Edge",
+        "One Border, Two Armies, a Peace Deal Under Strain"
+      ],
+      outline: [
+        "What has been reported along the border",
+        "What the Pretoria agreement set out",
+        "What neighbours and mediators can do",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Ethiopia Observer (ACLED, BBC Amharic)", date: "2026-11-28", url: "https://www.ethiopiaobserver.com/2026/11/28/fighting-intensifies-near-eritrean-border-between-federal-forces-tigrayan-troops/" },
+        { name: "Anadolu Agency", date: "2026-11-28", url: "https://www.aa.com.tr/en/africa/fighting-intensifies-between-ethiopian-federal-forces-tigrayan-troops-near-eritrean-border/4141394" }
+      ]
+    },
+    {
+      id: "el-nino-uganda-harvest",
+      date: "2026-11-27",
+      for: ["yidnekachew"],
+      focus: "health",
+      photo: "juba",
+      dispatch: "hunger-hotspots",
+      title: "Before the dry season bites: El Niño, hunger and household welfare",
+      story: "Acute food insecurity is expected to worsen over the next six months in 16 hunger hotspots, FAO and WFP warned on 27 November, UN News reported. Sudan, South Sudan, Somalia, northern Nigeria and Yemen face the most severe food crises, and the gravest situations are in Sudan and South Sudan, where famine risks have been identified. Conflict and violence are the main drivers in 12 of the 16 hotspots. UN News reported that El Niño is intensifying and could become one of the strongest on record, and that drier and hotter conditions threaten crops in north-eastern Uganda, among other places.",
+      why: "Early warnings of hunger are a question of poverty and welfare: what households lose before help arrives, and what anticipatory action costs compared with a late response.",
+      angles: [
+        "Explain what a hunger hotspot warning is, and what it asks governments and donors to do before conditions worsen.",
+        "Look at what drier, hotter conditions could mean for household food and income in north-eastern Uganda, using the report and official data.",
+        "What anticipatory action against drought has worked in Southeast Asia or elsewhere in Africa, and could it work in north-eastern Uganda or South Sudan?"
+      ],
+      titles: [
+        "Before the Dry Season Bites: Acting Early in North-Eastern Uganda",
+        "Sixteen Warnings: What the Hunger Hotspots Report Asks of Us",
+        "Hunger Foretold: El Niño and the Cost of Waiting"
+      ],
+      outline: [
+        "What the report warns",
+        "Where the Great Lakes and the Nile Basin stand",
+        "What acting early would cost, and save",
+        "What should be done"
+      ],
+      sources: [
+        { name: "UN News (FAO, WFP)", date: "2026-11-27", url: "https://news.un.org/en/story/2026/11/1168893" }
+      ]
+    },
     {
       id: "sudan-talks-host",
       date: "2026-11-27",
@@ -119,7 +210,7 @@ window.CPM_IDEAS = {
     {
       id: "nile-two-texts",
       date: "2026-11-24",
-      for: ["aaron", "ohn"],
+      for: ["aaron"],
       focus: "rivers",
       photo: "gerd-space",
       dispatch: "nile-water-use",
@@ -276,37 +367,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "borders-hard-to-cross",
-      date: "2026-11-20",
-      for: ["albert", "badri", "yidnekachew"],
-      focus: "trade",
-      photo: "kampala-lake",
-      dispatch: "eac-borders",
-      title: "Open in principle, hard in practice: what East Africans say about their borders",
-      story: "Afrobarometer surveys carried out in 2024 in Kenya, Tanzania and Uganda, published on 20 November, found that 79 per cent of Ugandans, 70 per cent of Kenyans and 53 per cent of Tanzanians support free movement across borders in the region. Yet 65 per cent of Ugandans, 63 per cent of Kenyans and 47 per cent of Tanzanians said crossing borders is difficult or very difficult, up 25 percentage points in Kenya and 14 in Uganda since 2017. About 28 per cent across the three countries had considered emigrating at least a little, from 9 per cent in Tanzania to 42 per cent in Uganda. The EAC approved a common labour-migration regime in 2024.",
-      why: "It links migration, public policy and economic prospects: the gap between support for free movement and the experience of crossing borders is a question for EAC integration, labour migration and the people who live from cross-border work and trade.",
-      angles: [
-        "Why crossing borders feels harder now than in 2017, and for whom.",
-        "What the EAC's 2024 labour-migration regime promises, and how far member states have put it into practice.",
-        "What has made borders easier to cross for workers and small traders in ASEAN or at East Africa's one-stop border posts, and what could carry over."
-      ],
-      titles: [
-        "Seventy-Nine Per Cent Say Yes, Sixty-Five Per Cent Say Hard",
-        "The Border We Want and the Border We Cross",
-        "Free Movement on Paper, Queues at the Gate"
-      ],
-      outline: [
-        "What the surveys found",
-        "The gap between support and experience",
-        "The EAC's labour-migration regime",
-        "Lessons from ASEAN and one-stop border posts",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Afrobarometer (via allAfrica)", date: "2026-11-20", url: "https://allafrica.com/stories/202611200424.html" }
-      ]
-    },
-    {
       id: "transit-over-border",
       date: "2026-11-27",
       for: ["yidnekachew"],
@@ -340,13 +400,13 @@ window.CPM_IDEAS = {
     },
     {
       id: "ebola-vaccine-trials",
-      date: "2026-11-19",
+      date: "2026-11-27",
       for: ["pavious", "dominick"],
       focus: "health",
       photo: "goma-kivu",
       dispatch: "ebola",
       title: "A vaccine for the right strain: Bundibugyo trials in Bunia",
-      story: "Two candidate vaccines made for the Bundibugyo virus, Oxford's ChAdOx1 and Moderna's mRNA-1469, are due to start phase 2 trials on 26 or 27 November in Bunia, Ituri, AFP reported on 18 November, citing WHO. Both completed earlier, smaller phase 1 trials. They join the Tumaini trial, which began on 23 October with Ervebo, a vaccine approved for a different Ebola strain; Tumaini uses ring vaccination of high-risk contacts, has enrolled more than 140 people so far at one site in Bunia and is expected to expand. On 18 November WHO's Director-General said the outbreak remains a public health emergency of international concern, with more than 11,300 cases and 5,500 deaths.",
+      story: "Two candidate vaccines made for the Bundibugyo virus, Oxford's ChAdOx1 and Moderna's mRNA-1469, are to start phase 2 trials in Bunia, Ituri, AFP reported on 18 November, citing WHO. Both completed earlier, smaller phase 1 trials. They join the Tumaini trial, which began on 23 October with Ervebo, a vaccine approved for a different Ebola strain; Tumaini uses ring vaccination of high-risk contacts, has enrolled more than 140 people so far at one site in Bunia and is expected to expand. On 27 November Euronews, citing AFP, said their trials were scheduled to begin on Monday 30 November in eastern DR Congo. The same day, the Uganda Virus Research Institute and Moderna launched Africa's first phase 1 trial of an mRNA vaccine against the Bundibugyo virus, mRNA-1469-P102, with about 224 healthy volunteers aged 1 to 65, who will be followed for about a year, Xinhua reported. On 18 November WHO's Director-General said the outbreak remains a public health emergency of international concern, with more than 11,300 cases and 5,500 deaths.",
       why: "Testing vaccines in the middle of an outbreak depends on laboratory work, cold chains and finding contacts quickly, which joins biomedical science to border health and outbreak preparedness.",
       angles: [
         "How ring vaccination works, and what it needs on the ground: contact lists, consent, cold storage and follow-up.",
@@ -365,6 +425,8 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "Xinhua (UVRI, Moderna)", date: "2026-11-27", url: "https://english.news.cn/20261128/9b0526a0ec404d65acd5a03275f2edc8/c.html" },
+        { name: "Euronews (AFP)", date: "2026-11-27", url: "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial" },
         { name: "AFP (via Arab News)", date: "2026-11-18", url: "https://www.arabnews.com/world/strain-specific-ebola-jab-trials-to-start-in-dr-congo-next-week-who-3012781" },
         { name: "Anadolu Agency (via A News)", date: "2026-11-18", url: "https://www.anews.com.tr/africa/2026/11/18/who-says-ebola-outbreak-in-dr-congo-remains-public-health-emergency-of-international-concern" }
       ]
@@ -403,39 +465,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "drones-and-civilians-sudan",
-      date: "2026-11-24",
-      for: ["ohn"],
-      focus: "peace",
-      photo: "khartoum-confluence",
-      dispatch: "sudan-drones",
-      title: "Markets, fuel and clinics: what drone strikes cost civilians in Sudan",
-      story: "Drones struck homes in Khartoum on 22 November and damaged a UN building while UN staff were inside, AFP reported; OCHA said no one in the building was harmed and that strikes in the Omdurman and Jebel Awlia localities killed four civilians, according to local sources, Xinhua reported. On 17 November the UN Human Rights Office said that at least 2,230 civilians were killed in Sudan between January and October 2026, more than 1,630 of them in drone strikes, and that the real toll is likely considerably higher, Radio Dabanga reported. More than 1,390 were killed in the first six months, over 80 per cent of them in drone strikes, and a further 840 in the following four months. Kordofan accounted for more than two-thirds of verified deaths and Darfur for most of the rest; White Nile state recorded at least 41. In the first half of the year the office recorded at least 39 drone strikes on markets, 20 on civilian vehicles, 17 on fuel tankers and depots and 16 on health facilities. The High Commissioner, Volker Türk, said the violations may amount to war crimes.",
-      why: "How a change in the way a war is fought affects civilians, displacement and the services they rely on is a question of security and conflict resolution, and it bears on the peace and conflict focus area in the Nile Basin.",
-      angles: [
-        "What the UN figures show about where and against what civilian sites drone strikes have fallen this year.",
-        "How strikes on markets, fuel, clinics and now a UN building affect families who have already fled once, and the aid workers who serve them, using UN agency reporting.",
-        "What has helped protect civilian sites such as markets and clinics in other conflicts, in the Great Lakes or Southeast Asia, that could apply in Sudan?"
-      ],
-      titles: [
-        "Thirty-Nine Markets: Sudan's War From the Air",
-        "When the Strikes Hit the Clinic",
-        "Counting the Dead Above Kordofan"
-      ],
-      outline: [
-        "What the UN report found",
-        "Where the strikes fell and what they hit",
-        "What it means for displaced families and host communities",
-        "Lessons on protecting civilian sites",
-        "What should be done"
-      ],
-      sources: [
-        { name: "AFP (via The Manila Times)", date: "2026-11-24", url: "https://www.manilatimes.net/2026/11/24/world/americas-emea/drones-hit-homes-un-building-in-sudan/2476159" },
-        { name: "Xinhua (OCHA)", date: "2026-11-24", url: "https://english.news.cn/20261124/c759563708bb41b68667808d43b0d01c/c.html" },
-        { name: "Radio Dabanga (UN Human Rights Office)", date: "2026-11-17", url: "https://www.dabangasudan.org/en/all-news/article/un-2230-civilian-deaths-in-sudan-in-10-months-most-from-drone-strikes" }
-      ]
-    },
-    {
       id: "ebola-labs",
       date: "2026-11-17",
       for: ["pavious", "dominick"],
@@ -465,38 +494,6 @@ window.CPM_IDEAS = {
       sources: [
         { name: "UN News (WHO)", date: "2026-11-17", url: "https://news.un.org/en/story/2026/11/1168827" },
         { name: "Al Jazeera (Reuters, Africa CDC)", date: "2026-11-15", url: "https://www.aljazeera.com/news/2026/11/15/africa-cdc-says-ebola-outbreak-in-dr-congo-still-not-under-control" }
-      ]
-    },
-    {
-      id: "kivu-offensive",
-      date: "2026-11-10",
-      for: ["ohn"],
-      focus: "peace",
-      photo: "bukavu",
-      dispatch: "drc-south-kivu",
-      title: "After the deal, a new front: South Kivu's road to Walikale",
-      story: "Fighters of the FRN, the new name of AFC/M23, launched an offensive in South Kivu on the night of 6 to 7 November, crossed Kahuzi-Biega National Park and took several localities on National Route 3 from Bukavu towards Walikale, including Bunyakiri, Bitale, Bulambika and Kambali, AFP and RFI reported. OCHA said on 11 November that more than 323,000 people, about 54,000 households, fled their homes in Kalehe and Kabare territories after clashes from 6 to 9 November, and that no aid had yet reached them; the administrator of Kalehe territory had earlier put the number above 160,000. AFP said front lines had been relatively stable since DR Congo and Rwanda signed a US-brokered peace deal in December; Walikale is a strategic road junction and one of the army's main bases in North Kivu.",
-      why: "The offensive tests whether signed agreements can hold on the ground, which is at the heart of intergovernmental relations, peace and conflict in the Great Lakes, and it adds new displacement to a region already facing Ebola and hunger.",
-      angles: [
-        "What the peace deal and the ceasefire monitoring arrangements provide for when fighting resumes, and who is responsible for acting.",
-        "The people on the road: where those displaced from Kalehe and Kabare territories go, and what host communities and agencies can offer them.",
-        "What has helped ceasefires hold elsewhere, for example in Southeast Asia's border conflicts, that the Great Lakes could adapt?"
-      ],
-      titles: [
-        "A Signed Deal and a New Front on the Road to Walikale",
-        "323,000 on the Move in Kalehe and Kabare",
-        "When a Ceasefire Stays on Paper"
-      ],
-      outline: [
-        "What happened in South Kivu",
-        "What the agreements say about fighting like this",
-        "The displaced: needs and who meets them",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Actualité.cd (OCHA)", date: "2026-11-12", url: "https://actualite.cd/2026/11/12/rdc-la-suite-dintenses-combats-au-sud-kivu-plus-de-323-000-deplaces-enregistres-en" },
-        { name: "RFI (via PressAfrik)", date: "2026-11-10", url: "https://pressafrik.com/RDC-offensive-des-combattants-du-FRN-au-Sud-Kivu-plusieurs-localites-tombent-sous-leur-controle_a314369.html" },
-        { name: "AFP (via New Vision)", date: "2026-11-09", url: "https://www.newvision.co.ug/category/world/dr-congo-armed-rebellion-advances-in-eastern-NV_243896_112026" }
       ]
     },
     {
@@ -630,39 +627,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "kenya-drc-ambassadors",
-      date: "2026-11-23",
-      for: ["aaron"],
-      focus: "peace",
-      photo: "kinshasa",
-      dispatch: "kenya-drc-ties",
-      title: "Ambassadors again: what Kenya and DR Congo agreed in Oyo",
-      story: "Meeting in Oyo, Republic of the Congo, on 22 November, Kenya's President William Ruto and DR Congo's President Félix Tshisekedi agreed to restore diplomatic representation at ambassadorial level, resume their Joint Grand Commission for Cooperation and hold regular diplomatic consultations, Xinhua reported. The quadripartite summit was hosted by Republic of the Congo President Denis Sassou Nguesso and attended by Togo's Faure Gnassingbé, the African Union's mediator for eastern DR Congo. Both sides called for stronger trade and investment cooperation and closer work on preventing and controlling Ebola, according to the DR Congo presidency, and committed to work for regional peace through the ICGLR and the EAC, Citizen Digital reported. Kinshasa recalled its ambassador to Kenya in December 2023, after the launch of the Congo River Alliance, a political-military coalition that included the M23 rebel group, Xinhua reported; DR Congo had gone almost three years without an ambassador in Kenya, Actualite.cd reported.",
-      why: "It shows how a regional mediator and a neighbouring host can help two governments restore relations, a core question of intergovernmental relations in the Great Lakes, with effects on trade, Ebola cooperation and the regional bodies both belong to.",
-      angles: [
-        "What restoring ambassadors and a joint commission changes in practice, and what it leaves open.",
-        "The role of hosts and mediators: what Sassou Nguesso and the AU mediator brought to the summit.",
-        "How have neighbours in Africa or ASEAN restored relations after a dispute with help from a mediator, and what made the restored relations last?"
-      ],
-      titles: [
-        "Ambassadors Again: Kenya and DR Congo After Oyo",
-        "Three Years Without an Envoy",
-        "A Summit in Oyo and the Long Road Back to Nairobi and Kinshasa"
-      ],
-      outline: [
-        "What the two presidents agreed",
-        "How relations broke down",
-        "What the joint commission and the regional bodies can do",
-        "Lessons from other restored relations",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Xinhua", date: "2026-11-23", url: "https://english.news.cn/africa/20261123/395007b12bf34324bd7465e1d96ad176/c.html" },
-        { name: "Actualite.cd", date: "2026-11-22", url: "https://actualite.cd/2026/11/22/rdc-kenya-oyo-felix-tshisekedi-et-william-ruto-normalisent-leurs-relations-diplomatiques" },
-        { name: "Citizen Digital", date: "2026-11-22", url: "https://citizen.digital/article/ruto-and-tshisekedi-hold-talks-to-resolve-kenya-drc-standoff-restore-diplomatic-relations-n394360" }
-      ]
-    },
-    {
       id: "arsenic-in-the-body",
       date: "2026-11-23",
       for: ["pavious"],
@@ -692,37 +656,6 @@ window.CPM_IDEAS = {
       sources: [
         { name: "Bloomberg (via Free Malaysia Today)", date: "2026-11-22", url: "https://www.freemalaysiatoday.com/category/business/2026/11/22/thailand-plans-to-ban-exports-of-chemicals-as-it-tackles-pollution" },
         { name: "Al Jazeera (AFP)", date: "2026-11-18", url: "https://www.aljazeera.com/news/2026/11/18/arsenic-pollution-linked-to-myanmar-mining-prompts-water-alert-in-thailand" }
-      ]
-    },
-    {
-      id: "asean-manila",
-      date: "2026-11-15",
-      for: ["aaron"],
-      focus: "peace",
-      photo: "manila",
-      dispatch: "asean-summit",
-      title: "Step by step: ASEAN's conditional offer to Myanmar",
-      story: "Meeting in Manila on 15 November, ASEAN leaders agreed to pursue “a calibrated engagement with Myanmar through a phased and progress-based approach” and may restore its full political representation if there is sustained and concrete progress on the Five-Point Consensus, The Manila Times reported. Thailand, which shares a long border with Myanmar, backs this approach; its foreign minister said “we need someone at the table who can speak on behalf of Myanmar”. Myanmar's president was again barred from the summit, and Myanmar sent a foreign ministry director-general, Philstar reported. Myanmar has been excluded from high-level meetings since the 2021 coup. Related summits, including the East Asia Summit, run until 17 November.",
-      why: "How a regional body deals with a member in conflict is at the centre of the peace and conflict focus area, and the AU, IGAD and the EAC face similar choices about suspension, engagement and mediation.",
-      angles: [
-        "What the Five-Point Consensus asks for, and what “phased and progress-based” could mean in practice.",
-        "Who judges progress, and what neighbouring countries such as Thailand want from engagement.",
-        "How has the AU handled the return of suspended members, and what could ASEAN and the AU learn from each other?"
-      ],
-      titles: [
-        "A Seat Earned Step by Step: ASEAN and Myanmar",
-        "Five Points, Five Years and a Phased Offer",
-        "Suspend or Engage: What ASEAN and the AU Can Learn From Each Other"
-      ],
-      outline: [
-        "What the leaders agreed in Manila",
-        "The Five-Point Consensus and how progress would be judged",
-        "A comparison with the AU",
-        "What should be done"
-      ],
-      sources: [
-        { name: "The Manila Times", date: "2026-11-15", url: "https://www.manilatimes.net/2026/11/15/news/asean-seeks-calibrated-engagement-with-myanmar-statement/2470262" },
-        { name: "Philstar", date: "2026-11-15", url: "https://www.philstar.com/headlines/2026/11/15/2570333/asean-summit-day-1-south-china-sea-indonesia-haze-myanmar-review" }
       ]
     },
     {
