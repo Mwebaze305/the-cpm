@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-11-30",
+  updated: "2026-12-01",
   items: {
     "kordofan-displacement": {
       dept: "gov", focus: "peace", contested: true,
@@ -47,22 +47,6 @@ window.CPM_DESK_QUESTIONS = {
         "What has helped mediation go forward when a neighbouring government was accused of backing one side, in the Great Lakes or in ASEAN's approach to Myanmar, and could any of it apply to Sudan?"
       ]
     },
-    "uganda-refugee-funding": {
-      dept: "gov", focus: "health",
-      questions: [
-        "Uganda's refugee minister called for investment in commercial farming, formal jobs and vocational training for refugees. Which self-reliance programmes already run in Nakivale, and what do they report about refugees' incomes?",
-        "What will the five-year UK–Uganda RESET programme fund, and how will it strengthen national structures rather than create parallel ones, as the government asked?",
-        "What has helped refugees earn a living alongside host communities in Thailand or elsewhere in Southeast Asia, and could it work in Uganda's settlements?"
-      ]
-    },
-    "icj-rohingya": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "The court ordered Myanmar to pay restitution and compensation, to investigate and, if warranted, prosecute those suspected of involvement, and to enable displaced Rohingya to return. What happens next in the case, and how can the court follow whether its orders are carried out?",
-        "What would safe, voluntary return need for Rohingya refugees in camps near Cox's Bazar, and who would have to agree to it?",
-        "What has helped people displaced for years return home or settle safely elsewhere, in the Great Lakes or Southeast Asia, and could any of it apply to the Rohingya?"
-      ]
-    },
     "sudan-blue-nile": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
@@ -74,9 +58,25 @@ window.CPM_DESK_QUESTIONS = {
     "thai-cambodia-talks": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
-        "What is compulsory conciliation under the UN Convention on the Law of the Sea, what can the commission meeting in Kuala Lumpur from 24 to 27 November do, and what happens to its non-binding recommendations?",
+        "The two countries agreed to island visits by the conciliation commission and set up a joint technical working group. What can the commission do under the UN Convention on the Law of the Sea, and what happens to its non-binding recommendations?",
         "How has the long closure of Thai–Cambodian land crossings affected cross-border trade and people living near the border?",
         "How have other neighbours settled land or sea boundaries, through direct talks or third parties, in Africa or Southeast Asia, and what made those settlements hold?"
+      ]
+    },
+    "myawaddy-raids": {
+      dept: "gov", focus: "peace", contested: true,
+      questions: [
+        "Thailand detained 41 Thais who crossed the Moei outside official checkpoints after raids in Myawaddy. What procedures do Thailand and Myanmar use to screen people leaving scam sites, and how do they tell victims of trafficking from suspects?",
+        "Thailand says it has assisted and repatriated more than 10,000 people of nearly 50 nationalities after scam-centre operations. How are repatriations arranged with the countries of origin, including those in Africa, and who pays for them?",
+        "What has worked in one region to stop recruitment into scam compounds, for example in East Africa or the Mekong, and could it work in the other?"
+      ]
+    },
+    "eac-council": {
+      dept: "gov", focus: "trade",
+      questions: [
+        "The EAC Council adopted an amendment bill on eliminating non-tariff barriers. What does the current law provide, and which barriers do traders at border posts such as Busia and Malaba report most often?",
+        "What do the new EAC regulations on portable social security benefits mean for a worker who moves from one member state to another, and how will member states apply them?",
+        "What has worked in ASEAN to cut non-tariff barriers or to let workers carry social security across borders, and could it work in the EAC?"
       ]
     },
     "thai-border-trade": {
