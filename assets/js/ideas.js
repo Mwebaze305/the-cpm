@@ -18,8 +18,99 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-11-30",
+  updated: "2026-12-01",
   items: [
+    {
+      id: "eac-barriers-bill",
+      date: "2026-11-30",
+      for: ["yidnekachew", "badri"],
+      focus: "trade",
+      photo: "kampala-lake",
+      dispatch: "eac-council",
+      title: "From a bill to the border post: the EAC's new push on non-tariff barriers",
+      story: "The 48th Ordinary Meeting of the EAC Council of Ministers, held in Kampala, adopted the EAC Elimination of Non-Tariff Barriers (Amendment) Bill, 2026, for submission to the East African Legislative Assembly, the EAC said on 30 November. The EAC said intra-EAC trade rose from 13.8 billion US dollars in 2023 to 19.52 billion in 2025, and total EAC trade from about 95 billion in 2020 to about 156.6 billion in 2025. The Council's chair, Uganda's First Deputy Prime Minister Rebecca Kadaga, said: \"We must accelerate the implementation of Council decisions and directives.\"",
+      why: "Non-tariff barriers raise the cost of moving goods between neighbours, which bears on household welfare, prices and how regional rules are carried out by national administrations.",
+      angles: [
+        "Set out what the amendment bill changes, and what it still needs from the East African Legislative Assembly and from each member state.",
+        "Follow one trade route through a border post such as Busia or Malaba and ask which barriers traders face and who is responsible for removing each one.",
+        "What has worked in ASEAN to report and remove non-tariff barriers, and could it work in the EAC?"
+      ],
+      titles: [
+        "From Arusha to Busia: Will a New Law Clear the Road?",
+        "19.52 Billion Dollars of Trade, and the Barriers Still in the Way",
+        "Passing the Bill Is the Easy Part"
+      ],
+      outline: [
+        "What the Council adopted",
+        "How trade within the EAC has grown",
+        "Where barriers still bite",
+        "What should be done"
+      ],
+      sources: [
+        { name: "East African Community", date: "2026-11-30", url: "https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa" }
+      ]
+    },
+    {
+      id: "eac-portable-benefits",
+      date: "2026-11-30",
+      for: ["albert"],
+      focus: "trade",
+      photo: "kampala-lake",
+      dispatch: "eac-council",
+      title: "Taking your pension with you: portable social security in the EAC",
+      story: "The EAC Council of Ministers adopted the EAC Common Market (Portability of Social Security Benefits) Regulations, 2026, at its 48th Ordinary Meeting, held in Kampala, the EAC said on 30 November. The Council also reaffirmed that students from EAC partner states should pay the same tuition fees as national students, at public and private universities. The Council's chair, Rebecca Kadaga, said regional integration must continue to open opportunities, especially for young people.",
+      why: "Whether workers keep their social security when they move between countries shapes migration for work and how migrant workers and their families are protected.",
+      angles: [
+        "Explain what portability means for a worker who moves from one member state to another, using the regulations' name and purpose as the starting point.",
+        "Ask what national social security funds must do to apply the regulations, and what a worker would need to show.",
+        "What has worked in Southeast Asia to protect migrant workers' social security across borders, for example between Thailand and its neighbours, and could it work in the EAC?"
+      ],
+      titles: [
+        "Your Contributions Should Cross the Border Too",
+        "Working in Kampala, Retiring in Kigali: The EAC's Portability Rules",
+        "A Common Market for Workers, Not Only for Goods"
+      ],
+      outline: [
+        "What the Council adopted",
+        "Who moves for work in the EAC",
+        "What portability needs to work",
+        "What should be done"
+      ],
+      sources: [
+        { name: "East African Community", date: "2026-11-30", url: "https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa" }
+      ]
+    },
+    {
+      id: "myawaddy-crossings",
+      date: "2026-11-28",
+      for: ["ohn"],
+      focus: "peace",
+      photo: "moei-bridge",
+      dispatch: "myawaddy-raids",
+      title: "Across the Moei by night: what happens after a raid in Myawaddy",
+      story: "Thai authorities detained 41 Thai nationals, 27 men and 14 women, near the first Thai–Myanmar Friendship Bridge in Mae Sot on the evening of 27 November after they crossed the Moei River outside official checkpoints, Khaosod English reported. They crossed after Myanmar troops, immigration officers and police raided casinos and suspected scam operations in Myawaddy before dawn that day; Myanmar authorities reportedly detained at least 100 people for questioning. All 41 were handed over for legal action over the unauthorised crossing. At the ACMECS summit in Hanoi on 28 November, Prime Minister Anutin Charnvirakul said Thailand had assisted and repatriated more than 10,000 people of nearly 50 nationalities after scam-centre operations, and proposed an ACMECS taskforce on online scams.",
+      why: "Raids, unofficial crossings and repatriation at a conflict-affected border test security cooperation between neighbouring governments and how they separate victims from suspects.",
+      angles: [
+        "Trace what happens to people found at a raided site, from screening to prosecution or repatriation, on each side of the border.",
+        "Ask what an ACMECS taskforce on online scams could do that existing bilateral and ASEAN arrangements do not.",
+        "What has worked in one region to coordinate police and immigration across a border against organised crime, in the Great Lakes or the Mekong, and could it work in the other?"
+      ],
+      titles: [
+        "Forty-One Across the River: The Day After the Myawaddy Raids",
+        "Raid, Cross, Detain: Who Sorts Victims from Suspects at Mae Sot?",
+        "10,000 Sent Home and Counting: The Scam Centres and the Mekong's Neighbours"
+      ],
+      outline: [
+        "The raids and the crossing",
+        "Screening, prosecution and repatriation",
+        "What the ACMECS taskforce could add",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Khaosod English", date: "2026-11-28", url: "https://www.khaosodenglish.com/news/2026/11/28/thailand-detains-41-thais-in-mae-sot-after-myawaddy-casino-raids/" },
+        { name: "Khaosod English", date: "2026-11-28", url: "https://www.khaosodenglish.com/news/2026/11/28/anutin-urges-five-acmecs-nations-to-tackle-cross-border-pollution-and-online-scams/" }
+      ]
+    },
     {
       id: "kordofan-again",
       date: "2026-11-27",
@@ -142,69 +233,6 @@ window.CPM_IDEAS = {
         { name: "The New Arab (SUNA)", date: "2026-11-27", url: "https://www.newarab.com/news/sudan-rules-out-ethiopia-host-national-dialogue" },
         { name: "Asharq Al-Awsat (SUNA)", date: "2026-11-26", url: "https://english.aawsat.com/arab-world/5345876-khartoum-rejects-addis-ababa%E2%80%99s-initiative-end-sudan%E2%80%99s-war" },
         { name: "Radio Dabanga", date: "2026-11-25", url: "https://www.dabangasudan.org/en/all-news/article/sudan-rejects-ethiopias-initiative-to-host-peace-talks" }
-      ]
-    },
-    {
-      id: "uganda-self-reliance",
-      date: "2026-11-18",
-      for: ["albert", "yidnekachew"],
-      focus: "health",
-      photo: "bidibidi",
-      dispatch: "uganda-refugee-funding",
-      title: "From food rations to a living: Uganda's refugees as aid falls",
-      story: "Uganda's Minister for Relief, Disaster Preparedness and Refugees, Sam Engola, urged humanitarian agencies on 18 November to move from mainly emergency food aid towards helping refugees earn a living, through commercial farming, formal jobs and vocational training, Nile Post reported. He said emergency aid is still needed for the most vulnerable, and that refugees who earn an income could also support host communities. He spoke at a Finn Church Aid relief distribution in Nakivale settlement in Isingiro district, which hosts more than 288,000 people. At the launch of the UK–Uganda RESET programme, reported by Nile Post on 17 November, Engola said the withdrawal of US aid had already affected refugee support and that rising fuel prices and a stronger US dollar were raising costs. Phil Elks of the British High Commission said global humanitarian funding had fallen by about 30 per cent from a peak of about $45 billion in 2022. Uganda hosts about 2.035 million refugees, Nile Post reported.",
-      why: "How refugees move from rations to income, and what that means for household welfare and for host communities, is a question for migration and development economics in a country hosting refugees for years as aid shrinks.",
-      angles: [
-        "What self-reliance looks like for a household in Nakivale: farming, jobs, training, and what still stands in the way.",
-        "Who gains when refugees earn: what the minister said about host communities and local taxes, and what evidence exists.",
-        "What has helped refugees and migrant workers earn a living alongside host communities in Thailand, and could it work in Uganda's settlements?"
-      ],
-      titles: [
-        "After the Ration Card: Earning a Living in Nakivale",
-        "Thirty Per Cent Less: Uganda's Refugee Response Looks for New Money",
-        "A Plot, a Job, a Trade: What Self-Reliance Asks of Uganda's Partners"
-      ],
-      outline: [
-        "What the minister asked for",
-        "Life in Nakivale as aid falls",
-        "What self-reliance needs",
-        "Lessons from Southeast Asia",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Nile Post", date: "2026-11-18", url: "https://nilepost.co.ug/news/388648/engola-urges-shift-from-refugee-relief-aid-to-economic-self-reliance" },
-        { name: "Nile Post", date: "2026-11-17", url: "https://nilepost.co.ug/news/388289/ugandas-refugee-response-faces-funding-crisis-as-global-aid-declines" }
-      ]
-    },
-    {
-      id: "uganda-reset-structures",
-      date: "2026-11-17",
-      for: ["badri", "albert"],
-      focus: "health",
-      photo: "bidibidi",
-      dispatch: "uganda-refugee-funding",
-      title: "National, not parallel: running Uganda's refugee response with less money",
-      story: "At the launch of the five-year UK–Uganda Refugee Support, Empowerment and Transformation (RESET) programme, reported by Nile Post on 17 November, Uganda's refugee minister, Sam Engola, said the government wants the programme to strengthen existing national structures rather than create parallel ones. He said the withdrawal of US aid had already affected refugee support, cited a £24 million commitment from the British government and $1 million from China, and said Uganda is preparing to open its 14th settlement, with new arrivals from Sudan, DR Congo, Ethiopia and Burundi. Phil Elks of the British High Commission said aid may not return to earlier levels, urged Uganda to diversify funding through development finance, private investment and philanthropy, and pointed to the World Bank's Window for Host Communities and Refugees, a $2.4 billion global envelope. He also called for better evidence of which programmes work, better data and cash transfers.",
-      why: "Who runs a refugee response, and through which public institutions, is a question of public administration and governance, and it matters more as outside funding falls.",
-      angles: [
-        "What 'national structures rather than parallel ones' means for how refugee services are planned, staffed and paid for.",
-        "The funding options named at the launch, from development finance to the World Bank window, and what each asks of government.",
-        "What has worked to bring refugee services into national systems in Thailand or elsewhere in Southeast Asia, and could Uganda adopt it?"
-      ],
-      titles: [
-        "One System, Not Two: Uganda's Refugee Response After US Aid",
-        "The Fourteenth Settlement: Planning for New Arrivals With Less Money",
-        "Data, Cash and Evidence: What RESET Asks of Uganda's Institutions"
-      ],
-      outline: [
-        "What RESET is",
-        "National and parallel structures",
-        "Paying for hosting",
-        "Lessons from Southeast Asia",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Nile Post", date: "2026-11-17", url: "https://nilepost.co.ug/news/388289/ugandas-refugee-response-faces-funding-crisis-as-global-aid-declines" }
       ]
     },
     {
@@ -335,38 +363,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "icj-rohingya-return",
-      date: "2026-11-19",
-      for: ["ohn"],
-      focus: "peace",
-      photo: "mae-la",
-      dispatch: "icj-rohingya",
-      title: "After the verdict: what the World Court's genocide ruling asks of Myanmar",
-      story: "On 19 November the International Court of Justice ruled, by nine votes to six, that Myanmar committed genocide against the Rohingya in its 2017 military crackdown, NPR reported; it is the first time the court has held a state responsible for genocide. The court ordered Myanmar to pay restitution and compensation, with the amount to be set in future proceedings, to investigate and, if warranted, prosecute those suspected of involvement, and to enable displaced Rohingya to return; NPR notes that the Arakan Army controls most of Rakhine and that the judgment does not order Myanmar to grant citizenship. The crackdown drove about 700,000 people to flee to Bangladesh, NPR reported. The Gambia, which brought the case in 2019 with the support of the Organisation of Islamic Cooperation, called on Myanmar to comply fully and without delay; UN Secretary-General António Guterres called the ruling a powerful recognition of the victims; Myanmar's National Unity Government said it would consider the findings and orders, Al Jazeera and Reuters reported. Myanmar's military-backed government had not responded when NPR published.",
-      why: "A court ruling between states meets a displacement that has lasted for years: how governments, ASEAN and the UN respond to the orders on compensation, accountability and return is a question of intergovernmental relations, peace and conflict.",
-      angles: [
-        "What the orders mean in practice: compensation, investigations and return, and what the next stage of the case will decide.",
-        "Return to where? What the court's order to enable return means when, as NPR reports, the Arakan Army controls most of Rakhine.",
-        "What has helped people displaced for years go home safely after a conflict, in the Great Lakes or Southeast Asia, and could it guide plans for the Rohingya?"
-      ],
-      titles: [
-        "Nine Votes to Six: The Rohingya Verdict and What Comes Next",
-        "A Ruling in The Hague, a Camp in Cox's Bazar",
-        "Compensation, Courts and the Long Road Back to Rakhine"
-      ],
-      outline: [
-        "What the court decided",
-        "What it ordered Myanmar to do",
-        "The obstacles to return",
-        "What has worked elsewhere",
-        "What should be done"
-      ],
-      sources: [
-        { name: "NPR (via OPB)", date: "2026-11-19", url: "https://www.opb.org/article/2026/11/19/top-u-n-court-rules-myanmar-committed-genocide-against-rohingya/" },
-        { name: "Al Jazeera (Reuters)", date: "2026-11-19", url: "https://www.aljazeera.com/news/2026/11/19/world-reacts-to-icj-finding-myanmar-guilty-of-genocide-against-rohingya" }
-      ]
-    },
-    {
       id: "transit-over-border",
       date: "2026-11-27",
       for: ["yidnekachew"],
@@ -400,13 +396,13 @@ window.CPM_IDEAS = {
     },
     {
       id: "ebola-vaccine-trials",
-      date: "2026-11-27",
+      date: "2026-11-30",
       for: ["pavious", "dominick"],
       focus: "health",
       photo: "goma-kivu",
       dispatch: "ebola",
       title: "A vaccine for the right strain: Bundibugyo trials in Bunia",
-      story: "Two candidate vaccines made for the Bundibugyo virus, Oxford's ChAdOx1 and Moderna's mRNA-1469, are to start phase 2 trials in Bunia, Ituri, AFP reported on 18 November, citing WHO. Both completed earlier, smaller phase 1 trials. They join the Tumaini trial, which began on 23 October with Ervebo, a vaccine approved for a different Ebola strain; Tumaini uses ring vaccination of high-risk contacts, has enrolled more than 140 people so far at one site in Bunia and is expected to expand. On 27 November Euronews, citing AFP, said their trials were scheduled to begin on Monday 30 November in eastern DR Congo. The same day, the Uganda Virus Research Institute and Moderna launched Africa's first phase 1 trial of an mRNA vaccine against the Bundibugyo virus, mRNA-1469-P102, with about 224 healthy volunteers aged 1 to 65, who will be followed for about a year, Xinhua reported. On 18 November WHO's Director-General said the outbreak remains a public health emergency of international concern, with more than 11,300 cases and 5,500 deaths.",
+      story: "Two candidate vaccines made for the Bundibugyo virus, Oxford's ChAdOx1 and Moderna's mRNA-1469, are to start phase 2 trials in Bunia, Ituri, AFP reported on 18 November, citing WHO. Both completed earlier, smaller phase 1 trials. They join the Tumaini trial, which began on 23 October with Ervebo, a vaccine approved for a different Ebola strain; Tumaini uses ring vaccination of high-risk contacts, has enrolled more than 140 people so far at one site in Bunia and is expected to expand. On 30 November volunteers in Ituri received the first doses of the Oxford candidate, ChAdOx1 BDBV, co-developed with the Serum Institute of India, as its efficacy trial began in Bunia, AFP and Reuters reported; WHO said results of the vaccine trials are likely next year. The same day, the Uganda Virus Research Institute and Moderna launched Africa's first phase 1 trial of an mRNA vaccine against the Bundibugyo virus, mRNA-1469-P102, with about 224 healthy volunteers aged 1 to 65, who will be followed for about a year, Xinhua reported. On 18 November WHO's Director-General said the outbreak remains a public health emergency of international concern, with more than 11,300 cases and 5,500 deaths.",
       why: "Testing vaccines in the middle of an outbreak depends on laboratory work, cold chains and finding contacts quickly, which joins biomedical science to border health and outbreak preparedness.",
       angles: [
         "How ring vaccination works, and what it needs on the ground: contact lists, consent, cold storage and follow-up.",
@@ -425,6 +421,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "RTÉ (AFP, Reuters, Africa CDC)", date: "2026-11-30", url: "https://www.rte.ie/news/world/2026/1130/1601223-ebola-vaccine-trial/" },
         { name: "Xinhua (UVRI, Moderna)", date: "2026-11-27", url: "https://english.news.cn/20261128/9b0526a0ec404d65acd5a03275f2edc8/c.html" },
         { name: "Euronews (AFP)", date: "2026-11-27", url: "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial" },
         { name: "AFP (via Arab News)", date: "2026-11-18", url: "https://www.arabnews.com/world/strain-specific-ebola-jab-trials-to-start-in-dr-congo-next-week-who-3012781" },
@@ -596,13 +593,13 @@ window.CPM_IDEAS = {
     },
     {
       id: "sea-boundary-talks",
-      date: "2026-11-21",
+      date: "2026-11-30",
       for: ["aaron"],
       focus: "peace",
       photo: "bangkok-river",
       dispatch: "thai-cambodia-talks",
       title: "Talk directly or go to conciliation: Thailand, Cambodia and their sea boundary",
-      story: "Thai Prime Minister Anutin Charnvirakul said on 21 November that he had told Cambodian Prime Minister Hun Manet that Thailand would stop all other bilateral negotiations if Cambodia continued compulsory conciliation over their maritime boundary, The Nation reported. Cambodia began the proceedings under the UN Convention on the Law of the Sea on 2 June; the commission's recommendations are not binding, and it is due to meet both delegations in Kuala Lumpur from 24 to 27 November. In September Cambodia's foreign minister, Prak Sokhonn, told the commission Cambodia wanted a treaty on a single maritime boundary and was also willing to reach an interim agreement to develop and share resources jointly. Anutin said the two countries should negotiate directly, that reopening border checkpoints had not yet been discussed, and that joint mine clearance should continue. On 31 October he said the land crossings would stay closed until Thailand's concerns, including online scam operations, are addressed, Thaiger reported.",
+      story: "Thailand and Cambodia agreed to let the five-member conciliation commission on their maritime boundary visit islands and maritime features off their coasts, the Permanent Court of Arbitration announced on 27 November after the third round of talks in Kuala Lumpur from 24 to 27 November, The Nation reported; the two sides also set up a technical working group and reached a common understanding on a set of parameters for drawing the boundary, which the statement did not specify. Earlier, on 21 November, Thai Prime Minister Anutin Charnvirakul said he had told Cambodian Prime Minister Hun Manet that Thailand would stop all other bilateral negotiations if Cambodia continued compulsory conciliation over their maritime boundary, The Nation reported. Cambodia began the proceedings under the UN Convention on the Law of the Sea on 2 June; the commission's recommendations are not binding, and no date has been given for its next session. In September Cambodia's foreign minister, Prak Sokhonn, told the commission Cambodia wanted a treaty on a single maritime boundary and was also willing to reach an interim agreement to develop and share resources jointly. Anutin said the two countries should negotiate directly, that reopening border checkpoints had not yet been discussed, and that joint mine clearance should continue. On 31 October he said the land crossings would stay closed until Thailand's concerns, including online scam operations, are addressed, Thaiger reported.",
       why: "It shows the choice governments face between direct negotiation and procedures under international conventions, a core question of intergovernmental relations and policy, between two ASEAN members.",
       angles: [
         "What compulsory conciliation under the Law of the Sea is, and what it can and cannot decide.",
@@ -610,7 +607,7 @@ window.CPM_IDEAS = {
         "How neighbours in Africa or Southeast Asia have settled boundary disputes, directly or with third parties, and what made those settlements last."
       ],
       titles: [
-        "Four Days in Kuala Lumpur: A Sea Boundary and a Closed Border",
+        "Islands on the Itinerary: A Sea Boundary and a Closed Border",
         "Direct Talks or Conciliation? Thailand and Cambodia Choose Their Path",
         "When the Word Is 'Compulsory'"
       ],
@@ -622,6 +619,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "The Nation Thailand (Permanent Court of Arbitration)", date: "2026-11-30", url: "https://www.nationthailand.com/news/general/40074098" },
         { name: "The Nation Thailand", date: "2026-11-21", url: "https://www.nationthailand.com/news/general/40073765" },
         { name: "Thaiger", date: "2026-11-01", url: "https://thethaiger.com/news/national/thailand-cambodia-border-stay-shut-demands-met" }
       ]
