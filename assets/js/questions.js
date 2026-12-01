@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-01",
+  updated: "2026-12-02",
   items: {
     "kordofan-displacement": {
       dept: "gov", focus: "peace", contested: true,
@@ -50,7 +50,7 @@ window.CPM_DESK_QUESTIONS = {
     "sudan-blue-nile": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
-        "The UN says more than 100,000 people from surrounding villages have fled into Al-Damazin in recent months, and Bau's commissioner said more than 6,000 families fled Bau. Where are people displaced in Blue Nile now staying, and who is assisting them?",
+        "IOM says more than 250,000 people have been displaced from seven localities in Blue Nile since January, and the UN says more than 100,000 have fled into Al-Damazin in recent months. Where are they now staying, and who is assisting them?",
         "Strikes on 24 November also hit power facilities and a dam in Roseires, according to Emergency Lawyers. What do UN agencies report about the effect of attacks on electricity, water and health services in Blue Nile?",
         "What has helped keep humanitarian corridors open and civilians protected in border regions at war, in the Great Lakes or on the Thai–Myanmar border, and could any of it apply in Blue Nile?"
       ]
@@ -107,6 +107,7 @@ window.CPM_DESK_QUESTIONS = {
       dept: "gov", focus: "peace", contested: true,
       questions: [
         "OCHA says more than 323,000 people fled in Kalehe and Kabare territories and no aid had reached them by 11 November. What blocks humanitarian access on the roads around Bunyakiri and Hombo, and who negotiates it?",
+        "Some families fleeing fighting in the Ruzizi plain tried to reach Burundi through the Kavinvira border post. How are people crossing there received, and what screening and assistance do they find on each side of the border?",
         "What can the AU, the EAC and other mediators do when fighting resumes after a peace deal has been signed, and what has helped ceasefires hold elsewhere, in the Great Lakes or Southeast Asia?"
       ]
     },
@@ -122,7 +123,7 @@ window.CPM_DESK_QUESTIONS = {
       dept: "gov", focus: "rivers",
       questions: [
         "Thailand and Myanmar agreed in principle on joint sampling at four points on the Kok and two on the Sai in each country, with data exchanged at least twice a year. What would make that plan work, and who would see the results?",
-        "Thailand plans to ban exports and transit shipments of mining chemicals to Myanmar and has asked China to help shut mines for at least six months. How would such measures be enforced, and what would they need from each government?",
+        "Myanmar declined Thailand's request to suspend the mines for six months, but agreed to seek approval for six joint monitoring stations upstream of the border. How would those stations be run, who would see their results, and what would each government need to act on them?",
         "What has worked elsewhere when pollution from mining crosses a border into a shared river, for example on the Mekong or on rivers shared in the Great Lakes, and could it work here?"
       ]
     },
