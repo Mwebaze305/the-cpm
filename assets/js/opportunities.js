@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-11-28",
+  updated: "2026-12-02",
   items: [
     {
       id: "exchange-of-notes",
@@ -211,6 +211,33 @@ window.CPM_OPPORTUNITIES = {
         sw: "Wahitimu wenye shahada ya kwanza katika fani inayohusiana na masomo ya uhamaji (kwa mfano sayansi ya jamii, sheria, uchumi au masomo ya maendeleo), iliyokamilika kufikia 20 Desemba 2026, na uthibitisho wa Kiingereza. Masharti kamili yako kwenye tovuti ya EMMIR."
       },
       checked: "2026-11-17"
+    },
+    {
+      id: "cddrl-fisher-2027",
+      type: "fellowship",
+      org: "Stanford University (CDDRL)",
+      region: "global",
+      deadline: "2027-01-12",
+      link: "https://cddrl.fsi.stanford.edu/content/dhsfapply",
+      title: {
+        en: "Fisher Family Summer Fellows on Democracy and Development 2027, Stanford University",
+        fr: "Programme Fisher Family Summer Fellows sur la démocratie et le développement 2027, université Stanford",
+        th: "โครงการ Fisher Family Summer Fellows ด้านประชาธิปไตยและการพัฒนา 2027 มหาวิทยาลัยสแตนฟอร์ด",
+        sw: "Programu ya Fisher Family Summer Fellows kuhusu Demokrasia na Maendeleo 2027, Chuo Kikuu cha Stanford"
+      },
+      summary: {
+        en: "A three-week programme at Stanford, 18 July to 6 August 2027, for practitioners working on democracy and development. Stanford pays for accommodation, meals and transport during the programme; fellows usually pay their return airfare, with a small travel fund for those who cannot. Applications close on 12 January 2027 at 11:59 p.m. Pacific time.",
+        fr: "Un programme de trois semaines à Stanford, du 18 juillet au 6 août 2027, pour des praticiens de la démocratie et du développement. Stanford prend en charge l'hébergement, les repas et les transports pendant le programme ; les participants paient en général leur billet d'avion aller-retour, avec un petit fonds de voyage pour ceux qui ne le peuvent pas. Candidatures jusqu'au 12 janvier 2027 à 23 h 59, heure du Pacifique.",
+        th: "โครงการสามสัปดาห์ที่มหาวิทยาลัยสแตนฟอร์ด ระหว่างวันที่ 18 กรกฎาคมถึง 6 สิงหาคม 2027 สำหรับผู้ปฏิบัติงานด้านประชาธิปไตยและการพัฒนา สแตนฟอร์ดออกค่าที่พัก อาหาร และการเดินทางระหว่างโครงการ ผู้ได้รับทุนมักต้องออกค่าตั๋วเครื่องบินไปกลับเอง โดยมีกองทุนค่าเดินทางขนาดเล็กสำหรับผู้ที่ไม่สามารถจ่ายได้ ปิดรับสมัครวันที่ 12 มกราคม 2027 เวลา 23:59 น. ตามเวลาแปซิฟิก",
+        sw: "Programu ya wiki tatu katika Chuo Kikuu cha Stanford, kuanzia tarehe 18 Julai hadi 6 Agosti 2027, kwa wataalamu wanaofanya kazi kuhusu demokrasia na maendeleo. Stanford inalipia malazi, chakula na usafiri wakati wa programu; kwa kawaida washiriki hulipia tiketi ya ndege ya kwenda na kurudi, na kuna mfuko mdogo wa usafiri kwa wasioweza. Maombi yanafungwa tarehe 12 Januari 2027 saa 5:59 usiku kwa saa za Pasifiki."
+      },
+      who: {
+        en: "People from, and living in, a country where, in the organiser's words, democracy is not well entrenched (not the US, Canada, Australia, Japan or EU member states), with at least 10 to 12 years of experience and aged at least 28 in July 2027. People enrolled in full-time degree programmes cannot apply.",
+        fr: "Personnes originaires d'un pays où, selon l'organisateur, la démocratie n'est pas bien ancrée, et qui y résident (hors États-Unis, Canada, Australie, Japon et États membres de l'UE), avec au moins 10 à 12 ans d'expérience et âgées d'au moins 28 ans en juillet 2027. Les personnes inscrites dans un cursus universitaire à plein temps ne peuvent pas postuler.",
+        th: "ผู้ที่มาจากและอาศัยอยู่ในประเทศที่ผู้จัดระบุว่าประชาธิปไตยยังไม่มั่นคง (ไม่รวมสหรัฐอเมริกา แคนาดา ออสเตรเลีย ญี่ปุ่น และประเทศสมาชิกสหภาพยุโรป) มีประสบการณ์อย่างน้อย 10 ถึง 12 ปี และมีอายุอย่างน้อย 28 ปีในเดือนกรกฎาคม 2027 ผู้ที่กำลังศึกษาหลักสูตรปริญญาเต็มเวลาไม่มีสิทธิ์สมัคร",
+        sw: "Watu wanaotoka, na wanaoishi, katika nchi ambayo, kwa maneno ya waandaaji, demokrasia haijaimarika vizuri (si Marekani, Kanada, Australia, Japani wala nchi wanachama wa EU), wenye uzoefu wa angalau miaka 10 hadi 12 na umri wa angalau miaka 28 ifikapo Julai 2027. Walio katika programu za shahada za muda wote hawawezi kuomba."
+      },
+      checked: "2026-12-02"
     },
     {
       id: "gms-forum-2027",
