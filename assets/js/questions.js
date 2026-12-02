@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-02",
+  updated: "2026-12-03",
   items: {
     "kordofan-displacement": {
       dept: "gov", focus: "peace", contested: true,
@@ -29,6 +29,14 @@ window.CPM_DESK_QUESTIONS = {
         "What did the November 2022 Pretoria agreement provide for, and which of its mechanisms for monitoring and dialogue are still in place?",
         "Which regional and international bodies have spoken on the renewed fighting in northern Ethiopia and along the Ethiopia–Eritrea border, and what have they proposed?",
         "What has helped keep tensions between neighbouring governments from turning into open war, in the Great Lakes or in Southeast Asia, and could any of it apply to Ethiopia and Eritrea?"
+      ]
+    },
+    "south-sudan-aid-access": {
+      dept: "gov", focus: "peace", contested: false,
+      questions: [
+        "The presidential order tells authorities at all levels to remove arbitrary checkpoints and stop charging fees that obstruct aid. Who is responsible for carrying it out, and how will compliance be monitored and reported?",
+        "The UN says 42 humanitarian workers and contractors have been killed and 42 abducted in South Sudan so far this year. What measures to protect aid workers have the UN and the government set out?",
+        "What has worked elsewhere, in the Great Lakes or in Southeast Asia, to keep aid routes open and free of informal fees, and could any of it work in South Sudan?"
       ]
     },
     "hunger-hotspots": {

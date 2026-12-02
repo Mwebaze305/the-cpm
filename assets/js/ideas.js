@@ -18,7 +18,7 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-02",
+  updated: "2026-12-03",
   items: [
     {
       id: "ruzizi-flight",
@@ -49,6 +49,37 @@ window.CPM_IDEAS = {
       sources: [
         { name: "Radio Okapi", date: "2026-12-01", url: "https://www.radiookapi.net/2026/12/01/actualite/securite/combats-frn-fardc-dans-la-ruzizi-des-milliers-de-deplaces-se" },
         { name: "Actualité.cd (OCHA)", date: "2026-11-12", url: "https://actualite.cd/2026/11/12/rdc-la-suite-dintenses-combats-au-sud-kivu-plus-de-323-000-deplaces-enregistres-en" }
+      ]
+    },
+    {
+      id: "checkpoints-and-convoys",
+      date: "2026-12-01",
+      for: ["albert", "badri"],
+      focus: "peace",
+      photo: "juba",
+      dispatch: "south-sudan-aid-access",
+      title: "Clearing the road: South Sudan's order to keep aid moving",
+      story: "The UN on 1 December welcomed an order by South Sudan's President Salva Kiir guaranteeing the unhindered movement of humanitarian convoys, relief flights, and road and river transport across the country, Xinhua reported. The order instructs authorities at all levels to dismantle arbitrary and unauthorised checkpoints and to stop imposing fees or charges that obstruct aid delivery or raise its costs. The UN said insecurity, movement restrictions, administrative obstacles and weather-damaged infrastructure have significantly hampered aid operations this year, and that 42 humanitarian workers and contractors have been killed and another 42 abducted so far this year. FAO and WFP name South Sudan, with Sudan, as the gravest of 16 hunger hotspots, UN News reported on 27 November.",
+      why: "Whether an order made at the centre changes what happens at a roadside checkpoint is a question of public administration, and it decides how quickly humanitarian and community support reaches displaced people and host communities.",
+      angles: [
+        "Follow one aid route, by road or by river, and set out who stops convoys along it and on what authority, as far as sources allow.",
+        "Ask how the order will be carried out and checked at county and local level, and who aid agencies can report a breach to.",
+        "What has worked in Southeast Asia or elsewhere in East Africa to remove informal fees on aid and trade routes, and could it work in South Sudan?"
+      ],
+      titles: [
+        "Forty-Two Killed: The Cost of Delivering Aid in South Sudan",
+        "Lifting the Checkpoints: Can an Order Clear South Sudan's Aid Routes?",
+        "Convoys, Flights and Riverboats: Keeping South Sudan's Aid Moving"
+      ],
+      outline: [
+        "What the order says",
+        "What has slowed aid this year",
+        "Turning an order into practice",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Xinhua (UN in South Sudan)", date: "2026-12-01", url: "https://english.news.cn/20261201/d91fb9641d6344cfab266853be64bbce/c.html" },
+        { name: "UN News (FAO, WFP)", date: "2026-11-27", url: "https://news.un.org/en/story/2026/11/1168893" }
       ]
     },
     {
