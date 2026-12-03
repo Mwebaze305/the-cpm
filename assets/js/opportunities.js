@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-12-02",
+  updated: "2026-12-04",
   items: [
     {
       id: "exchange-of-notes",
@@ -319,7 +319,34 @@ window.CPM_OPPORTUNITIES = {
         th: "ผู้มีสัญชาติประเทศในแอฟริกาตะวันออกหรือตะวันตกที่ศึกษาอย่างน้อยถึงระดับมัธยมในสถาบันในแอฟริกา และจบปริญญาโท หรือกำลังศึกษาปริญญาเอกหรือจบปริญญาเอกมาไม่เกิน 8 ปี ด้านเศรษฐศาสตร์ รัฐศาสตร์ สถิติ ระบาดวิทยาหรือสาธารณสุข หรือสังคมศาสตร์สาขาอื่น สายผู้ปฏิบัติงานสำหรับบุคลากรขององค์กรพัฒนาเอกชน คลังสมอง หรือกระทรวง สายวิชาการสำหรับนักวิชาการที่เริ่มต้นอาชีพ แบบไปประจำเปิดให้ผู้มีสัญชาติประเทศที่กำหนด รวมถึงเอธิโอเปีย เคนยา รวันดา และยูกันดา ผู้ได้รับทุนต้องวางแผนกลับไปทำงานในสถาบันในแอฟริกาตะวันออกหรือตะวันตก",
         sw: "Raia wa nchi za Afrika Mashariki au Magharibi waliosoma angalau hadi sekondari katika taasisi ya Kiafrika, wenye shahada ya uzamili, au wanaosoma shahada ya uzamivu au walioimaliza ndani ya miaka 8, katika uchumi, sayansi ya siasa, takwimu, epidemiolojia au afya ya umma, au sayansi nyingine ya jamii. Njia ya wataalamu ni kwa wafanyakazi wa mashirika yasiyo ya kiserikali, taasisi za utafiti wa sera au wizara za serikali; njia ya kitaaluma ni kwa wasomi wanaoanza taaluma. Chaguo la ana kwa ana ni kwa raia wa nchi zilizoorodheshwa, zikiwemo Ethiopia, Kenya, Rwanda na Uganda. Wanufaika lazima wapange kurejea katika taasisi ya Afrika Mashariki au Magharibi."
       },
-      checked: "2026-11-25"
+      checked: "2026-12-04"
+    },
+    {
+      id: "nus-stanford-sea-2027",
+      type: "fellowship",
+      org: "Shorenstein Asia-Pacific Research Center (APARC), Stanford University, with the National University of Singapore",
+      region: "sea",
+      deadline: "2027-01-25",
+      link: "https://aparc.fsi.stanford.edu/education/fellowship-and-training-opportunities/nus-stanford-fellowship-southeast-asia",
+      title: {
+        en: "Lee Kong Chian NUS–Stanford Fellowship on Contemporary Southeast Asia, 2027–28",
+        fr: "Bourse Lee Kong Chian NUS–Stanford sur l'Asie du Sud-Est contemporaine, 2027–2028",
+        th: "ทุน Lee Kong Chian NUS–Stanford ว่าด้วยเอเชียตะวันออกเฉียงใต้ร่วมสมัย 2027–28",
+        sw: "Ufadhili wa Lee Kong Chian NUS–Stanford kuhusu Kusini-Mashariki mwa Asia ya Kisasa, 2027–28"
+      },
+      summary: {
+        en: "A fellowship of two to three academic quarters at Stanford University's Shorenstein Asia-Pacific Research Center (APARC), between 1 September 2027 and 30 June 2028, for research on contemporary Southeast Asia. It pays a monthly stipend of US$8,000 and one round-trip economy airfare. Apply online by Monday 25 January 2027 (Pacific Time) with a CV, a project statement of up to three pages, a sample of published work in English and three academic referees.",
+        fr: "Une bourse de deux à trois trimestres universitaires au Shorenstein Asia-Pacific Research Center (APARC) de l'université Stanford, entre le 1er septembre 2027 et le 30 juin 2028, pour des recherches sur l'Asie du Sud-Est contemporaine. Elle verse une allocation mensuelle de 8 000 dollars US et un billet d'avion aller-retour en classe économique. Candidatures en ligne jusqu'au lundi 25 janvier 2027 (heure du Pacifique), avec un CV, un projet de trois pages au plus, un exemple de travail publié en anglais et trois référents universitaires.",
+        th: "ทุนวิจัยระยะสองถึงสามภาคการศึกษา ณ ศูนย์วิจัยเอเชีย-แปซิฟิกชอเรนสไตน์ (APARC) มหาวิทยาลัยสแตนฟอร์ด ระหว่างวันที่ 1 กันยายน 2027 ถึง 30 มิถุนายน 2028 สำหรับงานวิจัยเกี่ยวกับเอเชียตะวันออกเฉียงใต้ร่วมสมัย ให้เงินช่วยเหลือรายเดือน 8,000 ดอลลาร์สหรัฐ และตั๋วเครื่องบินชั้นประหยัดไปกลับหนึ่งรอบ สมัครออนไลน์ภายในวันจันทร์ที่ 25 มกราคม 2027 (เวลาแปซิฟิก) พร้อมประวัติย่อ ข้อเสนอโครงการไม่เกินสามหน้า ตัวอย่างผลงานตีพิมพ์ภาษาอังกฤษ และผู้รับรองทางวิชาการสามคน",
+        sw: "Ufadhili wa robo mbili hadi tatu za mwaka wa masomo katika Kituo cha Utafiti wa Asia-Pasifiki cha Shorenstein (APARC) cha Chuo Kikuu cha Stanford, kati ya tarehe 1 Septemba 2027 na 30 Juni 2028, kwa utafiti kuhusu Kusini-Mashariki mwa Asia ya kisasa. Unalipa posho ya kila mwezi ya dola za Marekani 8,000 na tiketi moja ya ndege ya kwenda na kurudi ya daraja la kawaida. Tuma maombi mtandaoni kufikia Jumatatu tarehe 25 Januari 2027 (saa za Pasifiki), pamoja na CV, maelezo ya mradi yasiyozidi kurasa tatu, mfano wa kazi iliyochapishwa kwa Kiingereza na wadhamini watatu wa kitaaluma."
+      },
+      who: {
+        en: "Candidates of all nationalities and career stages with professional backgrounds or positions in the social sciences or humanities, working on contemporary Southeast Asia. Applicants on the NUS track apply through a separate NUS portal.",
+        fr: "Candidats de toutes nationalités et à tous les stades de carrière, issus des sciences sociales ou humaines ou y occupant un poste, travaillant sur l'Asie du Sud-Est contemporaine. Les candidats du volet NUS postulent via un portail distinct de la NUS.",
+        th: "ผู้สมัครทุกสัญชาติและทุกช่วงอาชีพที่มีพื้นฐานหรือตำแหน่งงานด้านสังคมศาสตร์หรือมนุษยศาสตร์ และศึกษาเอเชียตะวันออกเฉียงใต้ร่วมสมัย ผู้สมัครสาย NUS สมัครผ่านระบบของ NUS แยกต่างหาก",
+        sw: "Waombaji wa mataifa yote na hatua zote za taaluma wenye historia ya kitaaluma au nyadhifa katika sayansi ya jamii au ubinadamu, wanaofanya kazi kuhusu Kusini-Mashariki mwa Asia ya kisasa. Waombaji wa njia ya NUS hutuma maombi kupitia mfumo tofauti wa NUS."
+      },
+      checked: "2026-12-04"
     },
     {
       id: "ssrc-apdd-2027",

@@ -13,8 +13,32 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-03",
+  updated: "2026-12-04",
   items: {
+    "sudan-quad": {
+      dept: "gov", focus: "peace", contested: true,
+      questions: [
+        "The UAE left the Quad, saying its call for an immediate ceasefire and a civilian-led transition did not win full consensus. Which groups and forums now work on ending Sudan's war, who takes part in each, and how do they coordinate?",
+        "The UAE says its engagement in Sudan will now be solely humanitarian. How is humanitarian aid to Sudan coordinated, and how do mediation efforts and aid access relate to each other?",
+        "What has helped mediation go forward when several outside groups were working on the same conflict, in the Great Lakes or in ASEAN's approach to Myanmar, and could any of it apply to Sudan?"
+      ]
+    },
+    "uganda-trafficking-sea": {
+      dept: "gov", focus: "peace", contested: false,
+      questions: [
+        "Uganda's foreign ministry reported 1,411 citizens repatriated from Cambodia, 611 from Myanmar and 11 from Laos. Who pays for and organises each step of a return, from release to arrival at home, and what role do IOM and embassies play?",
+        "The minister said Uganda's High Commission in Kuala Lumpur lacks sufficient resources. How do African governments without embassies in Cambodia, Laos or Myanmar provide consular help there?",
+        "What has worked to support survivors after they come home, in East Africa or in Southeast Asia, and could it work for Ugandans returning from scam compounds?"
+      ]
+    },
+    "mekong-arsenic": {
+      dept: "gov", focus: "rivers", contested: false,
+      questions: [
+        "Laos found arsenic slightly above the applicable standard at four sites in Vientiane but did not publish the measurements. How do Laos, Thailand and the Mekong River Commission share water-quality data, and what do they publish for the public?",
+        "Officials warned that arsenic in irrigation water can build up in rice and vegetables, and Thailand plans to publish crop test results on 15 December. What testing of crops and drinking water do authorities on each side of the Mekong carry out?",
+        "What has worked to control pollution from mining upstream on a shared river, in the Nile Basin, the Great Lakes or Southeast Asia, and could it work on the Mekong?"
+      ]
+    },
     "kordofan-displacement": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
@@ -37,22 +61,6 @@ window.CPM_DESK_QUESTIONS = {
         "The presidential order tells authorities at all levels to remove arbitrary checkpoints and stop charging fees that obstruct aid. Who is responsible for carrying it out, and how will compliance be monitored and reported?",
         "The UN says 42 humanitarian workers and contractors have been killed and 42 abducted in South Sudan so far this year. What measures to protect aid workers have the UN and the government set out?",
         "What has worked elsewhere, in the Great Lakes or in Southeast Asia, to keep aid routes open and free of informal fees, and could any of it work in South Sudan?"
-      ]
-    },
-    "hunger-hotspots": {
-      dept: "gov", focus: "health",
-      questions: [
-        "The Hunger Hotspots report warns that drier and hotter conditions threaten crops in north-eastern Uganda as El Niño builds. What early warning and anticipatory action systems does Uganda have for the region, and how did they work in past El Niño years?",
-        "Which households in South Sudan does the report say face the greatest risk, and what assistance reaches them now?",
-        "What anticipatory action against drought has worked in Southeast Asia or elsewhere in Africa, and could it work in north-eastern Uganda or South Sudan?"
-      ]
-    },
-    "sudan-ethiopia-talks": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "Sudan's government set conditions for any host of talks: neutrality, respect for Sudan's sovereignty, and a venue, agenda and facilitator agreed by Sudanese. Which platforms for talks on Sudan's war exist, and who has taken part in each?",
-        "Khartoum urged the African Union to exclude Ethiopia from any arrangements to host or facilitate talks. What role does the AU have in choosing hosts and facilitators for such talks, and how has it made those choices before?",
-        "What has helped mediation go forward when a neighbouring government was accused of backing one side, in the Great Lakes or in ASEAN's approach to Myanmar, and could any of it apply to Sudan?"
       ]
     },
     "sudan-blue-nile": {
@@ -95,14 +103,6 @@ window.CPM_DESK_QUESTIONS = {
         "What has worked to speed up trade at Thailand's land borders that could work at East African border posts such as Busia and Malaba, and what has worked there that Thailand could use?"
       ]
     },
-    "sudan-drones": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "The UN Human Rights Office verified at least 2,230 civilian deaths in Sudan from January to October, more than 1,630 of them in drone strikes, and says the real toll is likely higher. How does it verify deaths, and what does it say limits its counts?",
-        "Drones damaged a UN building in Khartoum on 22 November while UN staff were inside, and OCHA says Sudan's humanitarian appeal is only 51 per cent funded. What protection do humanitarian staff and premises have under international humanitarian law, and what has the UN asked of the parties?",
-        "What has helped protect markets, clinics and other civilian sites during conflicts elsewhere, for example in eastern DR Congo or along the Thai–Myanmar border, and could any of it apply in Sudan?"
-      ]
-    },
     "ebola": {
       dept: "health", focus: "health",
       questions: [
@@ -117,14 +117,6 @@ window.CPM_DESK_QUESTIONS = {
         "OCHA says more than 323,000 people fled in Kalehe and Kabare territories and no aid had reached them by 11 November. What blocks humanitarian access on the roads around Bunyakiri and Hombo, and who negotiates it?",
         "Some families fleeing fighting in the Ruzizi plain tried to reach Burundi through the Kavinvira border post. How are people crossing there received, and what screening and assistance do they find on each side of the border?",
         "What can the AU, the EAC and other mediators do when fighting resumes after a peace deal has been signed, and what has helped ceasefires hold elsewhere, in the Great Lakes or Southeast Asia?"
-      ]
-    },
-    "mekong-cyanide": {
-      dept: "gov", focus: "rivers",
-      questions: [
-        "Lao authorities linked cyanide in the Huai Hin Lai stream to illegal gold ore processing, and Thailand is sampling the Mekong downstream. How do Laos and Thailand test and share water-quality data on tributaries that flow into the Mekong, and what role does the Mekong River Commission play?",
-        "Thailand says it will make the issue a main agenda item at the Mekong–Lancang Cooperation leaders' meeting next month. What could governments agree there on mining chemicals and pollution in shared rivers?",
-        "What has worked to keep chemicals from small-scale gold mining out of shared rivers, in the Great Lakes or in Southeast Asia, and could it work on the Mekong?"
       ]
     },
     "border-rivers": {
