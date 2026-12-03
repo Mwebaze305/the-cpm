@@ -33,8 +33,49 @@
    outlines and briefs are suggestions the team edits. Proposals whose
    deadline has passed hide themselves. English only. */
 window.CPM_DESK_PROPOSALS = {
-  updated: "2026-11-20",
+  updated: "2026-12-04",
   items: [
+    {
+      id: "nus-stanford-sea-2027",
+      apply: "personal",
+      dept: "gov",
+      focus: "peace",
+      contested: false,
+      deadline: "2027-01-25",
+      due: "2027-01-18",
+      title: "An application for the Lee Kong Chian NUS–Stanford Fellowship on Contemporary Southeast Asia",
+      ask: "An online application by Monday 25 January 2027 (Pacific Time), with a CV, a project statement of up to three pages, a proposed schedule, a sample of published work in English and three academic referees, for two to three quarters at Stanford between 1 September 2027 and 30 June 2028 (US$8,000 a month and one round-trip economy airfare).",
+      fit: "The page says candidates of all nationalities and career stages are encouraged to apply, and welcomes professional backgrounds and positions in the social sciences or humanities; the research must be on contemporary Southeast Asia. It is no longer a joint-residency programme, and NUS-track applicants use a separate NUS portal. The applicant needs a published English-language writing sample and three academic referees; check the page for the full requirements before applying.",
+      ideas: [
+        {
+          title: "Southeast Asia's ties with Africa, seen from Bangkok",
+          problem: "Research on Southeast Asia rarely looks at its growing links with Africa: diplomacy, trade, universities and the movement of people.",
+          solution: "A project on how Thailand and ASEAN engage African governments and institutions, built on published sources and interviews, with a paper to finish at Stanford."
+        },
+        {
+          title: "When jobseekers cross two regions",
+          problem: "East Africans have been trafficked into scam compounds in Southeast Asia, and returning them depends on governments in both regions.",
+          solution: "A project on how Southeast Asian governments, embassies and IOM handle the release and return of foreign victims, and what cooperation between the two regions could do."
+        }
+      ],
+      pair: [
+        { id: "aaron", role: "Applies" },
+        { id: "ohn", role: "Reads the drafts" }
+      ],
+      why: "Aaron's field is international relations and policy research; Ohn's is international relations, security and conflict resolution.",
+      outline: [
+        "Project statement: the question and why it matters for Southeast Asia",
+        "Sources and method",
+        "Schedule for two or three quarters at Stanford",
+        "Writing sample and referees",
+        "Documents to gather (check the page)"
+      ],
+      briefs: [
+        { title: "What Africa and Southeast Asia can learn from each other's regional bodies", angle: "What has worked in ASEAN or in the African Union and the EAC to settle disputes between member governments, and what could the other region copy?", contested: false }
+      ],
+      link: "https://aparc.fsi.stanford.edu/education/fellowship-and-training-opportunities/nus-stanford-fellowship-southeast-asia",
+      checked: "2026-12-04"
+    },
     {
       id: "cega-2027",
       apply: "personal",
@@ -72,7 +113,7 @@ window.CPM_DESK_PROPOSALS = {
         { title: "Which programmes reach the poorest?", angle: "What has helped governments in East Africa or Southeast Asia test which anti-poverty programmes work before scaling them up, and what could the other region copy?" }
       ],
       link: "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/",
-      checked: "2026-11-20"
+      checked: "2026-12-04"
     },
     {
       id: "gitoc-mnet-2027",

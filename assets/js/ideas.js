@@ -18,8 +18,136 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-03",
+  updated: "2026-12-04",
   items: [
+    {
+      id: "quad-without-uae",
+      date: "2026-12-02",
+      for: ["ohn"],
+      focus: "peace",
+      photo: "khartoum-confluence",
+      dispatch: "sudan-quad",
+      title: "One fewer mediator: Sudan's peace efforts after the UAE leaves the Quad",
+      story: "The United Arab Emirates withdrew with immediate effect on 2 December from the Quad, whose other members are the United States, Saudi Arabia and Egypt, a group set up to try to end the war in Sudan, The National reported. A foreign ministry representative, Afra Al Hameli, said the UAE's call for an immediate and unconditional ceasefire and a transition to an independent, civilian-led government had not won full consensus within the group, and called it \"a difference in the approach, not in the objective itself\"; the ministry said the UAE's engagement in Sudan would now be solely humanitarian. Anwar Gargash, diplomatic adviser to the UAE's president, said the decision reflected a difference of opinion on the priorities of a solution and its path. A separate group, the Quintet, brings together the UN, the EU, the African Union, the Arab League and IGAD. A week earlier, Sudan's government rejected an offer by Ethiopia's prime minister, Abiy Ahmed, to host talks among Sudan's parties, saying Ethiopia lacked the neutrality needed; it cited allegations that Ethiopia supported the RSF, which Ethiopia denies, Radio Dabanga and The New Arab reported.",
+      why: "Who mediates a war, and through which forum, is a question of international relations, security and conflict resolution; the war has displaced more than 14 million people, the World Food Programme says.",
+      angles: [
+        "Map the forums that work on Sudan's war, the Quad and the Quintet among them, and what each has asked the parties to do.",
+        "How the UAE's move to a solely humanitarian role could affect aid to the displaced, and who coordinates that aid.",
+        "What has helped peace efforts when several groups of mediators worked on the same war, in the Great Lakes or in ASEAN's approach to Myanmar, and what could Sudan's mediators borrow from it?"
+      ],
+      titles: [
+        "Four Became Three: The Quad After the UAE",
+        "Too Many Tables, No Ceasefire: Who Mediates Sudan's War",
+        "From Mediator to Donor: The UAE's New Role in Sudan"
+      ],
+      outline: [
+        "What happened on 2 December",
+        "The forums working on Sudan's war",
+        "What mediation means for the displaced",
+        "What should be done"
+      ],
+      sources: [
+        { name: "The National", date: "2026-12-02", url: "https://www.thenationalnews.com/news/2026/12/02/uae-withdraws-from-sudan-negotiating-quad/" },
+        { name: "The New Arab (SUNA)", date: "2026-11-27", url: "https://www.newarab.com/news/sudan-rules-out-ethiopia-host-national-dialogue" },
+        { name: "Radio Dabanga", date: "2026-11-25", url: "https://www.dabangasudan.org/en/all-news/article/sudan-rejects-ethiopias-initiative-to-host-peace-talks" }
+      ]
+    },
+    {
+      id: "coming-home-from-the-compounds",
+      date: "2026-11-27",
+      for: ["aaron"],
+      focus: "peace",
+      photo: "shwe-kokko",
+      dispatch: "uganda-trafficking-sea",
+      title: "Coming home from the compounds: what Uganda's returns from Southeast Asia ask of two regions",
+      story: "More than 2,030 Ugandans trafficked or stranded in Southeast Asia have returned home, and at least 1,500 are estimated to remain trapped or stranded, The Independent (Kampala) reported, after the Minister of State for Foreign Affairs (Regional Affairs), Kyeyune Haruna Kasolo, gave a statement to Parliament on 25 November. The ministry reported that 1,411 Ugandans have been repatriated from Cambodia, with 21 more awaiting assistance, and 611 from Myanmar, with another 20 expected to return through IOM; 11 have been repatriated from Laos. Partner organisations estimate that between 500 and 1,000 or more Ugandans could still be trapped or stranded in Cambodia. Kasolo said Uganda's High Commission in Kuala Lumpur lacks sufficient resources and asked for supplementary budget allocations, adding: \"Funding is essential, but it cannot, on its own, resolve this challenge.\"",
+      why: "Bringing trafficked citizens home from Southeast Asia depends on relations between governments in Africa and Southeast Asia, on embassies and on IOM; it is a question of policy implementation and of Africa–Southeast Asia cooperation.",
+      angles: [
+        "Follow one return step by step: release, identification, travel documents, the flight home and what happens after arrival.",
+        "What consular help looks like where Uganda has no embassy, and what the minister's request for more resources says about it.",
+        "What has worked to stop fake job offers before people travel, in East Africa or in Southeast Asia, and could the other region use it?"
+      ],
+      titles: [
+        "2,030 Home, 1,500 Still Waiting",
+        "From Kampala to Cambodia and Back: The Long Way Home",
+        "More Than a Flight Home: Uganda's Returnees From the Scam Compounds"
+      ],
+      outline: [
+        "What the minister told Parliament",
+        "How returns from Cambodia, Myanmar and Laos work",
+        "What returnees need after they land",
+        "What should be done"
+      ],
+      sources: [
+        { name: "The Independent, Kampala (via allAfrica), Uganda Ministry of Foreign Affairs", date: "2026-11-27", url: "https://allafrica.com/stories/202611270061.html" }
+      ]
+    },
+    {
+      id: "arsenic-in-vientiane",
+      date: "2026-12-03",
+      for: ["badri"],
+      focus: "rivers",
+      photo: "mekong-laos",
+      dispatch: "mekong-arsenic",
+      title: "Arsenic in the Mekong: who tests a shared river, and who is told",
+      story: "Laos's Ministry of Agriculture and Environment said on 1 December that preliminary tests found arsenic slightly above the applicable standard in Mekong water samples from all four sites tested in Vientiane Capital, in Sikhottabong and Hadxayfong districts, the Laotian Times reported on 3 December; officials did not disclose the exact measurements, and other indicators were within standard limits. Officials advised people not to collect Mekong water for drinking or cooking, warned that arsenic in irrigation water can build up in rice and vegetables, and planned another round of sampling on 4 December; a joint assessment with Thailand and the Mekong River Commission is expected in early December. In Thailand, the government is tightening checks on imports of minerals and toxic waste over pollution in northern rivers and plans to publish crop test results on 15 December, The Nation reported on 1 December. Last month Lao authorities linked cyanide found in the Huai Hin Lai stream in Xieng Khouang province to illegal gold ore processing, the Laotian Times reported.",
+      why: "How governments test a shared river, publish the results and act together on mining upstream is a question of public policy and governance; Thailand and Myanmar are to hold talks on river pollution this month.",
+      angles: [
+        "What the public was told in Vientiane, and what was not published, and how that compares with Thailand's plans to publish crop test results.",
+        "What a joint assessment with the Mekong River Commission can and cannot do, and who acts on its findings.",
+        "What has worked to control pollution from mining upstream on a shared river, in the Nile Basin or the Great Lakes, and could Mekong governments use it?"
+      ],
+      titles: [
+        "Slightly Above the Standard: Arsenic and the Right to Know",
+        "Four Samples in Vientiane, One River for Four Countries",
+        "Before It Reaches the Rice: Arsenic and the Mekong"
+      ],
+      outline: [
+        "What Laos found in Vientiane",
+        "What Thailand and Laos are doing",
+        "Who governs pollution on a shared river",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Laotian Times (Lao Ministry of Agriculture and Environment)", date: "2026-12-03", url: "https://laotiantimes.com/2026/12/03/laos-finds-arsenic-above-safety-threshold-in-mekong-river-samples-in-vientiane" },
+        { name: "The Nation Thailand", date: "2026-12-01", url: "https://www.nationthailand.com/news/general/40074146" },
+        { name: "Khaosod English", date: "2026-12-01", url: "https://www.khaosodenglish.com/politics/2026/12/01/thailand-to-hold-river-pollution-talks-with-myanmar-in-december/" },
+        { name: "Laotian Times", date: "2026-11-23", url: "https://laotiantimes.com/2026/11/23/xieng-khouang-fish-deaths-linked-to-illegal-gold-processing-authorities-say" }
+      ]
+    },
+    {
+      id: "arsenic-rice-health",
+      date: "2026-12-03",
+      for: ["pavious"],
+      focus: "rivers",
+      photo: "mekong-laos",
+      dispatch: "mekong-arsenic",
+      title: "From river to rice: arsenic in the Mekong and the health of people who farm it",
+      story: "Laos's Ministry of Agriculture and Environment said on 1 December that preliminary tests found arsenic slightly above the applicable standard in Mekong water samples from all four sites tested in Vientiane Capital, in Sikhottabong and Hadxayfong districts, the Laotian Times reported on 3 December; officials did not disclose the exact measurements, and other indicators were within standard limits. Officials advised people not to collect Mekong water for drinking or cooking, warned that arsenic in irrigation water can build up in rice and vegetables, and planned another round of sampling on 4 December; a joint assessment with Thailand and the Mekong River Commission is expected in early December. In Thailand, the government is tightening checks on imports of minerals and toxic waste over pollution in northern rivers and plans to publish crop test results on 15 December, The Nation reported on 1 December. Last month Lao authorities linked cyanide found in the Huai Hin Lai stream in Xieng Khouang province to illegal gold ore processing, the Laotian Times reported.",
+      why: "Lao officials warned that arsenic in irrigation water can build up in rice and vegetables; how exposure is measured and prevented is a question for biomedical science and public health.",
+      angles: [
+        "What testing of water, crops and people would show who is exposed, and which laboratories along the Mekong can do it.",
+        "What advice to stop collecting river water for drinking and cooking asks of households without other supplies.",
+        "What has worked to monitor heavy metals in water and food near mining areas, in the Great Lakes or in Southeast Asia, and could it work along the Mekong?"
+      ],
+      titles: [
+        "Arsenic in the Paddy: Testing the Mekong's Food",
+        "Don't Drink the River: What Vientiane's Warning Means",
+        "Measuring Exposure Before It Becomes Illness"
+      ],
+      outline: [
+        "What was found and what was advised",
+        "How arsenic reaches people",
+        "Testing water, crops and people",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Laotian Times (Lao Ministry of Agriculture and Environment)", date: "2026-12-03", url: "https://laotiantimes.com/2026/12/03/laos-finds-arsenic-above-safety-threshold-in-mekong-river-samples-in-vientiane" },
+        { name: "The Nation Thailand", date: "2026-12-01", url: "https://www.nationthailand.com/news/general/40074146" },
+        { name: "Khaosod English", date: "2026-12-01", url: "https://www.khaosodenglish.com/politics/2026/12/01/thailand-to-hold-river-pollution-talks-with-myanmar-in-december/" },
+        { name: "Laotian Times", date: "2026-11-23", url: "https://laotiantimes.com/2026/11/23/xieng-khouang-fish-deaths-linked-to-illegal-gold-processing-authorities-say" }
+      ]
+    },
     {
       id: "ruzizi-flight",
       date: "2026-12-01",
@@ -235,69 +363,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "el-nino-uganda-harvest",
-      date: "2026-11-27",
-      for: ["yidnekachew"],
-      focus: "health",
-      photo: "juba",
-      dispatch: "hunger-hotspots",
-      title: "Before the dry season bites: El Niño, hunger and household welfare",
-      story: "Acute food insecurity is expected to worsen over the next six months in 16 hunger hotspots, FAO and WFP warned on 27 November, UN News reported. Sudan, South Sudan, Somalia, northern Nigeria and Yemen face the most severe food crises, and the gravest situations are in Sudan and South Sudan, where famine risks have been identified. Conflict and violence are the main drivers in 12 of the 16 hotspots. UN News reported that El Niño is intensifying and could become one of the strongest on record, and that drier and hotter conditions threaten crops in north-eastern Uganda, among other places.",
-      why: "Early warnings of hunger are a question of poverty and welfare: what households lose before help arrives, and what anticipatory action costs compared with a late response.",
-      angles: [
-        "Explain what a hunger hotspot warning is, and what it asks governments and donors to do before conditions worsen.",
-        "Look at what drier, hotter conditions could mean for household food and income in north-eastern Uganda, using the report and official data.",
-        "What anticipatory action against drought has worked in Southeast Asia or elsewhere in Africa, and could it work in north-eastern Uganda or South Sudan?"
-      ],
-      titles: [
-        "Before the Dry Season Bites: Acting Early in North-Eastern Uganda",
-        "Sixteen Warnings: What the Hunger Hotspots Report Asks of Us",
-        "Hunger Foretold: El Niño and the Cost of Waiting"
-      ],
-      outline: [
-        "What the report warns",
-        "Where the Great Lakes and the Nile Basin stand",
-        "What acting early would cost, and save",
-        "What should be done"
-      ],
-      sources: [
-        { name: "UN News (FAO, WFP)", date: "2026-11-27", url: "https://news.un.org/en/story/2026/11/1168893" }
-      ]
-    },
-    {
-      id: "sudan-talks-host",
-      date: "2026-11-27",
-      for: ["aaron", "ohn"],
-      focus: "peace",
-      photo: "au-addis",
-      dispatch: "sudan-ethiopia-talks",
-      title: "Who hosts the talks? Sudan's conditions for a mediator",
-      story: "Sudan's government has rejected an offer by Ethiopia's prime minister, Abiy Ahmed, to host and facilitate an inclusive dialogue among Sudan's military, political and civilian parties, Radio Dabanga reported on 25 November. In a statement carried by the Sudan News Agency, it said Ethiopia lacked the neutrality needed to host talks, citing allegations that Ethiopia supported the RSF and that drones had been launched from its territory, and urged the African Union to exclude Ethiopia from any arrangements to host or facilitate them, Asharq Al-Awsat and The New Arab reported. It called for an independent investigation and said Sudanese must agree on the venue, agenda and facilitator themselves. Ethiopia denies the allegations, Radio Dabanga reported. Abiy said the dialogue would aim to end the war, launch a political process and agree on a broadly accepted national unity government, and recalled Ethiopia's role in bringing Sudan's military and civilian leaders together in 2019; his statement gave no start date or ceasefire mechanism, Asharq Al-Awsat reported. The RSF-aligned Tasis alliance and the civilian coalition Sumoud welcomed the offer.",
-      why: "Who may host and facilitate talks, and who decides, is a question of intergovernmental relations and mediation through the African Union, in a war whose fighting has reached Sudan's border with Ethiopia.",
-      angles: [
-        "Set out the conditions Sudan's government named for a host, and what each would mean in practice for any mediator.",
-        "Map the platforms for talks on Sudan's war and who has taken part in each, without judging which is right.",
-        "What has helped mediation go forward when a neighbouring government was accused of backing one side, in the Great Lakes or in ASEAN's approach to Myanmar, and could it help in Sudan?"
-      ],
-      titles: [
-        "A Table Without a Host: Sudan's Conditions for Talks",
-        "Neutral Ground: Who Can Mediate Sudan's War?",
-        "Venue, Agenda, Facilitator: The Three Questions Before Any Sudan Talks"
-      ],
-      outline: [
-        "What Ethiopia offered and what Sudan replied",
-        "The conditions for a host",
-        "The platforms for talks so far",
-        "What mediation elsewhere shows",
-        "What should be done"
-      ],
-      sources: [
-        { name: "The New Arab (SUNA)", date: "2026-11-27", url: "https://www.newarab.com/news/sudan-rules-out-ethiopia-host-national-dialogue" },
-        { name: "Asharq Al-Awsat (SUNA)", date: "2026-11-26", url: "https://english.aawsat.com/arab-world/5345876-khartoum-rejects-addis-ababa%E2%80%99s-initiative-end-sudan%E2%80%99s-war" },
-        { name: "Radio Dabanga", date: "2026-11-25", url: "https://www.dabangasudan.org/en/all-news/article/sudan-rejects-ethiopias-initiative-to-host-peace-talks" }
-      ]
-    },
-    {
       id: "nile-two-texts",
       date: "2026-11-24",
       for: ["aaron"],
@@ -358,70 +423,6 @@ window.CPM_IDEAS = {
         { name: "AFP (via Arab News)", date: "2026-11-25", url: "https://www.arabnews.pk/middle-east/drone-attack-in-southeast-sudan-kills-14-medical-source-3008046" },
         { name: "Asharq Al-Awsat", date: "2026-11-21", url: "https://english.aawsat.com/arab-world/5343858-sudans-tasis-alliance-seizes-blue-nile%E2%80%99s-strategic-bau-district" },
         { name: "Radio Dabanga (IOM)", date: "2026-11-30", url: "https://www.dabangasudan.org/en/all-news/article/fighting-intensifies-as-sudans-warring-parties-both-claim-control-of-blue-nile-territories" }
-      ]
-    },
-    {
-      id: "mekong-cyanide-governance",
-      date: "2026-11-24",
-      for: ["badri"],
-      focus: "rivers",
-      photo: "mekong-laos",
-      dispatch: "mekong-cyanide",
-      title: "Cyanide upstream: how Thailand and Laos watch a river they share",
-      story: "Villagers in Paek district, Xieng Khouang province, Laos, found dead fish in the Huai Hin Lai stream on 8 November. Lao authorities found cyanide above national safety limits, collected 47 kilograms of dead fish on 12 November and found levels within national standards in a second round of tests that day, but still warned residents not to eat fish or plants from the area, the Laotian Times reported. A district task force said on 19 November that the contamination was linked to illegal gold ore processing, and the removal of ore tailings from the site was completed on 17 November. On 24 November Thailand's deputy government spokesperson said the Pollution Control Department sampled the Mekong in Nong Khai province on 9 and 10 November and is sampling in Nong Khai, Bueng Kan and Nakhon Phanom from 23 to 27 November; the site is about 285 km from where the Nam Ngum joins the Mekong, and the Mekong at Phon Phisai is unlikely to be affected, though the assessment is not final, The Nation reported. Deputy Prime Minister Songsak Thongsri said Thailand is ready for talks with Laos and will make the issue a main agenda item at the Mekong–Lancang Cooperation leaders' meeting in China next month, Thai PBS World reported.",
-      why: "Pollution from mining on a tributary in one country can reach a river several countries share; how governments test the water, share results and act together is a question of public policy and governance on shared rivers.",
-      angles: [
-        "Who tests the water, and who is told: how results from Lao and Thai sampling are shared, with each other and with the people who live along the river.",
-        "Thailand plans to raise the issue at the Mekong–Lancang leaders' meeting: what a regional agreement on mining chemicals could include, and who would enforce it.",
-        "What has worked elsewhere, in the Great Lakes or in Southeast Asia, to control the chemicals used in small-scale gold mining near shared rivers, and could it work on the Mekong?"
-      ],
-      titles: [
-        "285 Kilometres Upstream: Cyanide, Gold and the Mekong",
-        "Dead Fish in Xieng Khouang, Water Tests in Nong Khai",
-        "Gold Ore, Cyanide and a River Two Countries Share"
-      ],
-      outline: [
-        "What was found in the Huai Hin Lai stream",
-        "How Laos and Thailand responded",
-        "Who governs pollution on the Mekong's tributaries",
-        "What should be done"
-      ],
-      sources: [
-        { name: "The Nation Thailand", date: "2026-11-24", url: "https://www.nationthailand.com/news/general/40073866" },
-        { name: "Thai PBS World", date: "2026-11-24", url: "https://www.thaipbsworld.com/around-thailand/573212" },
-        { name: "Laotian Times", date: "2026-11-23", url: "https://laotiantimes.com/2026/11/23/xieng-khouang-fish-deaths-linked-to-illegal-gold-processing-authorities-say" }
-      ]
-    },
-    {
-      id: "cyanide-fish-health",
-      date: "2026-11-24",
-      for: ["pavious"],
-      focus: "rivers",
-      photo: "mekong-laos",
-      dispatch: "mekong-cyanide",
-      title: "Do not eat the fish: health advice after cyanide in a Lao stream",
-      story: "Villagers in Paek district, Xieng Khouang province, Laos, found dead fish in the Huai Hin Lai stream on 8 November. Lao authorities found cyanide above national safety limits, collected 47 kilograms of dead fish on 12 November and found levels within national standards in a second round of tests that day, but still warned residents not to eat fish or plants from the area, the Laotian Times reported. A district task force said on 19 November that the contamination was linked to illegal gold ore processing, and the removal of ore tailings from the site was completed on 17 November. On 24 November Thailand's deputy government spokesperson said the Pollution Control Department sampled the Mekong in Nong Khai province on 9 and 10 November and is sampling in Nong Khai, Bueng Kan and Nakhon Phanom from 23 to 27 November; the site is about 285 km from where the Nam Ngum joins the Mekong, and the Mekong at Phon Phisai is unlikely to be affected, though the assessment is not final, The Nation reported. Deputy Prime Minister Songsak Thongsri said Thailand is ready for talks with Laos and will make the issue a main agenda item at the Mekong–Lancang Cooperation leaders' meeting in China next month, Thai PBS World reported.",
-      why: "When a stream is contaminated, the people who fish and farm along it are the first exposed; how officials test water and food and advise residents is a question of environmental and occupational health on shared rivers.",
-      angles: [
-        "What the advice not to eat fish or plants from the area means for villagers who depend on the stream, and how officials decide when it can be lifted.",
-        "How exposure to chemicals used in gold ore processing is tested in water, fish and people, and who does the testing on each side of the Mekong.",
-        "What has protected people living near small-scale gold mining in one region, in Africa or Southeast Asia, that could protect people along the Mekong?"
-      ],
-      titles: [
-        "Forty-Seven Kilograms of Dead Fish: Cyanide in Xieng Khouang",
-        "Within Limits, Still Off the Menu: Fish After Cyanide in the Huai Hin Lai",
-        "Gold Ore and Dinner Plates: Health on a Contaminated Stream"
-      ],
-      outline: [
-        "What happened on the Huai Hin Lai",
-        "Who is exposed, and how",
-        "Testing water, fish and people",
-        "What should be done"
-      ],
-      sources: [
-        { name: "The Nation Thailand", date: "2026-11-24", url: "https://www.nationthailand.com/news/general/40073866" },
-        { name: "Thai PBS World", date: "2026-11-24", url: "https://www.thaipbsworld.com/around-thailand/573212" },
-        { name: "Laotian Times", date: "2026-11-23", url: "https://laotiantimes.com/2026/11/23/xieng-khouang-fish-deaths-linked-to-illegal-gold-processing-authorities-say" }
       ]
     },
     {
