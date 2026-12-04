@@ -18,17 +18,78 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-04",
+  updated: "2026-12-05",
   items: [
     {
+      id: "cutting-the-line",
+      date: "2026-12-04",
+      for: ["ohn"],
+      focus: "peace",
+      photo: "shwe-kokko",
+      dispatch: "scam-disruption-week",
+      title: "Cutting the line: a joint operation against Myanmar's scam centres",
+      story: "Thailand's Anti Cyber Scam Centre, part of the Royal Thai Police, and the FBI cut illegal internet and phone connections to 40 scam centres in Myanmar during an operation called Disruption Week Bangkok, held from 2 to 4 December, Thaiger reported. Results announced on 3 December included 50 arrests in connection with 36 online fraud cases, 422 digital wallets linked to scam networks identified, about 231 million baht (US$6.8 million) in digital currency frozen, and at least 1,210 IP addresses linked to scam compounds identified. More than 30 organisations took part, including law enforcement agencies from 12 countries and companies including Meta, SpaceX, TRM Labs, Silent Push and Chainalysis.",
+      why: "Scam compounds sit in conflict zones across a border, so acting against them depends on security cooperation between states and with private companies, which is a question of international relations, security and conflict resolution.",
+      angles: [
+        "Who did what in the operation: which agencies and companies took part, and what each can do from outside Myanmar.",
+        "What cutting connections and freezing wallets can and cannot change for the people held inside the compounds.",
+        "What has worked in one region to cut the money and communications of cross-border criminal networks, in Southeast Asia or East Africa, and could it work in the other?"
+      ],
+      titles: [
+        "Forty Centres Gone Dark",
+        "Pulling the Plug: Police, Platforms and the Scam Compounds",
+        "Frozen Wallets, Cut Cables: What a Week of Disruption Can Do"
+      ],
+      outline: [
+        "What the operation did",
+        "Who took part, and under which powers",
+        "What it means for people inside the compounds",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Thaiger (Royal Thai Police)", date: "2026-12-04", url: "https://thethaiger.com/news/national/thai-police-fbi-meta-myanmar-scam-centres" }
+      ]
+    },
+    {
+      id: "checking-every-crate",
+      date: "2026-12-04",
+      for: ["yidnekachew"],
+      focus: "trade",
+      photo: "mae-sai-towns",
+      dispatch: "border-rivers",
+      title: "Checking every crate: food safety, farmers and trade at the Thai–Myanmar border",
+      story: "On 3 December Thailand's agriculture ministry ordered its plant, animal and fisheries checkpoints to inspect all agricultural imports, with particular attention to goods from Myanmar and other countries where heavy-metal contamination is a concern, and to refuse consignments that fail food-safety standards, The Nation reported. The order aims to protect consumers' health, protect Thai farmers from unfair competition and press exporters to deal with cross-border pollution, the report said. In Chiang Rai, officials have collected 350 samples of soil, water and farm produce from 65 subdistricts along more than 150 km of the Kok, Sai and Ruak river basins, with results expected in mid-December; a separate study by Rajamangala University of Technology Lanna found that all 10 rice samples from Mae Sai met international limits for inorganic arsenic. Under a three-zone plan, crops above the limits in red zones would be bought and destroyed, The Nation said.",
+      why: "Food-safety checks at a border bear on farm incomes, prices and trade on both sides, and buying and destroying contaminated crops is a welfare question for farming households.",
+      angles: [
+        "What 100 per cent inspection means in practice at a busy land border, and what it could cost traders and farmers.",
+        "How the red, yellow and green zones would work for farming households, and who pays when crops are destroyed.",
+        "What has worked elsewhere to keep cross-border food trade safe without shutting it down, in the EAC or ASEAN, and could it work at the Thai–Myanmar border?"
+      ],
+      titles: [
+        "Every Crate Checked: Thailand's New Rule at the Myanmar Border",
+        "Red, Yellow, Green: Mapping Farms Along a Polluted River",
+        "Safe Food, Open Border: Can Thailand Have Both?"
+      ],
+      outline: [
+        "What the order requires",
+        "Who it affects on each side of the border",
+        "The zones and what they mean for farmers",
+        "Lessons from other borders",
+        "What should be done"
+      ],
+      sources: [
+        { name: "The Nation Thailand", date: "2026-12-04", url: "https://www.nationthailand.com/news/general/40074246" }
+      ]
+    },
+    {
       id: "quad-without-uae",
-      date: "2026-12-02",
+      date: "2026-12-03",
       for: ["ohn"],
       focus: "peace",
       photo: "khartoum-confluence",
       dispatch: "sudan-quad",
       title: "One fewer mediator: Sudan's peace efforts after the UAE leaves the Quad",
-      story: "The United Arab Emirates withdrew with immediate effect on 2 December from the Quad, whose other members are the United States, Saudi Arabia and Egypt, a group set up to try to end the war in Sudan, The National reported. A foreign ministry representative, Afra Al Hameli, said the UAE's call for an immediate and unconditional ceasefire and a transition to an independent, civilian-led government had not won full consensus within the group, and called it \"a difference in the approach, not in the objective itself\"; the ministry said the UAE's engagement in Sudan would now be solely humanitarian. Anwar Gargash, diplomatic adviser to the UAE's president, said the decision reflected a difference of opinion on the priorities of a solution and its path. A separate group, the Quintet, brings together the UN, the EU, the African Union, the Arab League and IGAD. A week earlier, Sudan's government rejected an offer by Ethiopia's prime minister, Abiy Ahmed, to host talks among Sudan's parties, saying Ethiopia lacked the neutrality needed; it cited allegations that Ethiopia supported the RSF, which Ethiopia denies, Radio Dabanga and The New Arab reported.",
+      story: "The United Arab Emirates withdrew with immediate effect on 2 December from the Quad, whose other members are the United States, Saudi Arabia and Egypt, a group set up to try to end the war in Sudan, The National reported. A foreign ministry representative, Afra Al Hameli, said the UAE's call for an immediate and unconditional ceasefire and a transition to an independent, civilian-led government had not won full consensus within the group, and called it \"a difference in the approach, not in the objective itself\"; the ministry said the UAE's engagement in Sudan would now be solely humanitarian. Anwar Gargash, diplomatic adviser to the UAE's president, said the decision reflected a difference of opinion on the priorities of a solution and its path. On 3 December Sudan's foreign ministry welcomed the UAE's withdrawal, saying it would let Khartoum engage more positively with the remaining members, and said it hoped the move would be followed by \"practical steps demonstrating an end to interference in Sudan's internal affairs\", Al Jazeera reported, citing AFP and Reuters; the UAE has been accused of backing the RSF, which it denies. A separate group, the Quintet, brings together the UN, the EU, the African Union, the Arab League and IGAD. A week earlier, Sudan's government rejected an offer by Ethiopia's prime minister, Abiy Ahmed, to host talks among Sudan's parties, saying Ethiopia lacked the neutrality needed; it cited allegations that Ethiopia supported the RSF, which Ethiopia denies, Radio Dabanga and The New Arab reported.",
       why: "Who mediates a war, and through which forum, is a question of international relations, security and conflict resolution; the war has displaced more than 14 million people, the World Food Programme says.",
       angles: [
         "Map the forums that work on Sudan's war, the Quad and the Quintet among them, and what each has asked the parties to do.",
@@ -47,6 +108,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "Al Jazeera (AFP, Reuters)", date: "2026-12-03", url: "https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs" },
         { name: "The National", date: "2026-12-02", url: "https://www.thenationalnews.com/news/2026/12/02/uae-withdraws-from-sudan-negotiating-quad/" },
         { name: "The New Arab (SUNA)", date: "2026-11-27", url: "https://www.newarab.com/news/sudan-rules-out-ethiopia-host-national-dialogue" },
         { name: "Radio Dabanga", date: "2026-11-25", url: "https://www.dabangasudan.org/en/all-news/article/sudan-rejects-ethiopias-initiative-to-host-peace-talks" }
@@ -150,13 +212,13 @@ window.CPM_IDEAS = {
     },
     {
       id: "ruzizi-flight",
-      date: "2026-12-01",
+      date: "2026-12-04",
       for: ["albert", "ohn"],
       focus: "peace",
       photo: "bukavu",
       dispatch: "drc-south-kivu",
       title: "Towards Uvira and the border: families fleeing the Ruzizi plain",
-      story: "Thousands of families fled fighting on 30 November between the Congolese army (FARDC) and the FRN, the former AFC/M23, in the Ruzizi plain in South Kivu, Radio Okapi reported on 1 December. It said the FRN had taken several localities in two days, including Luvungi, Bwegera, Luberizi, Mutarule and Nyakabere, and local sources said a line of resistance had been set up at Sange, about 38 km from Uvira. Some of the displaced gathered at Kala village, about 10 km from central Uvira, while others tried to reach Burundi through the Kavinvira border post. Earlier in November, OCHA said more than 323,000 people had fled their homes in Kalehe and Kabare territories after clashes between the FRN and the army, Actualité.cd reported.",
+      story: "Thousands of families fled fighting on 30 November between the Congolese army (FARDC) and the FRN, the former AFC/M23, in the Ruzizi plain in South Kivu, Radio Okapi reported on 1 December. It said the FRN had taken several localities in two days, including Luvungi, Bwegera, Luberizi, Mutarule and Nyakabere, and local sources said a line of resistance had been set up at Sange, about 38 km from Uvira. Some of the displaced gathered at Kala village, about 10 km from central Uvira, while others tried to reach Burundi through the Kavinvira border post. At least 6,000 Congolese refugees had crossed into Burundi through the Gatumba border post as of 2 December, local officials told AP, after the FRN took Luvungi while advancing towards Uvira. Prices of maize, cassava, bananas and several spices in Uvira rose by 10,000 to 15,000 Congolese francs in recent days, Radio Okapi reported on 3 December. Earlier in November, OCHA said more than 323,000 people had fled their homes in Kalehe and Kabare territories after clashes between the FRN and the army, Actualité.cd reported.",
       why: "People fleeing towards a border need shelter, screening and support on both sides of it, which bears on humanitarian and community support for people on the move and on how neighbouring governments in the Great Lakes deal with conflict that crosses borders.",
       angles: [
         "Follow the routes people are taking from the Ruzizi plain, to Kala near Uvira or across the Kavinvira border post, and ask who receives them at each stop.",
@@ -164,7 +226,7 @@ window.CPM_IDEAS = {
         "What has worked on the Thai–Myanmar border to receive people fleeing fighting quickly and safely, and could any of it work at the DR Congo–Burundi border?"
       ],
       titles: [
-        "Thirty-Eight Kilometres from Uvira",
+        "Six Thousand Through Gatumba",
         "From Luvungi to Kavinvira: A Plain on the Move",
         "When the Front Line Reaches the Border Post"
       ],
@@ -175,6 +237,8 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "AP (via myMotherLode.com)", date: "2026-12-04", url: "https://mymotherlode.com/news/world/11363960/congos-rebel-violence-rages-on-a-year-after-trump-said-he-ended-it.html" },
+        { name: "Radio Okapi", date: "2026-12-03", url: "https://www.radiookapi.net/2026/12/03/actualite/securite/combats-fardc-frn-les-prix-galopent-sur-le-marche-duvira" },
         { name: "Radio Okapi", date: "2026-12-01", url: "https://www.radiookapi.net/2026/12/01/actualite/securite/combats-frn-fardc-dans-la-ruzizi-des-milliers-de-deplaces-se" },
         { name: "Actualité.cd (OCHA)", date: "2026-11-12", url: "https://actualite.cd/2026/11/12/rdc-la-suite-dintenses-combats-au-sud-kivu-plus-de-323-000-deplaces-enregistres-en" }
       ]
@@ -268,37 +332,6 @@ window.CPM_IDEAS = {
       ],
       sources: [
         { name: "East African Community", date: "2026-11-30", url: "https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa" }
-      ]
-    },
-    {
-      id: "myawaddy-crossings",
-      date: "2026-11-28",
-      for: ["ohn"],
-      focus: "peace",
-      photo: "moei-bridge",
-      dispatch: "myawaddy-raids",
-      title: "Across the Moei by night: what happens after a raid in Myawaddy",
-      story: "Thai authorities detained 41 Thai nationals, 27 men and 14 women, near the first Thai–Myanmar Friendship Bridge in Mae Sot on the evening of 27 November after they crossed the Moei River outside official checkpoints, Khaosod English reported. They crossed after Myanmar troops, immigration officers and police raided casinos and suspected scam operations in Myawaddy before dawn that day; Myanmar authorities reportedly detained at least 100 people for questioning. All 41 were handed over for legal action over the unauthorised crossing. At the ACMECS summit in Hanoi on 28 November, Prime Minister Anutin Charnvirakul said Thailand had assisted and repatriated more than 10,000 people of nearly 50 nationalities after scam-centre operations, and proposed an ACMECS taskforce on online scams.",
-      why: "Raids, unofficial crossings and repatriation at a conflict-affected border test security cooperation between neighbouring governments and how they separate victims from suspects.",
-      angles: [
-        "Trace what happens to people found at a raided site, from screening to prosecution or repatriation, on each side of the border.",
-        "Ask what an ACMECS taskforce on online scams could do that existing bilateral and ASEAN arrangements do not.",
-        "What has worked in one region to coordinate police and immigration across a border against organised crime, in the Great Lakes or the Mekong, and could it work in the other?"
-      ],
-      titles: [
-        "Forty-One Across the River: The Day After the Myawaddy Raids",
-        "Raid, Cross, Detain: Who Sorts Victims from Suspects at Mae Sot?",
-        "10,000 Sent Home and Counting: The Scam Centres and the Mekong's Neighbours"
-      ],
-      outline: [
-        "The raids and the crossing",
-        "Screening, prosecution and repatriation",
-        "What the ACMECS taskforce could add",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Khaosod English", date: "2026-11-28", url: "https://www.khaosodenglish.com/news/2026/11/28/thailand-detains-41-thais-in-mae-sot-after-myawaddy-casino-raids/" },
-        { name: "Khaosod English", date: "2026-11-28", url: "https://www.khaosodenglish.com/news/2026/11/28/anutin-urges-five-acmecs-nations-to-tackle-cross-border-pollution-and-online-scams/" }
       ]
     },
     {
@@ -423,38 +456,6 @@ window.CPM_IDEAS = {
         { name: "AFP (via Arab News)", date: "2026-11-25", url: "https://www.arabnews.pk/middle-east/drone-attack-in-southeast-sudan-kills-14-medical-source-3008046" },
         { name: "Asharq Al-Awsat", date: "2026-11-21", url: "https://english.aawsat.com/arab-world/5343858-sudans-tasis-alliance-seizes-blue-nile%E2%80%99s-strategic-bau-district" },
         { name: "Radio Dabanga (IOM)", date: "2026-11-30", url: "https://www.dabangasudan.org/en/all-news/article/fighting-intensifies-as-sudans-warring-parties-both-claim-control-of-blue-nile-territories" }
-      ]
-    },
-    {
-      id: "transit-over-border",
-      date: "2026-11-27",
-      for: ["yidnekachew"],
-      focus: "trade",
-      photo: "moei-bridge",
-      dispatch: "thai-border-trade",
-      title: "Passing through: Thailand's transit trade and the border towns it crosses",
-      story: "Thailand's border and transit trade rose 22.6 per cent year on year to just over 2 trillion baht in January to October 2026, passing a target originally set for 2027, according to figures released on 27 November by Arada Fuangtong, director-general of the Department of Foreign Trade, The Nation reported. Direct border trade with the four land neighbours fell 0.8 per cent to 761.14 billion baht over the ten months, while transit trade with third countries, led by China, Singapore and Vietnam, reached 1.239 trillion baht. In October, border trade rose 36.2 per cent to 89.02 billion baht, including 17.80 billion baht with Myanmar, up 27.5 per cent. On 14 November The Nation reported that the department credited digitised export documents, streamlined customs procedures and upgraded road and rail links to Laos and China, and that trade with Myanmar began recovering in August after 12 months of contraction.",
-      why: "Who gains when trade grows mostly in transit rather than at the border is a question for development economics: it bears on jobs and incomes in border districts and on how regional integration reaches households.",
-      angles: [
-        "Transit and border trade side by side: what the two figures measure, and why one grew while the other fell.",
-        "What border towns such as Mae Sot gain or miss when more goods pass through rather than trade locally.",
-        "What has worked at Thailand's land borders, such as digitised export papers, that could work at East African posts such as Busia and Malaba, and what would it take?"
-      ],
-      titles: [
-        "Two Trillion Baht, Mostly Passing Through",
-        "Faster Papers at the Border: What Thailand Credits for Its Trade Record",
-        "From Mae Sot to Busia: Lessons From Thailand's Land Borders"
-      ],
-      outline: [
-        "What the ten-month figures show",
-        "Border trade and transit trade",
-        "What changed at the crossings",
-        "Lessons for East African border posts",
-        "What should be done"
-      ],
-      sources: [
-        { name: "The Nation Thailand (Department of Foreign Trade)", date: "2026-11-27", url: "https://www.nationthailand.com/business/trade/40073994" },
-        { name: "The Nation Thailand (Thansettakij, Department of Foreign Trade)", date: "2026-11-14", url: "https://www.nationthailand.com/business/trade/40073502" }
       ]
     },
     {
