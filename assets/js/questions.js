@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-04",
+  updated: "2026-12-05",
   items: {
     "sudan-quad": {
       dept: "gov", focus: "peace", contested: true,
@@ -79,12 +79,12 @@ window.CPM_DESK_QUESTIONS = {
         "How have other neighbours settled land or sea boundaries, through direct talks or third parties, in Africa or Southeast Asia, and what made those settlements hold?"
       ]
     },
-    "myawaddy-raids": {
+    "scam-disruption-week": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
-        "Thailand detained 41 Thais who crossed the Moei outside official checkpoints after raids in Myawaddy. What procedures do Thailand and Myanmar use to screen people leaving scam sites, and how do they tell victims of trafficking from suspects?",
-        "Thailand says it has assisted and repatriated more than 10,000 people of nearly 50 nationalities after scam-centre operations. How are repatriations arranged with the countries of origin, including those in Africa, and who pays for them?",
-        "What has worked in one region to stop recruitment into scam compounds, for example in East Africa or the Mekong, and could it work in the other?"
+        "Thai police and the FBI say they cut internet and phone links to 40 scam centres in Myanmar, with more than 30 organisations from 12 countries and several companies taking part. How is such a joint operation organised, and which laws let each partner act across a border?",
+        "The operation froze about 231 million baht in digital currency and identified 422 digital wallets. What happens to frozen funds, and can any of it reach victims, including people trafficked into the compounds?",
+        "What has worked in one region to cut the money and communications that scam networks rely on, in Southeast Asia or East Africa, and could it work in the other?"
       ]
     },
     "eac-council": {
@@ -93,14 +93,6 @@ window.CPM_DESK_QUESTIONS = {
         "The EAC Council adopted an amendment bill on eliminating non-tariff barriers. What does the current law provide, and which barriers do traders at border posts such as Busia and Malaba report most often?",
         "What do the new EAC regulations on portable social security benefits mean for a worker who moves from one member state to another, and how will member states apply them?",
         "What has worked in ASEAN to cut non-tariff barriers or to let workers carry social security across borders, and could it work in the EAC?"
-      ]
-    },
-    "thai-border-trade": {
-      dept: "gov", focus: "trade",
-      questions: [
-        "Thailand's direct border trade with its four land neighbours fell 0.8 per cent in January to October 2026 while transit trade with third countries reached 1.239 trillion baht. Which goods and crossings account for the growth in transit trade, and what does it mean for border towns?",
-        "The Department of Foreign Trade credits digitised export documents, streamlined customs procedures and upgraded road and rail links to Laos and China. Which of these measures have been put in place at which crossings, and how have they been measured?",
-        "What has worked to speed up trade at Thailand's land borders that could work at East African border posts such as Busia and Malaba, and what has worked there that Thailand could use?"
       ]
     },
     "ebola": {
@@ -115,14 +107,14 @@ window.CPM_DESK_QUESTIONS = {
       dept: "gov", focus: "peace", contested: true,
       questions: [
         "OCHA says more than 323,000 people fled in Kalehe and Kabare territories and no aid had reached them by 11 November. What blocks humanitarian access on the roads around Bunyakiri and Hombo, and who negotiates it?",
-        "Some families fleeing fighting in the Ruzizi plain tried to reach Burundi through the Kavinvira border post. How are people crossing there received, and what screening and assistance do they find on each side of the border?",
+        "At least 6,000 Congolese refugees had crossed into Burundi through the Gatumba border post by 2 December, local officials told AP, and refugees said they had not yet received assistance. How are people crossing there received, and what screening and assistance do they find on each side of the border?",
         "What can the AU, the EAC and other mediators do when fighting resumes after a peace deal has been signed, and what has helped ceasefires hold elsewhere, in the Great Lakes or Southeast Asia?"
       ]
     },
     "border-rivers": {
       dept: "gov", focus: "rivers",
       questions: [
-        "Thailand and Myanmar agreed in principle on joint sampling at four points on the Kok and two on the Sai in each country, with data exchanged at least twice a year. What would make that plan work, and who would see the results?",
+        "Thailand ordered checks on all agricultural imports, with particular attention to goods from Myanmar, and is testing 350 samples of soil, water and produce from 65 subdistricts in Chiang Rai. How do food-safety checks at the border work, and how will results reach farmers and consumers?",
         "Myanmar declined Thailand's request to suspend the mines for six months, but agreed to seek approval for six joint monitoring stations upstream of the border. How would those stations be run, who would see their results, and what would each government need to act on them?",
         "What has worked elsewhere when pollution from mining crosses a border into a shared river, for example on the Mekong or on rivers shared in the Great Lakes, and could it work here?"
       ]
