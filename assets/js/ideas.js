@@ -18,8 +18,100 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-05",
+  updated: "2026-12-06",
   items: [
+    {
+      id: "aid-under-the-drones",
+      date: "2026-12-03",
+      for: ["albert"],
+      focus: "peace",
+      photo: "khartoum-confluence",
+      dispatch: "sudan-nyala-aid",
+      title: "When the aid house is hit: protecting the people who reach Sudan's displaced",
+      story: "A drone hit a humanitarian guesthouse in Nyala on the night of 2 December while UN and NGO staff, including Sudan's Deputy Humanitarian Coordinator, were inside, UN News reported. Denise Brown, the UN's Resident and Humanitarian Coordinator in Sudan, said: \"We are not a legitimate target.\" UN Secretary-General António Guterres called for accountability for attacks on aid workers and facilities. WHO has verified 33 attacks on health care in Sudan this year, including by drones, with 198 deaths and 330 injuries; its representative in Sudan said drone-caused power cuts and fuel shortages are affecting surgery, dialysis and intensive care.",
+      why: "Humanitarian and community support depends on aid workers being able to reach people: the UN says 9 million people are internally displaced in Sudan and nearly 5 million are refugees, mainly in Chad, South Sudan and Egypt.",
+      angles: [
+        "How aid agencies decide whether staff can stay and work after an attack, and what that means for the displaced families they serve.",
+        "What drone strikes on power and fuel mean for hospitals that serve displaced people, using WHO's figures.",
+        "What has helped protect aid workers and keep help reaching displaced people during a conflict in Southeast Asia or the Great Lakes, and could it work in Sudan?"
+      ],
+      titles: [
+        "Not a Target: Aid Workers in Sudan's Drone War",
+        "Lights Out in the Wards: Drones, Fuel and Sudan's Hospitals",
+        "The Guesthouse in Nyala: Who Protects the Helpers?"
+      ],
+      outline: [
+        "What happened in Nyala",
+        "Attacks on health care and aid in Sudan this year",
+        "What it means for displaced people",
+        "What should be done"
+      ],
+      sources: [
+        { name: "UN News (UN in Sudan, WHO)", date: "2026-12-03", url: "https://news.un.org/en/story/2026/12/1168923" }
+      ]
+    },
+    {
+      id: "returns-by-sea",
+      date: "2026-12-02",
+      for: ["aaron"],
+      focus: "health",
+      photo: "mae-la",
+      dispatch: "malaysia-myanmar-returns",
+      title: "Ships home: Malaysia's returns to Myanmar after the genocide ruling",
+      story: "Malaysia's prime minister, Anwar Ibrahim, told parliament on 24 November that Malaysia would return 6,803 Myanmar nationals in December, 1,500 of them on three Myanmar navy vessels on 6 and 7 December, Human Rights Watch reported. Malaysia says it has already returned 10,476 Myanmar nationals in 2026 and that all returns were voluntary; Human Rights Watch calls that misleading and asks for forced returns to be suspended and for UNHCR, which has had no access to immigration detention centres since 2019, to screen everyone first. Anwar said Malaysia would respect the International Court of Justice's 19 November ruling that Myanmar committed genocide against the Rohingya, but must negotiate with Myanmar's leadership on repatriation.",
+      why: "How ASEAN governments handle returns to Myanmar is a question of intergovernmental relations and policy implementation; more than 225,000 refugees and asylum seekers are registered with UNHCR in Malaysia, about 90 per cent of them from Myanmar, Human Rights Watch said.",
+      angles: [
+        "What Malaysia has said about screening people before return, and what Human Rights Watch and UNHCR ask for.",
+        "How the ICJ's 19 November ruling and ASEAN's approach to Myanmar bear on returns from member states.",
+        "What has worked in the Great Lakes, where Uganda and Tanzania have hosted refugees for years, to make sure returns are voluntary, and could it work in Southeast Asia?"
+      ],
+      titles: [
+        "Six Thousand Eight Hundred Places on the Boats: Malaysia's December Returns",
+        "Who Decides to Go Home? Returns from Malaysia to Myanmar",
+        "After the Ruling: Refugee Returns and ASEAN's Neighbours"
+      ],
+      outline: [
+        "What Malaysia announced",
+        "What Human Rights Watch reports",
+        "Refugees from Myanmar in Malaysia",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Human Rights Watch (Malaysian government statements)", date: "2026-12-02", url: "https://www.hrw.org/news/2026/12/03/malaysia-thousands-face-deportation-to-myanmar" }
+      ]
+    },
+    {
+      id: "famine-before-it-begins",
+      date: "2026-12-04",
+      for: ["yidnekachew"],
+      focus: "health",
+      photo: "juba",
+      dispatch: "south-sudan-aid-access",
+      title: "Before famine begins: money, roads and hunger in South Sudan",
+      story: "On 2 December UN Secretary-General António Guterres said more than half of South Sudan's population faces crisis-level hunger or worse, with a credible risk of famine in hard-to-reach parts of Jonglei and Upper Nile, and that humanitarian plans for South Sudan, Sudan and Somalia are not even half funded, leaving a $2.8 billion gap, UN News reported. On 4 December the European Commission said it had allocated €94 million in humanitarian aid to South Sudan in 2026, after €106 million in 2025. On 1 December the UN welcomed a presidential order telling authorities to remove arbitrary checkpoints and stop fees that obstruct aid or raise its costs, Xinhua reported.",
+      why: "Food security and welfare are development economics questions: how much aid arrives, and what it costs to move it by road and river, shapes hunger in one of the gravest hunger hotspots named by FAO and WFP.",
+      angles: [
+        "What the funding gap and the EU's 2026 allocation mean for food aid in hard-to-reach areas of Jonglei and Upper Nile.",
+        "How checkpoints and fees on roads and rivers raise the cost of moving food, and what the presidential order could change.",
+        "Guterres said famine prevention works if action comes in time; what anticipatory action against hunger has worked in Southeast Asia, and could it work in South Sudan?"
+      ],
+      titles: [
+        "Flashing Red: South Sudan's Hunger and the $2.8 Billion Gap",
+        "Fewer Checkpoints, More Food? South Sudan's Aid Roads",
+        "Acting Before Famine: What Early Aid Can Do in South Sudan"
+      ],
+      outline: [
+        "What the UN and the EU said",
+        "Hunger in South Sudan, in figures",
+        "The cost of moving aid",
+        "What should be done"
+      ],
+      sources: [
+        { name: "European Commission (DG ECHO)", date: "2026-12-04", url: "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-provides-eur94-million-humanitarian-aid-south-sudan-2026-2026-12-04_en" },
+        { name: "UN News (UN Secretary-General)", date: "2026-12-02", url: "https://news.un.org/en/story/2026/12/1168919" },
+        { name: "Xinhua (UN in South Sudan)", date: "2026-12-01", url: "https://english.news.cn/20261201/d91fb9641d6344cfab266853be64bbce/c.html" }
+      ]
+    },
     {
       id: "cutting-the-line",
       date: "2026-12-04",
@@ -246,7 +338,7 @@ window.CPM_IDEAS = {
     {
       id: "checkpoints-and-convoys",
       date: "2026-12-01",
-      for: ["albert", "badri"],
+      for: ["badri"],
       focus: "peace",
       photo: "juba",
       dispatch: "south-sudan-aid-access",
@@ -367,7 +459,7 @@ window.CPM_IDEAS = {
     {
       id: "tigray-border-front",
       date: "2026-11-28",
-      for: ["aaron", "ohn"],
+      for: ["aaron"],
       focus: "peace",
       photo: "au-addis",
       dispatch: "ethiopia-tigray-border",
@@ -495,7 +587,7 @@ window.CPM_IDEAS = {
     {
       id: "blue-nile-front",
       date: "2026-11-30",
-      for: ["ohn", "aaron"],
+      for: ["ohn"],
       focus: "peace",
       photo: "khartoum-confluence",
       dispatch: "sudan-blue-nile",

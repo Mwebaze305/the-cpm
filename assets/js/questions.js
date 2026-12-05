@@ -13,8 +13,24 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-05",
+  updated: "2026-12-06",
   items: {
+    "sudan-nyala-aid": {
+      dept: "gov", focus: "peace", contested: true,
+      questions: [
+        "A drone hit a humanitarian guesthouse in Nyala with UN and NGO staff inside. Which rules of international humanitarian law protect aid workers and their premises, and how are attacks on them recorded and reported?",
+        "WHO has verified 33 attacks on health care in Sudan this year and says drone-caused power cuts and fuel shortages affect surgery, dialysis and intensive care. Which services for displaced people are most affected, and how do hospitals keep running?",
+        "What has helped keep aid and health services reaching displaced people during conflicts in the Great Lakes or Southeast Asia, and could it work in Sudan?"
+      ]
+    },
+    "malaysia-myanmar-returns": {
+      dept: "gov", focus: "health", contested: true,
+      questions: [
+        "Malaysia says all returns to Myanmar are voluntary; Human Rights Watch disputes this. What screening does Malaysia carry out before a return, and what can UNHCR do without access to immigration detention centres?",
+        "How do ASEAN's commitments and the International Court of Justice's 19 November ruling bear on returns of Myanmar nationals from ASEAN member states?",
+        "What has worked in the Great Lakes, where Uganda and Tanzania have hosted refugees for years, to check that returns are voluntary, and could it work for Myanmar nationals in Southeast Asia?"
+      ]
+    },
     "sudan-quad": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
