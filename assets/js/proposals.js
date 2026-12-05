@@ -33,7 +33,7 @@
    outlines and briefs are suggestions the team edits. Proposals whose
    deadline has passed hide themselves. English only. */
 window.CPM_DESK_PROPOSALS = {
-  updated: "2026-12-04",
+  updated: "2026-12-06",
   items: [
     {
       id: "nus-stanford-sea-2027",
@@ -113,7 +113,7 @@ window.CPM_DESK_PROPOSALS = {
         { title: "Which programmes reach the poorest?", angle: "What has helped governments in East Africa or Southeast Asia test which anti-poverty programmes work before scaling them up, and what could the other region copy?" }
       ],
       link: "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/",
-      checked: "2026-12-04"
+      checked: "2026-12-06"
     },
     {
       id: "gitoc-mnet-2027",
