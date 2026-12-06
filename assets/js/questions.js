@@ -13,8 +13,24 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-06",
+  updated: "2026-12-07",
   items: {
+    "nansen-awards": {
+      dept: "health", focus: "health", contested: false,
+      questions: [
+        "UNHCR says Paulinho Muzaliwa's organisation, UNIDOS, helps refugees and host communities in Nakivale become more self-reliant through regenerative agriculture and livelihood projects as humanitarian assistance declines. How do Uganda's settlements give refugees land and the right to work, and what support do such refugee-led projects receive?",
+        "UNHCR says the Mae Tao Clinic on the Thailand–Myanmar border has 134 beds and trains health workers who reach displaced communities on both sides of the border. How are health services for displaced people and migrants at this border organised and paid for?",
+        "What has worked in refugee-led self-reliance in Uganda, or in cross-border health care on the Thailand–Myanmar border, that could work in the other region?"
+      ]
+    },
+    "scam-nationalities": {
+      dept: "gov", focus: "peace", contested: false,
+      questions: [
+        "Interpol has identified scam-centre workers from 90 countries, five times as many nationalities as in 2023. How do countries of origin and Southeast Asian governments share information on trafficking victims, and what role do Interpol, UNODC and IOM play?",
+        "Interpol says AI helps traffickers write convincing job adverts offering about $1,000 to $1,500 a month. What warnings and checks on overseas job offers do East African governments and recruitment regulators provide?",
+        "What has worked to warn jobseekers and stop recruitment into scam centres, in Southeast Asia or in East Africa, and could it work in the other region?"
+      ]
+    },
     "sudan-nyala-aid": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
@@ -85,14 +101,6 @@ window.CPM_DESK_QUESTIONS = {
         "IOM says more than 250,000 people have been displaced from seven localities in Blue Nile since January, and the UN says more than 100,000 have fled into Al-Damazin in recent months. Where are they now staying, and who is assisting them?",
         "Strikes on 24 November also hit power facilities and a dam in Roseires, according to Emergency Lawyers. What do UN agencies report about the effect of attacks on electricity, water and health services in Blue Nile?",
         "What has helped keep humanitarian corridors open and civilians protected in border regions at war, in the Great Lakes or on the Thai–Myanmar border, and could any of it apply in Blue Nile?"
-      ]
-    },
-    "thai-cambodia-talks": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "The two countries agreed to island visits by the conciliation commission and set up a joint technical working group. What can the commission do under the UN Convention on the Law of the Sea, and what happens to its non-binding recommendations?",
-        "How has the long closure of Thai–Cambodian land crossings affected cross-border trade and people living near the border?",
-        "How have other neighbours settled land or sea boundaries, through direct talks or third parties, in Africa or Southeast Asia, and what made those settlements hold?"
       ]
     },
     "scam-disruption-week": {

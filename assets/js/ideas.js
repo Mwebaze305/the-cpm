@@ -18,8 +18,101 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-06",
+  updated: "2026-12-07",
   items: [
+    {
+      id: "supply-line-under-fire",
+      date: "2026-12-06",
+      for: ["dominick"],
+      focus: "health",
+      photo: "goma-kivu",
+      dispatch: "ebola",
+      title: "When the supply line is attacked: keeping an Ebola response moving through a war",
+      story: "On 6 December WHO's Director-General, Tedros Adhanom Ghebreyesus, said two men transporting Ebola response supplies for a company WHO uses were killed in an armed attack in DR Congo, AP reported. He said fighting is \"actively derailing\" the response in Ituri, Haut-Uélé and North Kivu. WHO said fresh clashes have uprooted another 74,000 people in North Kivu and 40,000 in Ituri, and that last week it evacuated or repositioned 31 staff cut off from seven health zones in Ituri. Tedros said attacks in Cantine three weeks ago killed 94 people and forced 34,000 to flee, including five confirmed Ebola patients and more than 1,000 high-risk contacts, UN News reported. ECDC said that as of 2 December DR Congo had reported 12,484 confirmed cases, including 6,162 deaths, in eight provinces.",
+      why: "Outbreak preparedness depends on supplies, staff and contact tracing reaching people; when fighting displaces patients and contacts, the risk of spread to new areas and across borders grows, which is what border health teams watch for.",
+      angles: [
+        "How an outbreak response keeps supplies and staff moving when roads and health zones are cut off by fighting.",
+        "What happens to contact tracing when confirmed patients and high-risk contacts are among people fleeing an attack.",
+        "What has kept outbreak responses going during conflict in one of our regions, for example in Southeast Asia's border areas or earlier in the Great Lakes, and could it work in eastern DR Congo?"
+      ],
+      titles: [
+        "Two Drivers, One Supply Line: Ebola Response in a War Zone",
+        "Patients on the Run: Ebola Contacts Among the Displaced",
+        "Seven Health Zones Cut Off: What Fighting Does to an Outbreak"
+      ],
+      outline: [
+        "What happened to the supply drivers and the response teams",
+        "Displacement, contacts and the risk of spread",
+        "How responses have kept going through insecurity",
+        "What should be done"
+      ],
+      sources: [
+        { name: "UN News (WHO)", date: "2026-12-06", url: "https://news.un.org/en/story/2026/12/1168941" },
+        { name: "AP (via STAT), WHO Director-General", date: "2026-12-06", url: "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/" },
+        { name: "ECDC", date: "2026-12-04", url: "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026" }
+      ]
+    },
+    {
+      id: "hosting-and-helping",
+      date: "2026-12-04",
+      for: ["albert"],
+      focus: "health",
+      photo: "mae-la",
+      dispatch: "nansen-awards",
+      title: "Refugees who help: self-reliance in Nakivale and a clinic on the Thailand–Myanmar border",
+      story: "UNHCR has named the winners of its 2026 Nansen Refugee Award, to be presented in Geneva on 8 December. The regional winner for Africa is Paulinho Muzaliwa, a Congolese refugee in Uganda's Nakivale Refugee Settlement, who founded UNIDOS, which helps refugees and host communities become more self-reliant through regenerative agriculture, environmental restoration and livelihood projects; UNHCR says he is helping thousands of people grow their own food, earn an income and build resilience amid declining humanitarian assistance. The regional winner for Asia and the Pacific is Dr Cynthia Maung, who fled Myanmar in 1988 and founded the Mae Tao Clinic on the Thailand–Myanmar border; UNHCR says it has grown into a 134-bed facility caring for hundreds of patients a day, and trains health workers who reach displaced and conflict-affected communities on both sides of the border.",
+      why: "Humanitarian and community support for refugees and migrants is shifting as aid declines; both winners show support led from within displaced communities, in Uganda and on the Thailand–Myanmar border where many Myanmar migrant workers and refugees live.",
+      angles: [
+        "How refugee-led organisations fill gaps when humanitarian assistance declines, using what UNHCR says about UNIDOS.",
+        "How a border clinic and the health workers it trains serve displaced people and migrants on both sides of a border.",
+        "What could the refugee-led self-reliance work in Nakivale teach community support for Myanmar migrants and refugees in Thailand, and what could the Thailand–Myanmar border's community health model teach Uganda?"
+      ],
+      titles: [
+        "Farms in Nakivale, Beds in a Border Clinic: Refugees Who Help",
+        "When Aid Shrinks, Refugees Step In",
+        "Two Nansen Winners, Two Borders, One Lesson"
+      ],
+      outline: [
+        "Who the two regional winners are and what they built",
+        "Hosting and help as aid declines",
+        "What each model could offer the other region",
+        "What should be done"
+      ],
+      sources: [
+        { name: "UNHCR", date: "2026-12-04", url: "https://www.unhcr.org/news/press-releases/libyan-rights-defender-among-extraordinary-humanitarians-honoured-unhcr-nansen" }
+      ]
+    },
+    {
+      id: "ninety-nationalities",
+      date: "2026-12-04",
+      for: ["aaron"],
+      focus: "peace",
+      photo: "shwe-kokko",
+      dispatch: "scam-nationalities",
+      title: "Ninety nationalities: why scam centres now recruit from Africa, and what governments can do together",
+      story: "Citizens of 90 countries have been identified by Interpol as working as scammers, a five-fold increase in the number of nationalities since 2023, with 26 countries added since March, according to figures obtained by The National and reported on 4 December. An Interpol analyst, Stephanie Baroud, said the countries targeted for trafficking had grown to include Latin America, Africa, Europe and the Arab world, as operations traffic more victims to target their own nationals, and that AI helps traffickers write convincing job adverts. The National said scam centres are concentrated in Myanmar, Cambodia, Laos and Thailand, and that adverts offer around $1,000 to $1,500 a month. More than 2,030 Ugandans trafficked or stranded in Southeast Asia have returned home, and at least 1,500 are estimated to remain, The Independent (Kampala) reported.",
+      why: "Trafficking into scam centres links the Great Lakes and Southeast Asia through governments, police cooperation and consular help; it tests how countries of origin and transit work together through bodies such as Interpol, ASEAN and the AU.",
+      angles: [
+        "How countries of origin and Southeast Asian governments share information and coordinate rescues and returns.",
+        "What job-advert warnings and recruitment checks East African governments use, and whether they reach jobseekers.",
+        "What has worked to stop recruitment into scam centres in one region, in Southeast Asia or East Africa, that could work in the other?"
+      ],
+      titles: [
+        "Ninety Passports in the Compounds",
+        "The Job Advert That Leads to a Scam Centre",
+        "From Kampala to the Compounds: Who Is Responsible for Bringing People Home?"
+      ],
+      outline: [
+        "What Interpol's figures show",
+        "How recruitment reaches East Africa",
+        "Cooperation between governments of origin and of Southeast Asia",
+        "What should be done"
+      ],
+      sources: [
+        { name: "The National (Interpol)", date: "2026-12-04", url: "https://www.thenationalnews.com/news/2026/12/04/how-scam-centres-snare-workers-from-around-world-to-target-victims-with-familiar-accent/" },
+        { name: "The Independent, Kampala (via allAfrica), Uganda Ministry of Foreign Affairs", date: "2026-11-27", url: "https://allafrica.com/stories/202611270061.html" }
+      ]
+    },
     {
       id: "aid-under-the-drones",
       date: "2026-12-03",
@@ -713,71 +806,6 @@ window.CPM_IDEAS = {
         { name: "ECDC", date: "2026-11-06", url: "https://www.ecdc.europa.eu/en/epipulse_event/2121" },
         { name: "Africa CDC", date: "2026-11-03", url: "https://africacdc.org/news-item/africa-cdc-stands-with-kenya-calls-for-lifting-of-unjustified-ebola-travel-restrictions/" },
         { name: "WHO Disease Outbreak News", date: "2026-11-06", url: "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625" }
-      ]
-    },
-    {
-      id: "outbreak-under-fire",
-      date: "2026-11-11",
-      for: ["dominick"],
-      focus: "health",
-      photo: "goma-kivu",
-      dispatch: "ebola",
-      title: "An outbreak response under fire in Beni",
-      story: "An overnight attack in Beni territory, North Kivu, killed at least 30 civilians, burned homes and destroyed a health centre, where several patients were killed, OCHA said on 6 November. People who had been in contact with Ebola patients reportedly fled an observation centre, and response teams suspended operations. WHO reports that daily follow-up of contacts averaged 86 per cent over 14 days, below the 95 per cent target, and North Kivu has 2,593 confirmed cases and 1,422 deaths. On 11 November WHO's Director-General said more than 1,000 contacts had been lost to follow-up and three confirmed cases were unaccounted for, and that an attack on Cantine-Aloya had killed 66 civilians, including three health workers, and that three health facilities were looted and burned.",
-      why: "Contact tracing and observation are the core of containing Ebola, and insecurity interrupts both. The UN praised frontline health workers, most of them Congolese, who continue to work amid the fighting.",
-      angles: [
-        "What happens to contact follow-up when contacts flee an observation centre, and how teams can find them again.",
-        "How outbreak teams in conflict zones keep working: community health workers, local leaders and safe access.",
-        "What border health teams in neighbouring countries should watch for when a response is interrupted near the border."
-      ],
-      titles: [
-        "When the Contacts Run: Ebola Tracing in a War Zone",
-        "86 Per Cent Is Not Enough: Following Ebola Contacts in North Kivu",
-        "A Health Centre Burned in Beni, and What It Costs the Response"
-      ],
-      outline: [
-        "What happened in Beni and what it interrupted",
-        "Why contact follow-up matters, in numbers",
-        "Working through insecurity: what has helped elsewhere",
-        "What should be done"
-      ],
-      sources: [
-        { name: "WHO Director-General", date: "2026-11-11", url: "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo---11-november-2026" },
-        { name: "UN News (OCHA)", date: "2026-11-06", url: "https://news.un.org/en/story/2026/11/1168757" },
-        { name: "WHO Disease Outbreak News", date: "2026-11-06", url: "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625" }
-      ]
-    },
-    {
-      id: "sea-boundary-talks",
-      date: "2026-11-30",
-      for: ["aaron"],
-      focus: "peace",
-      photo: "bangkok-river",
-      dispatch: "thai-cambodia-talks",
-      title: "Talk directly or go to conciliation: Thailand, Cambodia and their sea boundary",
-      story: "Thailand and Cambodia agreed to let the five-member conciliation commission on their maritime boundary visit islands and maritime features off their coasts, the Permanent Court of Arbitration announced on 27 November after the third round of talks in Kuala Lumpur from 24 to 27 November, The Nation reported; the two sides also set up a technical working group and reached a common understanding on a set of parameters for drawing the boundary, which the statement did not specify. Earlier, on 21 November, Thai Prime Minister Anutin Charnvirakul said he had told Cambodian Prime Minister Hun Manet that Thailand would stop all other bilateral negotiations if Cambodia continued compulsory conciliation over their maritime boundary, The Nation reported. Cambodia began the proceedings under the UN Convention on the Law of the Sea on 2 June; the commission's recommendations are not binding, and no date has been given for its next session. In September Cambodia's foreign minister, Prak Sokhonn, told the commission Cambodia wanted a treaty on a single maritime boundary and was also willing to reach an interim agreement to develop and share resources jointly. Anutin said the two countries should negotiate directly, that reopening border checkpoints had not yet been discussed, and that joint mine clearance should continue. On 31 October he said the land crossings would stay closed until Thailand's concerns, including online scam operations, are addressed, Thaiger reported.",
-      why: "It shows the choice governments face between direct negotiation and procedures under international conventions, a core question of intergovernmental relations and policy, between two ASEAN members.",
-      angles: [
-        "What compulsory conciliation under the Law of the Sea is, and what it can and cannot decide.",
-        "How a long land-border closure affects trade and people living near the border.",
-        "How neighbours in Africa or Southeast Asia have settled boundary disputes, directly or with third parties, and what made those settlements last."
-      ],
-      titles: [
-        "Islands on the Itinerary: A Sea Boundary and a Closed Border",
-        "Direct Talks or Conciliation? Thailand and Cambodia Choose Their Path",
-        "When the Word Is 'Compulsory'"
-      ],
-      outline: [
-        "What the two governments said",
-        "How conciliation under the Law of the Sea works",
-        "The closed land border and those who live along it",
-        "How other neighbours settled their boundaries",
-        "What should be done"
-      ],
-      sources: [
-        { name: "The Nation Thailand (Permanent Court of Arbitration)", date: "2026-11-30", url: "https://www.nationthailand.com/news/general/40074098" },
-        { name: "The Nation Thailand", date: "2026-11-21", url: "https://www.nationthailand.com/news/general/40073765" },
-        { name: "Thaiger", date: "2026-11-01", url: "https://thethaiger.com/news/national/thailand-cambodia-border-stay-shut-demands-met" }
       ]
     },
     {
