@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-12-07",
+  updated: "2026-12-08",
   items: [
     {
       id: "exchange-of-notes",
@@ -101,33 +101,6 @@ window.CPM_OPPORTUNITIES = {
         sw: "Watafiti, wanafunzi na wataalamu wa utalii na maendeleo ya kikanda. Angalia ukurasa wa waandaaji kwa usajili."
       },
       checked: "2026-11-19"
-    },
-    {
-      id: "gitoc-mnet-2027",
-      type: "grant",
-      org: "Global Initiative Against Transnational Organized Crime (MNET-CTC)",
-      region: "sea",
-      deadline: "2026-12-07",
-      link: "https://globalinitiative.net/announcements/calling-innovative-proposals-to-combat-organized-crime-in-the-mekong/",
-      title: {
-        en: "MNET-CTC Collaboration Grants: civil society projects against organised crime in the Mekong",
-        fr: "Subventions de collaboration MNET-CTC : projets de la société civile contre la criminalité organisée dans le Mékong",
-        th: "ทุนความร่วมมือ MNET-CTC: โครงการภาคประชาสังคมเพื่อต่อต้านอาชญากรรมข้ามชาติในลุ่มน้ำโขง",
-        sw: "Ruzuku za Ushirikiano za MNET-CTC: miradi ya asasi za kiraia dhidi ya uhalifu wa kupangwa katika eneo la Mekong"
-      },
-      summary: {
-        en: "Grants, mostly of AUD 30,000 to 65,000, for projects on illegal drugs, financial crime or child sexual exploitation, run from February 2027 to February 2028. Pre-applications are due by 7 December 2026 (23:59 CET); cross-border projects are prioritised.",
-        fr: "Des subventions, le plus souvent de 30 000 à 65 000 dollars australiens, pour des projets sur les drogues illicites, la criminalité financière ou l'exploitation sexuelle des enfants, menés de février 2027 à février 2028. Pré-candidatures jusqu'au 7 décembre 2026 (23 h 59 CET) ; les projets transfrontaliers sont prioritaires.",
-        th: "ทุนส่วนใหญ่ 30,000–65,000 ดอลลาร์ออสเตรเลีย สำหรับโครงการด้านยาเสพติด อาชญากรรมทางการเงิน หรือการแสวงประโยชน์ทางเพศจากเด็ก ดำเนินการระหว่างกุมภาพันธ์ 2027 ถึงกุมภาพันธ์ 2028 ส่งใบสมัครเบื้องต้นภายในวันที่ 7 ธันวาคม 2026 (23:59 น. เวลายุโรปกลาง) โดยให้ความสำคัญกับโครงการข้ามพรมแดน",
-        sw: "Ruzuku, nyingi kati ya dola za Australia 30,000 na 65,000, kwa miradi kuhusu dawa za kulevya haramu, uhalifu wa kifedha au unyonyaji wa kingono wa watoto, itakayotekelezwa kuanzia Februari 2027 hadi Februari 2028. Maombi ya awali yanatakiwa kufikia tarehe 7 Desemba 2026 (saa 23:59 CET); miradi ya kuvuka mipaka inapewa kipaumbele."
-      },
-      who: {
-        en: "Civil society organisations in Cambodia, Laos, Myanmar, Thailand or Vietnam; joint applications from two or three organisations are welcome, each with a letter of support.",
-        fr: "Organisations de la société civile au Cambodge, au Laos, au Myanmar, en Thaïlande ou au Vietnam ; les candidatures conjointes de deux ou trois organisations sont bienvenues, chacune avec une lettre de soutien.",
-        th: "องค์กรภาคประชาสังคมในกัมพูชา ลาว เมียนมา ไทย หรือเวียดนาม ยินดีรับใบสมัครร่วมจากสองหรือสามองค์กร โดยแต่ละองค์กรต้องมีหนังสือสนับสนุน",
-        sw: "Asasi za kiraia nchini Kambodia, Laos, Myanmar, Thailand au Vietnam; maombi ya pamoja kutoka asasi mbili au tatu yanakaribishwa, kila moja ikiwa na barua ya kuunga mkono."
-      },
-      checked: "2026-11-24"
     },
     {
       id: "noha-2027",
@@ -348,6 +321,33 @@ window.CPM_OPPORTUNITIES = {
         sw: "Raia wa Afrika wanaoishi Afrika: wanataaluma wenye shahada ya uzamivu (tangu Januari 2016) katika chuo kikuu au taasisi ya utafiti ya Afrika, au wachambuzi wa sera na wataalamu wenye shahada ya uzamili na uzoefu wa miaka mitano katika ujenzi wa amani."
       },
       checked: "2026-11-02"
+    },
+    {
+      id: "arua-ecr-2027",
+      type: "fellowship",
+      org: "African Research Universities Alliance (ARUA)",
+      region: "africa",
+      deadline: "2027-02-15",
+      link: "https://arua.org/early-career-research-fellowships/",
+      title: {
+        en: "ARUA Early Career Research Fellowships 2027: six months at a research centre outside your home country",
+        fr: "Bourses de recherche ARUA pour jeunes chercheurs 2027 : six mois dans un centre de recherche hors de votre pays",
+        th: "ทุนวิจัยสำหรับนักวิจัยรุ่นใหม่ของ ARUA ปี 2027: หกเดือนที่ศูนย์วิจัยนอกประเทศของคุณ",
+        sw: "Ufadhili wa Utafiti wa ARUA kwa Watafiti Chipukizi 2027: miezi sita katika kituo cha utafiti nje ya nchi yako"
+      },
+      summary: {
+        en: "40 six-month fellowships for early-career African researchers, hosted at ARUA Centres of Excellence or Africa–Europe Clusters of Research Excellence outside the fellow's home country, starting in May or June 2027. Proposals must link to the research area of one of these centres; at least 70 per cent of fellowships go to women.",
+        fr: "40 bourses de six mois pour de jeunes chercheurs africains, accueillis dans des centres d'excellence de l'ARUA ou des pôles d'excellence de recherche Afrique–Europe hors de leur pays d'origine, à partir de mai ou juin 2027. Les propositions doivent se rattacher au domaine de recherche de l'un de ces centres ; au moins 70 % des bourses vont à des femmes.",
+        th: "ทุน 40 ทุน ระยะหกเดือน สำหรับนักวิจัยรุ่นใหม่ชาวแอฟริกัน ประจำที่ศูนย์ความเป็นเลิศของ ARUA หรือกลุ่มความเป็นเลิศด้านการวิจัยแอฟริกา–ยุโรปนอกประเทศของผู้รับทุน เริ่มเดือนพฤษภาคมหรือมิถุนายน 2027 ข้อเสนอโครงการต้องเชื่อมโยงกับสาขาวิจัยของศูนย์ใดศูนย์หนึ่ง และทุนอย่างน้อยร้อยละ 70 มอบให้ผู้หญิง",
+        sw: "Nafasi 40 za ufadhili wa miezi sita kwa watafiti chipukizi wa Kiafrika, katika Vituo vya Ubora vya ARUA au Makundi ya Ubora wa Utafiti ya Afrika na Ulaya nje ya nchi ya mtafiti, kuanzia Mei au Juni 2027. Mapendekezo lazima yahusiane na eneo la utafiti la mojawapo ya vituo hivyo; angalau asilimia 70 ya nafasi zinakwenda kwa wanawake."
+      },
+      who: {
+        en: "African nationals with a PhD in a relevant discipline, aged 35 or younger when applying (an age exemption is possible; see the call).",
+        fr: "Ressortissants africains titulaires d'un doctorat dans une discipline pertinente, âgés de 35 ans au plus au moment de la candidature (une dérogation d'âge est possible ; voir l'appel).",
+        th: "ผู้มีสัญชาติแอฟริกันที่จบปริญญาเอกในสาขาที่เกี่ยวข้อง อายุไม่เกิน 35 ปี ณ วันที่สมัคร (อาจได้รับการยกเว้นเรื่องอายุ ดูประกาศรับสมัคร)",
+        sw: "Raia wa nchi za Afrika wenye shahada ya uzamivu katika fani husika, wenye umri wa miaka 35 au chini wakati wa kuomba (msamaha wa umri unawezekana; angalia tangazo)."
+      },
+      checked: "2026-12-08"
     },
     {
       id: "hfg-african-fellows-2027",

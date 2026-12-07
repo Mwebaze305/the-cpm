@@ -18,8 +18,41 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-07",
+  updated: "2026-12-08",
   items: [
+    {
+      id: "forty-two-days",
+      date: "2026-12-07",
+      for: ["dominick"],
+      focus: "health",
+      photo: "mombasa-port",
+      dispatch: "ebola",
+      title: "Counting to forty-two: how Kenya and Nigeria closed their imported Ebola cases",
+      story: "On 7 December Nigeria declared its Ebola outbreak over, 42 days after its only confirmed patient, a woman who had travelled from Uganda via Addis Ababa, was evacuated to Switzerland on 26 October; she developed symptoms on 7 October, NCDC was notified of the suspected case on 19 October, and all 62 contacts completed monitoring without testing positive, Premium Times reported. Kenya recorded nine cases linked to an imported case, including two deaths; on 11 November WHO said it had discharged its last patient and begun a 42-day countdown to being declared Ebola-free. ECDC said that the outbreak in Uganda has ended, and that as of 2 December DR Congo had reported 12,484 confirmed cases, including 6,162 deaths, in eight provinces.",
+      why: "Imported cases test the surveillance and contact tracing behind a country's points of entry: WHO says recent imported cases in Kenya and Nigeria show the continuing risk of spread beyond national borders, which is border health in practice.",
+      angles: [
+        "What tracing 62 contacts involved in Nigeria, and what the gap between the patient's first symptoms on 7 October and NCDC being notified on 19 October says about early detection.",
+        "How Kenya and Nigeria each ran their 42-day countdowns, and what a country must show before it declares an outbreak over.",
+        "What has worked to catch imported cases early at border crossings in the Greater Mekong, for example at Thai crossings such as Mae Sai or Mae Sot, that could help countries receiving travellers from the Great Lakes?"
+      ],
+      titles: [
+        "Forty-Two Days in Abuja: Ending an Imported Ebola Outbreak",
+        "Twelve Days Before the Call: What Nigeria's Ebola Case Teaches About Early Warning",
+        "One Traveller, Sixty-Two Contacts"
+      ],
+      outline: [
+        "What happened in Nigeria and Kenya",
+        "How contacts were traced and the countdown ran",
+        "Where detection was slow",
+        "What has worked elsewhere",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Premium Times (Nigeria's health minister, NCDC)", date: "2026-12-07", url: "https://www.premiumtimesng.com/health/health-news/930674-nigeria-declares-end-of-ebola-outbreak.html" },
+        { name: "ECDC", date: "2026-12-04", url: "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026" },
+        { name: "WHO Director-General", date: "2026-11-11", url: "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo---11-november-2026" }
+      ]
+    },
     {
       id: "supply-line-under-fire",
       date: "2026-12-06",
@@ -145,13 +178,13 @@ window.CPM_IDEAS = {
     },
     {
       id: "returns-by-sea",
-      date: "2026-12-02",
+      date: "2026-12-07",
       for: ["aaron"],
       focus: "health",
       photo: "mae-la",
       dispatch: "malaysia-myanmar-returns",
       title: "Ships home: Malaysia's returns to Myanmar after the genocide ruling",
-      story: "Malaysia's prime minister, Anwar Ibrahim, told parliament on 24 November that Malaysia would return 6,803 Myanmar nationals in December, 1,500 of them on three Myanmar navy vessels on 6 and 7 December, Human Rights Watch reported. Malaysia says it has already returned 10,476 Myanmar nationals in 2026 and that all returns were voluntary; Human Rights Watch calls that misleading and asks for forced returns to be suspended and for UNHCR, which has had no access to immigration detention centres since 2019, to screen everyone first. Anwar said Malaysia would respect the International Court of Justice's 19 November ruling that Myanmar committed genocide against the Rohingya, but must negotiate with Myanmar's leadership on repatriation.",
+      story: "On 7 December Malaysia began returning more than 1,400 Myanmar nationals in a second round, from the Lumut naval base; the Home Ministry said only people who had completed sentences for immigration offences and chose to return were included, and Human Rights Watch said some of those returned in September had not been given an option to decline, Al Jazeera and Reuters reported. Earlier, malaysia's prime minister, Anwar Ibrahim, told parliament on 24 November that Malaysia would return 6,803 Myanmar nationals in December, 1,500 of them on three Myanmar navy vessels on 6 and 7 December, Human Rights Watch reported. Malaysia says it has already returned 10,476 Myanmar nationals in 2026 and that all returns were voluntary; Human Rights Watch calls that misleading and asks for forced returns to be suspended and for UNHCR, which has had no access to immigration detention centres since 2019, to screen everyone first. Anwar said Malaysia would respect the International Court of Justice's 19 November ruling that Myanmar committed genocide against the Rohingya, but must negotiate with Myanmar's leadership on repatriation.",
       why: "How ASEAN governments handle returns to Myanmar is a question of intergovernmental relations and policy implementation; more than 225,000 refugees and asylum seekers are registered with UNHCR in Malaysia, about 90 per cent of them from Myanmar, Human Rights Watch said.",
       angles: [
         "What Malaysia has said about screening people before return, and what Human Rights Watch and UNHCR ask for.",
@@ -170,6 +203,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "Al Jazeera (Reuters, Malaysian Home Ministry)", date: "2026-12-07", url: "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round" },
         { name: "Human Rights Watch (Malaysian government statements)", date: "2026-12-02", url: "https://www.hrw.org/news/2026/12/03/malaysia-thousands-face-deportation-to-myanmar" }
       ]
     },
@@ -713,7 +747,7 @@ window.CPM_IDEAS = {
     {
       id: "ebola-labs",
       date: "2026-11-17",
-      for: ["pavious", "dominick"],
+      for: ["pavious"],
       focus: "health",
       photo: "goma-kivu",
       dispatch: "ebola",
@@ -771,41 +805,6 @@ window.CPM_IDEAS = {
       sources: [
         { name: "Al Jazeera (Reuters, Africa CDC)", date: "2026-11-15", url: "https://www.aljazeera.com/news/2026/11/15/africa-cdc-says-ebola-outbreak-in-dr-congo-still-not-under-control" },
         { name: "WHO Regional Office for Africa", date: "2026-11-15", url: "https://www.afro.who.int/countries/democratic-republic-of-congo/news/six-months-accessing-hard-reach-communities-key-halting-ebola-outbreak" }
-      ]
-    },
-    {
-      id: "points-of-entry",
-      date: "2026-11-15",
-      for: ["dominick"],
-      focus: "health",
-      photo: "goma-kivu",
-      dispatch: "ebola",
-      title: "Screening at the border, not closing it",
-      story: "More than 11,200 Ebola cases and 5,500 deaths had been reported in DR Congo by 15 November, according to government data reported by Al Jazeera and Reuters; eight of the country's 26 provinces are affected. Kenya recorded nine cases linked to an imported case, including two deaths; WHO said on 11 November that Kenya has discharged its last patient and begun a 42-day countdown to being declared Ebola-free. Nigeria has one imported case, and Uganda's outbreak has been controlled since August. There is no approved vaccine or treatment for the Bundibugyo virus; the Tumaini ring-vaccination trial began in Bunia on 23 October.",
-      why: "WHO advises against restricting travel to or trade with affected countries and recommends cross-border surveillance and monitoring at points of entry; Kenya had screened 760,415 travellers at points of entry by 5 November. On 3 November Africa CDC asked Saudi Arabia to lift broad travel restrictions on Kenya, saying an imported case does not by itself show a failure of national health security and that such restrictions can undermine outbreak reporting. This is border health in practice, at scale.",
-      angles: [
-        "What a point of entry needs to work during an outbreak: trained staff, shared data with the neighbouring country, and a clear referral path for a sick traveller.",
-        "Who screening misses: people who cross away from official posts, and what community surveillance can add.",
-        "Compare a Great Lakes crossing with a Thai–Myanmar crossing such as Mae Sai or Mae Sot: what could each region's teams learn from the other?",
-        "Screening or shutting out: what happens to a country's willingness to report a case when others answer with travel bans?"
-      ],
-      titles: [
-        "Screening Without Shutting the Gate",
-        "760,000 Travellers and One Question: Who Was Missed?",
-        "What a Border Post Learns in an Outbreak"
-      ],
-      outline: [
-        "What is happening: the outbreak and the response at the borders",
-        "What screening at points of entry can and cannot catch",
-        "A comparison with a crossing on the Thai–Myanmar border",
-        "What should be done"
-      ],
-      sources: [
-        { name: "WHO Director-General", date: "2026-11-11", url: "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo---11-november-2026" },
-        { name: "Al Jazeera (Reuters, Africa CDC)", date: "2026-11-15", url: "https://www.aljazeera.com/news/2026/11/15/africa-cdc-says-ebola-outbreak-in-dr-congo-still-not-under-control" },
-        { name: "ECDC", date: "2026-11-06", url: "https://www.ecdc.europa.eu/en/epipulse_event/2121" },
-        { name: "Africa CDC", date: "2026-11-03", url: "https://africacdc.org/news-item/africa-cdc-stands-with-kenya-calls-for-lifting-of-unjustified-ebola-travel-restrictions/" },
-        { name: "WHO Disease Outbreak News", date: "2026-11-06", url: "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625" }
       ]
     },
     {
