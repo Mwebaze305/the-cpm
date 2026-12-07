@@ -33,7 +33,7 @@
    outlines and briefs are suggestions the team edits. Proposals whose
    deadline has passed hide themselves. English only. */
 window.CPM_DESK_PROPOSALS = {
-  updated: "2026-12-06",
+  updated: "2026-12-08",
   items: [
     {
       id: "nus-stanford-sea-2027",
@@ -114,54 +114,6 @@ window.CPM_DESK_PROPOSALS = {
       ],
       link: "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/",
       checked: "2026-12-06"
-    },
-    {
-      id: "gitoc-mnet-2027",
-      apply: "organisation",
-      dept: "gov",
-      focus: "peace",
-      contested: true,
-      deadline: "2026-12-07",
-      due: "2026-11-30",
-      title: "A joint project against fake job offers that lead jobseekers into scam compounds",
-      ask: "A pre-application questionnaire for a joint project by two or three civil society organisations against illegal drugs, financial crime or child sexual exploitation in the Mekong, sent to mnet-ctc-resilience@globalinitiative.net by 7 December 2026 (23:59 CET). If invited, a full proposal and an activity-based budget follow. Most grants are AUD 30,000 to 65,000, for 15 February 2027 to 15 February 2028.",
-      fit: "Applicants are civil society organisations in Cambodia, Laos, Myanmar, Thailand or Vietnam, applying as a group of two or three. The lead organisation submits and each partner sends a letter of support; the questionnaire asks for past work against organised crime in the Mekong. Our way in is as the research partner of an organisation based there that agrees to lead. Ask GI-TOC first whether a partner not registered in the five countries can join.",
-      ideas: [
-        {
-          title: "Check the job before the ticket",
-          problem: "Jobseekers are drawn to the Mekong by fake job offers and end up held in scam compounds, where they are made to defraud others.",
-          solution: "A simple way to check a job offer before travelling (a checklist and a contact who answers questions), built and shared with migrant and diaspora communities and the partner organisation's own networks."
-        },
-        {
-          title: "A referral map for survivors",
-          problem: "When foreign survivors are released at a border, it is often unclear who receives them, where they stay and how they get home.",
-          solution: "A short, checked guide to who does what (embassies, national agencies and NGOs), kept up to date with the partner organisation, so that no survivor waits without help."
-        },
-        {
-          title: "Learn from both regions",
-          problem: "Countries that send workers and countries that receive them rarely compare what has worked against deceptive recruitment.",
-          solution: "A short evidence review of pre-departure checks and warnings that have worked in East Africa or Southeast Asia, with a plan to test the best one in the partner's community."
-        }
-      ],
-      pair: [
-        { id: "aaron", role: "Leads the writing and finds the lead partner" },
-        { id: "ohn", role: "Co-writes the project idea" }
-      ],
-      why: "Aaron works on international relations and policy, including links between Africa and Thailand; Ohn on security and conflict resolution.",
-      outline: [
-        "The harm in the community, in plain words",
-        "What we will do, where and with whom",
-        "Each partner's role (the lead organisation first)",
-        "Past work against organised crime in the Mekong",
-        "What will change in twelve months, and how we will know",
-        "Budget in outline"
-      ],
-      briefs: [
-        { title: "Check the job before the ticket: how jobseekers can test an offer", angle: "What checks before departure have worked for jobseekers in East Africa or Southeast Asia, who should run them, and what should recruiters, embassies and families do?", contested: true },
-        { title: "After the rescue: who helps foreign survivors get home?", angle: "Map who receives survivors released at a border and where the gaps are; ask what has worked for survivors elsewhere.", contested: true }
-      ],
-      link: "https://globalinitiative.net/announcements/calling-innovative-proposals-to-combat-organized-crime-in-the-mekong/",
-      checked: "2026-11-15"
     },
     {
       id: "gms-forum-2027",

@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-07",
+  updated: "2026-12-08",
   items: {
     "nansen-awards": {
       dept: "health", focus: "health", contested: false,
@@ -42,7 +42,7 @@ window.CPM_DESK_QUESTIONS = {
     "malaysia-myanmar-returns": {
       dept: "gov", focus: "health", contested: true,
       questions: [
-        "Malaysia says all returns to Myanmar are voluntary; Human Rights Watch disputes this. What screening does Malaysia carry out before a return, and what can UNHCR do without access to immigration detention centres?",
+        "Malaysia says its second round of returns, begun on 7 December, includes only people who completed sentences for immigration offences and chose to return; Human Rights Watch says some people returned in September were not given an option to decline. What screening does Malaysia carry out before a return, and what can UNHCR do without access to immigration detention centres?",
         "How do ASEAN's commitments and the International Court of Justice's 19 November ruling bear on returns of Myanmar nationals from ASEAN member states?",
         "What has worked in the Great Lakes, where Uganda and Tanzania have hosted refugees for years, to check that returns are voluntary, and could it work for Myanmar nationals in Southeast Asia?"
       ]
@@ -139,7 +139,7 @@ window.CPM_DESK_QUESTIONS = {
       dept: "gov", focus: "rivers",
       questions: [
         "Thailand ordered checks on all agricultural imports, with particular attention to goods from Myanmar, and is testing 350 samples of soil, water and produce from 65 subdistricts in Chiang Rai. How do food-safety checks at the border work, and how will results reach farmers and consumers?",
-        "Myanmar declined Thailand's request to suspend the mines for six months, but agreed to seek approval for six joint monitoring stations upstream of the border. How would those stations be run, who would see their results, and what would each government need to act on them?",
+        "Thailand wants its officials to join water tests at six agreed sites inside Myanmar before the end of December, after Myanmar declined to suspend the mines for six months. How would joint testing be run, who would see the results, and what would each government need to act on them?",
         "What has worked elsewhere when pollution from mining crosses a border into a shared river, for example on the Mekong or on rivers shared in the Great Lakes, and could it work here?"
       ]
     },
