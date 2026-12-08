@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-08",
+  updated: "2026-12-09",
   items: {
     "nansen-awards": {
       dept: "health", focus: "health", contested: false,
@@ -29,6 +29,14 @@ window.CPM_DESK_QUESTIONS = {
         "Interpol has identified scam-centre workers from 90 countries, five times as many nationalities as in 2023. How do countries of origin and Southeast Asian governments share information on trafficking victims, and what role do Interpol, UNODC and IOM play?",
         "Interpol says AI helps traffickers write convincing job adverts offering about $1,000 to $1,500 a month. What warnings and checks on overseas job offers do East African governments and recruitment regulators provide?",
         "What has worked to warn jobseekers and stop recruitment into scam centres, in Southeast Asia or in East Africa, and could it work in the other region?"
+      ]
+    },
+    "mae-sot-fire": {
+      dept: "gov", focus: "peace", contested: true,
+      questions: [
+        "A 14-year-old Thai boy was wounded at a school in Mae Sot during fighting on the Myanmar side of the border, and the Thai army sent a written protest through the local border committee. How do Thailand and Myanmar's local border committees work, and what can they do when fighting reaches the Thai side?",
+        "Ban Mae Kon Ken School cancelled classes after the incident and had suspended classes in June for the same reason. What do Thai authorities do to protect schools and residents along the Mae Sot border during fighting across it?",
+        "What has worked to protect border communities when fighting in a neighbouring country spills over, in the Great Lakes or the Nile Basin, and could it work on the Thai–Myanmar border?"
       ]
     },
     "sudan-nyala-aid": {
@@ -53,14 +61,6 @@ window.CPM_DESK_QUESTIONS = {
         "The UAE left the Quad, saying its call for an immediate ceasefire and a civilian-led transition did not win full consensus. Which groups and forums now work on ending Sudan's war, who takes part in each, and how do they coordinate?",
         "The UAE says its engagement in Sudan will now be solely humanitarian. How is humanitarian aid to Sudan coordinated, and how do mediation efforts and aid access relate to each other?",
         "What has helped mediation go forward when several outside groups were working on the same conflict, in the Great Lakes or in ASEAN's approach to Myanmar, and could any of it apply to Sudan?"
-      ]
-    },
-    "uganda-trafficking-sea": {
-      dept: "gov", focus: "peace", contested: false,
-      questions: [
-        "Uganda's foreign ministry reported 1,411 citizens repatriated from Cambodia, 611 from Myanmar and 11 from Laos. Who pays for and organises each step of a return, from release to arrival at home, and what role do IOM and embassies play?",
-        "The minister said Uganda's High Commission in Kuala Lumpur lacks sufficient resources. How do African governments without embassies in Cambodia, Laos or Myanmar provide consular help there?",
-        "What has worked to support survivors after they come home, in East Africa or in Southeast Asia, and could it work for Ugandans returning from scam compounds?"
       ]
     },
     "mekong-arsenic": {

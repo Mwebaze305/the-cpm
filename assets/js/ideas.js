@@ -18,7 +18,7 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-08",
+  updated: "2026-12-09",
   items: [
     {
       id: "forty-two-days",
@@ -61,7 +61,7 @@ window.CPM_IDEAS = {
       photo: "goma-kivu",
       dispatch: "ebola",
       title: "When the supply line is attacked: keeping an Ebola response moving through a war",
-      story: "On 6 December WHO's Director-General, Tedros Adhanom Ghebreyesus, said two men transporting Ebola response supplies for a company WHO uses were killed in an armed attack in DR Congo, AP reported. He said fighting is \"actively derailing\" the response in Ituri, Haut-Uélé and North Kivu. WHO said fresh clashes have uprooted another 74,000 people in North Kivu and 40,000 in Ituri, and that last week it evacuated or repositioned 31 staff cut off from seven health zones in Ituri. Tedros said attacks in Cantine three weeks ago killed 94 people and forced 34,000 to flee, including five confirmed Ebola patients and more than 1,000 high-risk contacts, UN News reported. ECDC said that as of 2 December DR Congo had reported 12,484 confirmed cases, including 6,162 deaths, in eight provinces.",
+      story: "WHO's Ebola incident manager, Catherine Smallwood, said on 8 December that fighting along National Road 27 has almost completely cut off seven health zones in Ituri, that only two of 20 health facilities still work in Nizi, and that more than 1,000 contacts have been lost to follow-up, UN News reported. On 6 December WHO's Director-General, Tedros Adhanom Ghebreyesus, said two men transporting Ebola response supplies for a company WHO uses were killed in an armed attack in DR Congo, AP reported. He said fighting is \"actively derailing\" the response in Ituri, Haut-Uélé and North Kivu. WHO said fresh clashes have uprooted another 74,000 people in North Kivu and 40,000 in Ituri, and that last week it evacuated or repositioned 31 staff cut off from seven health zones in Ituri. Tedros said attacks in Cantine three weeks ago killed 94 people and forced 34,000 to flee, including five confirmed Ebola patients and more than 1,000 high-risk contacts, UN News reported. ECDC said that as of 2 December DR Congo had reported 12,484 confirmed cases, including 6,162 deaths, in eight provinces.",
       why: "Outbreak preparedness depends on supplies, staff and contact tracing reaching people; when fighting displaces patients and contacts, the risk of spread to new areas and across borders grows, which is what border health teams watch for.",
       angles: [
         "How an outbreak response keeps supplies and staff moving when roads and health zones are cut off by fighting.",
@@ -80,9 +80,40 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "UN News (WHO)", date: "2026-12-08", url: "https://news.un.org/en/story/2026/12/1168959" },
         { name: "UN News (WHO)", date: "2026-12-06", url: "https://news.un.org/en/story/2026/12/1168941" },
         { name: "AP (via STAT), WHO Director-General", date: "2026-12-06", url: "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/" },
         { name: "ECDC", date: "2026-12-04", url: "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026" }
+      ]
+    },
+    {
+      id: "school-on-the-border",
+      date: "2026-12-07",
+      for: ["aaron"],
+      focus: "peace",
+      photo: "mae-sot-gate",
+      dispatch: "mae-sot-fire",
+      title: "A school pitch on the front line: protecting Mae Sot from fighting across the border",
+      story: "A 14-year-old Thai boy was hit in the neck while playing football at Ban Mae Kon Ken School in Mae Sot district, Tak province, on 6 December, during fighting on the Myanmar side of the border, The Nation reported. Prime Minister Anutin Charnvirakul said doctors removed a bullet and the boy was out of danger. The Thai army's Ratchamanu Task Force phoned the Myanmar side of the local border committee and sent a written protest to Myanmar's border officials, and Foreign Minister Sihasak Phuangketkeow called for a formal protest. The school, which cancelled classes on 7 December, had also suspended classes in June after rounds from fighting in Myanmar landed on the Thai side.",
+      why: "How governments respond when a neighbour's conflict reaches their territory, through local border committees, protests and regional bodies, is central to intergovernmental relations and to the safety of border communities.",
+      angles: [
+        "Explain how Thailand and Myanmar's local border committees work, and what a written protest through them can and cannot do.",
+        "Follow what happens to a border school and its pupils when classes stop because of fighting across the border.",
+        "What has worked to protect border communities from a neighbour's conflict, in the Great Lakes or the Nile Basin, and could it work on the Thai–Myanmar border?"
+      ],
+      titles: [
+        "A Bullet on the School Pitch: Mae Sot and the War Next Door",
+        "Classes Cancelled Again: Living Beside Myanmar's Fighting",
+        "From Protest Letter to Protection: What Mae Sot Needs from Two Governments"
+      ],
+      outline: [
+        "What happened at Ban Mae Kon Ken School",
+        "How the border committees and the two governments responded",
+        "What fighting across the border means for schools and families",
+        "What should be done"
+      ],
+      sources: [
+        { name: "The Nation Thailand (Thai Foreign Minister, Prime Minister)", date: "2026-12-07", url: "https://www.nationthailand.com/news/general/40074352" }
       ]
     },
     {
@@ -93,7 +124,7 @@ window.CPM_IDEAS = {
       photo: "mae-la",
       dispatch: "nansen-awards",
       title: "Refugees who help: self-reliance in Nakivale and a clinic on the Thailand–Myanmar border",
-      story: "UNHCR has named the winners of its 2026 Nansen Refugee Award, to be presented in Geneva on 8 December. The regional winner for Africa is Paulinho Muzaliwa, a Congolese refugee in Uganda's Nakivale Refugee Settlement, who founded UNIDOS, which helps refugees and host communities become more self-reliant through regenerative agriculture, environmental restoration and livelihood projects; UNHCR says he is helping thousands of people grow their own food, earn an income and build resilience amid declining humanitarian assistance. The regional winner for Asia and the Pacific is Dr Cynthia Maung, who fled Myanmar in 1988 and founded the Mae Tao Clinic on the Thailand–Myanmar border; UNHCR says it has grown into a 134-bed facility caring for hundreds of patients a day, and trains health workers who reach displaced and conflict-affected communities on both sides of the border.",
+      story: "UNHCR's 2026 Nansen Refugee Award ceremony was set for 8 December at Victoria Hall in Geneva, according to its programme; UNHCR was missing roughly two-thirds of its $8.5 billion requirement for this year, The National reported on 7 December. The regional winner for Africa is Paulinho Muzaliwa, a Congolese refugee in Uganda's Nakivale Refugee Settlement, who founded UNIDOS, which helps refugees and host communities become more self-reliant through regenerative agriculture, environmental restoration and livelihood projects; UNHCR says he is helping thousands of people grow their own food, earn an income and build resilience amid declining humanitarian assistance. The regional winner for Asia and the Pacific is Dr Cynthia Maung, who fled Myanmar in 1988 and founded the Mae Tao Clinic on the Thailand–Myanmar border; UNHCR says it has grown into a 134-bed facility caring for hundreds of patients a day, and trains health workers who reach displaced and conflict-affected communities on both sides of the border.",
       why: "Humanitarian and community support for refugees and migrants is shifting as aid declines; both winners show support led from within displaced communities, in Uganda and on the Thailand–Myanmar border where many Myanmar migrant workers and refugees live.",
       angles: [
         "How refugee-led organisations fill gaps when humanitarian assistance declines, using what UNHCR says about UNIDOS.",
@@ -112,6 +143,8 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "The National (UNHCR)", date: "2026-12-07", url: "https://www.thenationalnews.com/news/2026/12/07/un-sounds-alarm-on-funding-crisis-as-it-marks-anniversary-of-refugee-convention" },
+        { name: "UNHCR (Nansen Refugee Award ceremony programme)", date: "2026-12-08", url: "https://www.unhcr.org/sites/default/files/docs/default/2026-12/2026-nansen-refugee-award-ceremony-programme.pdf" },
         { name: "UNHCR", date: "2026-12-04", url: "https://www.unhcr.org/news/press-releases/libyan-rights-defender-among-extraordinary-humanitarians-honoured-unhcr-nansen" }
       ]
     },
@@ -334,36 +367,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "coming-home-from-the-compounds",
-      date: "2026-11-27",
-      for: ["aaron"],
-      focus: "peace",
-      photo: "shwe-kokko",
-      dispatch: "uganda-trafficking-sea",
-      title: "Coming home from the compounds: what Uganda's returns from Southeast Asia ask of two regions",
-      story: "More than 2,030 Ugandans trafficked or stranded in Southeast Asia have returned home, and at least 1,500 are estimated to remain trapped or stranded, The Independent (Kampala) reported, after the Minister of State for Foreign Affairs (Regional Affairs), Kyeyune Haruna Kasolo, gave a statement to Parliament on 25 November. The ministry reported that 1,411 Ugandans have been repatriated from Cambodia, with 21 more awaiting assistance, and 611 from Myanmar, with another 20 expected to return through IOM; 11 have been repatriated from Laos. Partner organisations estimate that between 500 and 1,000 or more Ugandans could still be trapped or stranded in Cambodia. Kasolo said Uganda's High Commission in Kuala Lumpur lacks sufficient resources and asked for supplementary budget allocations, adding: \"Funding is essential, but it cannot, on its own, resolve this challenge.\"",
-      why: "Bringing trafficked citizens home from Southeast Asia depends on relations between governments in Africa and Southeast Asia, on embassies and on IOM; it is a question of policy implementation and of Africa–Southeast Asia cooperation.",
-      angles: [
-        "Follow one return step by step: release, identification, travel documents, the flight home and what happens after arrival.",
-        "What consular help looks like where Uganda has no embassy, and what the minister's request for more resources says about it.",
-        "What has worked to stop fake job offers before people travel, in East Africa or in Southeast Asia, and could the other region use it?"
-      ],
-      titles: [
-        "2,030 Home, 1,500 Still Waiting",
-        "From Kampala to Cambodia and Back: The Long Way Home",
-        "More Than a Flight Home: Uganda's Returnees From the Scam Compounds"
-      ],
-      outline: [
-        "What the minister told Parliament",
-        "How returns from Cambodia, Myanmar and Laos work",
-        "What returnees need after they land",
-        "What should be done"
-      ],
-      sources: [
-        { name: "The Independent, Kampala (via allAfrica), Uganda Ministry of Foreign Affairs", date: "2026-11-27", url: "https://allafrica.com/stories/202611270061.html" }
-      ]
-    },
-    {
       id: "arsenic-in-vientiane",
       date: "2026-12-03",
       for: ["badri"],
@@ -555,13 +558,13 @@ window.CPM_IDEAS = {
     },
     {
       id: "kordofan-again",
-      date: "2026-11-27",
+      date: "2026-12-08",
       for: ["albert", "ohn"],
       focus: "peace",
       photo: "khartoum-confluence",
       dispatch: "kordofan-displacement",
       title: "Fleeing time and again: Kordofan's displaced families",
-      story: "More than 383,000 people have fled Sudan's Kordofan region in the past year, and renewed insecurity forced a further 15,000 to flee in November alone, IOM said on 26 November, UN News reported. Nearly nine in ten of those uprooted came from West Kordofan, including more than 12,700 people from Abu Zabad locality. IOM's chief of mission in Sudan, Mohamed Refaat, said families across Kordofan \"are being forced to flee time and again\", and called for greater protection of civilians and more humanitarian access. FAO and WFP said on 27 November that up to 13 areas in North Darfur and South Kordofan could face famine conditions by January 2027.",
+      story: "RSF raids on villages in the Al-Mureib area of South Kordofan killed at least 14 civilians and drove thousands of villagers westwards towards Al-Abbasiya Tagali, military and government sources told Al Jazeera on 8 December. More than 383,000 people have fled Sudan's Kordofan region in the past year, and renewed insecurity forced a further 15,000 to flee in November alone, IOM said on 26 November, UN News reported. Nearly nine in ten of those uprooted came from West Kordofan, including more than 12,700 people from Abu Zabad locality. IOM's chief of mission in Sudan, Mohamed Refaat, said families across Kordofan \"are being forced to flee time and again\", and called for greater protection of civilians and more humanitarian access. FAO and WFP said on 27 November that up to 13 areas in North Darfur and South Kordofan could face famine conditions by January 2027.",
       why: "Repeated displacement tests how humanitarian and community support reaches people who keep moving, and how security and conflict shape where they can go, in a war whose effects cross Sudan's borders.",
       angles: [
         "Follow what repeated displacement means for a family's shelter, food and services, using IOM's figures for Kordofan.",
@@ -580,6 +583,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "Al Jazeera (OCHA, military and government sources)", date: "2026-12-08", url: "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee" },
         { name: "UN News (IOM, FAO, WFP)", date: "2026-11-27", url: "https://news.un.org/en/story/2026/11/1168893" }
       ]
     },
