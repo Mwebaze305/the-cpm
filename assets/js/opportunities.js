@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-12-08",
+  updated: "2026-12-09",
   items: [
     {
       id: "exchange-of-notes",
@@ -211,7 +211,7 @@ window.CPM_OPPORTUNITIES = {
         th: "นักวิจัยและผู้ปฏิบัติงานด้านภูมิภาคแม่น้ำโขง อาเซียน หรือความสัมพันธ์สหภาพยุโรป–แม่โขง ผู้เข้าร่วมออกค่าเดินทางและที่พักเอง",
         sw: "Watafiti na wataalamu wanaoshughulikia kanda ya Mekong, ASEAN au uhusiano wa EU na Mekong. Washiriki hulipia usafiri na malazi yao wenyewe."
       },
-      checked: "2026-12-07"
+      checked: "2026-12-09"
     },
     {
       id: "codesria-university-2027",
@@ -376,6 +376,33 @@ window.CPM_OPPORTUNITIES = {
         sw: "Raia wa nchi yoyote waliosajiliwa katika programu ya uzamivu iliyoidhinishwa katika chuo kikuu cha Afrika na wanaoishi Afrika, katika sayansi za jamii au za asili au fani zinazohusiana, wenye mradi unaohusiana moja kwa moja na Afrika."
       },
       checked: "2026-11-24"
+    },
+    {
+      id: "stias-iso-lomso-2027",
+      type: "fellowship",
+      org: "Stellenbosch Institute for Advanced Study (STIAS)",
+      region: "africa",
+      deadline: "2027-02-15",
+      link: "https://www.stias.ac.za/fellowships/apply/iso-lomso/",
+      title: {
+        en: "STIAS Iso Lomso Fellowships, 2027 call: three years of research residencies in Stellenbosch for early-career African researchers",
+        fr: "Bourses Iso Lomso du STIAS, appel 2027 : trois ans de résidences de recherche à Stellenbosch pour de jeunes chercheurs africains",
+        th: "ทุน Iso Lomso ของ STIAS รอบปี 2027: การพำนักวิจัยที่สเตลเลนบอชตลอดสามปีสำหรับนักวิจัยชาวแอฟริกันรุ่นใหม่",
+        sw: "Ufadhili wa Iso Lomso wa STIAS, tangazo la 2027: miaka mitatu ya ukaazi wa utafiti Stellenbosch kwa watafiti chipukizi wa Kiafrika"
+      },
+      summary: {
+        en: "A three-year affiliation with STIAS in South Africa, with research residencies totalling ten months, each of ten weeks to five months, starting in 2028. Support while in residence includes travel, accommodation, an office and a monthly stipend; all disciplines are considered.",
+        fr: "Une affiliation de trois ans au STIAS, en Afrique du Sud, avec des résidences de recherche totalisant dix mois, chacune de dix semaines à cinq mois, à partir de 2028. Pendant les résidences, le soutien comprend le voyage, le logement, un bureau et une allocation mensuelle ; toutes les disciplines sont acceptées.",
+        th: "การเป็นสมาชิกของ STIAS ในแอฟริกาใต้เป็นเวลาสามปี พร้อมการพำนักวิจัยรวมสิบเดือน ครั้งละสิบสัปดาห์ถึงห้าเดือน เริ่มในปี 2028 ระหว่างพำนักได้รับการสนับสนุนค่าเดินทาง ที่พัก ห้องทำงาน และเงินรายเดือน รับทุกสาขาวิชา",
+        sw: "Uhusiano wa miaka mitatu na STIAS nchini Afrika Kusini, wenye vipindi vya ukaazi wa utafiti vya jumla ya miezi kumi, kila kimoja cha wiki kumi hadi miezi mitano, kuanzia mwaka 2028. Wakati wa ukaazi msaada unajumuisha usafiri, malazi, ofisi na posho ya kila mwezi; fani zote zinakubaliwa."
+      },
+      who: {
+        en: "Nationals of any African country affiliated with a research or higher education institution in Africa, with a doctorate awarded after 1 January 2019, a completed postdoctoral fellowship or equivalent, and aged 42 or younger on 1 January 2027.",
+        fr: "Ressortissants de tout pays africain rattachés à un établissement de recherche ou d'enseignement supérieur en Afrique, titulaires d'un doctorat obtenu après le 1er janvier 2019, ayant achevé un postdoctorat ou équivalent, et âgés de 42 ans au plus au 1er janvier 2027.",
+        th: "ผู้มีสัญชาติของประเทศใดก็ได้ในแอฟริกา ที่สังกัดสถาบันวิจัยหรือสถาบันอุดมศึกษาในแอฟริกา จบปริญญาเอกหลังวันที่ 1 มกราคม 2019 ผ่านการวิจัยหลังปริญญาเอกหรือเทียบเท่าแล้ว และอายุไม่เกิน 42 ปี ณ วันที่ 1 มกราคม 2027",
+        sw: "Raia wa nchi yoyote ya Afrika walio na uhusiano na taasisi ya utafiti au ya elimu ya juu barani Afrika, wenye shahada ya uzamivu iliyotolewa baada ya 1 Januari 2019, waliokamilisha utafiti wa baada ya uzamivu au unaolingana nao, na wenye umri wa miaka 42 au chini tarehe 1 Januari 2027."
+      },
+      checked: "2026-12-09"
     }
   ]
 };

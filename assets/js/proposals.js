@@ -33,7 +33,7 @@
    outlines and briefs are suggestions the team edits. Proposals whose
    deadline has passed hide themselves. English only. */
 window.CPM_DESK_PROPOSALS = {
-  updated: "2026-12-08",
+  updated: "2026-12-09",
   items: [
     {
       id: "nus-stanford-sea-2027",
@@ -158,7 +158,7 @@ window.CPM_DESK_PROPOSALS = {
         { title: "Corridors for trucks, not for workers?", angle: "What do migrant workers on the Mekong's cross-border corridors need, and what could East Africa's one-stop border posts teach the Mekong?" }
       ],
       link: "https://www.paragoniu.edu.kh/call-for-papers-2nd-international-conference/",
-      checked: "2026-11-15"
+      checked: "2026-12-09"
     },
     {
       id: "noha-2027",
