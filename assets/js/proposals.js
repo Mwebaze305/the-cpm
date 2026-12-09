@@ -33,8 +33,49 @@
    outlines and briefs are suggestions the team edits. Proposals whose
    deadline has passed hide themselves. English only. */
 window.CPM_DESK_PROPOSALS = {
-  updated: "2026-12-09",
+  updated: "2026-12-10",
   items: [
+    {
+      id: "seaga-2027",
+      apply: "paper",
+      dept: "gov",
+      focus: "rivers",
+      contested: false,
+      deadline: "2027-03-15",
+      due: "2027-03-08",
+      title: "A paper on how neighbours govern a polluted border river",
+      ask: "An abstract under one of the numbered conference themes, through the organisers' online form, by 15 March 2027. Acceptance is announced on 15 April; the conference is in Ho Chi Minh City from 29 June to 2 July 2027.",
+      fit: "The page sets no limit on nationality, degree or residence. Registration fees apply: the rates listed include US$250 (global), US$150 (ASEAN) and US$50 (international students), and travel is extra. Five travel awards of US$400 need a full paper and attendance in person.",
+      ideas: [
+        {
+          title: "One river, two sets of tests",
+          problem: "Thailand and Myanmar each test the Kok and Sai rivers, and their results and methods differ.",
+          solution: "Propose a simple shared testing and publication rule, drawing on what river commissions already do."
+        },
+        {
+          title: "What a river commission can do about mines",
+          problem: "Pollution from mining upstream reaches people in another country.",
+          solution: "Compare the tools of the Mekong River Commission and the Nile Basin Initiative for monitoring and early warning, and suggest one step each could borrow."
+        }
+      ],
+      pair: [
+        { id: "badri", role: "Writes the paper" },
+        { id: "aaron", role: "Co-writes the paper" }
+      ],
+      why: "Badri works on public policy and governance and studies in Chiang Rai, beside these rivers; Aaron researches international relations and policy.",
+      outline: [
+        "Title and conference theme",
+        "The question, and why it matters",
+        "Documents and data to use",
+        "What we expect to find",
+        "What should be done: the rule or step the paper proposes"
+      ],
+      briefs: [
+        { title: "Who tests a shared river?", angle: "What has worked in the Nile Basin or the Great Lakes to share water data between neighbours, and could it work on the Kok and Sai?" }
+      ],
+      link: "https://www.seaga.org/news/international-conference-2027/",
+      checked: "2026-12-10"
+    },
     {
       id: "nus-stanford-sea-2027",
       apply: "personal",

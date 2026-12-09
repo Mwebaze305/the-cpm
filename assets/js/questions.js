@@ -13,8 +13,24 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-09",
+  updated: "2026-12-10",
   items: {
+    "malaria-report-2026": {
+      dept: "health", focus: "health", contested: false,
+      questions: [
+        "WHO says partial resistance to artemisinin is confirmed or suspected in 10 African countries, up from eight. Which countries are they, and how do Rwanda, Uganda and their neighbours test for resistance and share results across borders?",
+        "WHO says malaria funding reached $3.55 billion in 2025, 38 per cent of what is needed. How has funding changed in the countries of the Great Lakes and the Nile Basin, and which services have been affected?",
+        "What has worked in the Greater Mekong to contain artemisinin-resistant malaria among mobile and border populations, and could it work in the Great Lakes?"
+      ]
+    },
+    "mae-sot-detained-thais": {
+      dept: "gov", focus: "peace", contested: true,
+      questions: [
+        "Mae Sot opened a help centre for relatives of 827 Thais held in Myanmar. What consular help can a government give citizens detained abroad, and how do the agreements between Thailand and Myanmar provide for their return?",
+        "Thai leaders distinguish people involved in scams from those who were not. What standards exist for telling suspects from trafficking victims after raids on scam compounds, and who applies them?",
+        "What has worked to bring home citizens detained or trafficked abroad, in Southeast Asia or in East African countries such as Uganda, and could it work in the other region?"
+      ]
+    },
     "nansen-awards": {
       dept: "health", focus: "health", contested: false,
       questions: [
@@ -93,22 +109,6 @@ window.CPM_DESK_QUESTIONS = {
         "The presidential order tells authorities at all levels to remove arbitrary checkpoints and stop charging fees that obstruct aid. Who is responsible for carrying it out, and how will compliance be monitored and reported?",
         "The UN says 42 humanitarian workers and contractors have been killed and 42 abducted in South Sudan so far this year. What measures to protect aid workers have the UN and the government set out?",
         "What has worked elsewhere, in the Great Lakes or in Southeast Asia, to keep aid routes open and free of informal fees, and could any of it work in South Sudan?"
-      ]
-    },
-    "sudan-blue-nile": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "IOM says more than 250,000 people have been displaced from seven localities in Blue Nile since January, and the UN says more than 100,000 have fled into Al-Damazin in recent months. Where are they now staying, and who is assisting them?",
-        "Strikes on 24 November also hit power facilities and a dam in Roseires, according to Emergency Lawyers. What do UN agencies report about the effect of attacks on electricity, water and health services in Blue Nile?",
-        "What has helped keep humanitarian corridors open and civilians protected in border regions at war, in the Great Lakes or on the Thai–Myanmar border, and could any of it apply in Blue Nile?"
-      ]
-    },
-    "scam-disruption-week": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "Thai police and the FBI say they cut internet and phone links to 40 scam centres in Myanmar, with more than 30 organisations from 12 countries and several companies taking part. How is such a joint operation organised, and which laws let each partner act across a border?",
-        "The operation froze about 231 million baht in digital currency and identified 422 digital wallets. What happens to frozen funds, and can any of it reach victims, including people trafficked into the compounds?",
-        "What has worked in one region to cut the money and communications that scam networks rely on, in Southeast Asia or East Africa, and could it work in the other?"
       ]
     },
     "eac-council": {
