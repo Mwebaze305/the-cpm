@@ -18,8 +18,70 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-09",
+  updated: "2026-12-10",
   items: [
+    {
+      id: "ten-countries",
+      date: "2026-12-09",
+      for: ["dominick", "pavious"],
+      focus: "health",
+      photo: "anopheles",
+      dispatch: "malaria-report-2026",
+      title: "From eight countries to ten: malaria drug resistance spreads in Africa",
+      story: "WHO's World malaria report 2026, published on 9 December, says partial resistance to artemisinin, the main malaria medicine, is confirmed or suspected in 10 African countries, up from eight, UN News reported. There were 287 million malaria cases and 634,000 deaths in 2025; 464,000 of those who died were children under five. Funding reached $3.55 billion, 38 per cent of what is needed. Resistance to insecticides is confirmed at one site or more in 49 countries, and vaccines are being rolled out in 25.",
+      why: "Detecting resistance depends on laboratories and surveillance, and stopping its spread depends on reaching people who cross borders, which joins biomedical science to border health.",
+      angles: [
+        "How drug resistance is found: what a country needs in its clinics and laboratories to see it early.",
+        "Follow a mobile patient across one border in the Great Lakes, and ask where testing, treatment and follow-up could be lost.",
+        "What has worked to contain resistant malaria among mobile populations in the Greater Mekong, and could it work at the borders of Rwanda, Uganda and Tanzania?"
+      ],
+      titles: [
+        "Eight Countries, Then Ten",
+        "The Mekong Saw This First",
+        "When the Best Malaria Medicine Begins to Fail"
+      ],
+      outline: [
+        "What the new report says",
+        "How resistance is found and tracked",
+        "What the Mekong learned",
+        "What should be done"
+      ],
+      sources: [
+        { name: "UN News (WHO)", date: "2026-12-09", url: "https://news.un.org/en/story/2026/12/1168965" },
+        { name: "Xinhua (WHO)", date: "2026-12-09", url: "https://english.news.cn/20261209/93fa72cc573940d6989e0ffc36c5bacb/c.html" }
+      ]
+    },
+    {
+      id: "held-across-the-moei",
+      date: "2026-12-09",
+      for: ["ohn"],
+      focus: "peace",
+      photo: "moei-bridge",
+      dispatch: "mae-sot-detained-thais",
+      title: "Held across the Moei: 827 Thais, two governments and the way home",
+      story: "Tak's governor opened a help centre in Mae Sot on 8 December for relatives of 827 Thais held in Myanmar after raids on casinos and scam compounds in late November, Thaiger reported. Thailand's foreign minister, Sihasak Phuangketkeow, said the ambassador had gone to Naypyidaw to press for faster help, and called for Thais not involved in scams to be sent home without delay. Thai officials have given no timetable. Also on 8 December, Myanmar began sending home 478 Chinese nationals arrested in Myawaddy, through Mae Sot, Pattaya Mail reported.",
+      why: "Getting citizens home from a conflict zone depends on dealings between governments, and on how security operations treat people who may be suspects or victims.",
+      angles: [
+        "Compare how the returns of Chinese and Thai nationals are being arranged, using only what each government has said.",
+        "Who decides whether a person found in a compound is a suspect or a victim, and by what standard?",
+        "What has worked to bring home people held or trafficked abroad, in East Africa or Southeast Asia, and could it work in the other region?"
+      ],
+      titles: [
+        "Waiting at the Mae Sot District Office",
+        "Two Flights Home, One Long Wait",
+        "Suspect or Victim: The Question at the Moei"
+      ],
+      outline: [
+        "What happened, and who is held",
+        "What the governments have said",
+        "Suspects and victims",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Thaiger (Tak governor, Thai Foreign Minister)", date: "2026-12-09", url: "https://thethaiger.com/hot-news/crime/mae-sot-help-centre-827-thais-held-in-myanmar" },
+        { name: "Pattaya Mail (TNA)", date: "2026-12-09", url: "https://www.pattayamail.com/news/myanmar-repatriates-478-chinese-cyber-scam-suspects-through-thailand-574381" }
+      ]
+    },
     {
       id: "forty-two-days",
       date: "2026-12-07",
@@ -270,36 +332,6 @@ window.CPM_IDEAS = {
         { name: "European Commission (DG ECHO)", date: "2026-12-04", url: "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-provides-eur94-million-humanitarian-aid-south-sudan-2026-2026-12-04_en" },
         { name: "UN News (UN Secretary-General)", date: "2026-12-02", url: "https://news.un.org/en/story/2026/12/1168919" },
         { name: "Xinhua (UN in South Sudan)", date: "2026-12-01", url: "https://english.news.cn/20261201/d91fb9641d6344cfab266853be64bbce/c.html" }
-      ]
-    },
-    {
-      id: "cutting-the-line",
-      date: "2026-12-04",
-      for: ["ohn"],
-      focus: "peace",
-      photo: "shwe-kokko",
-      dispatch: "scam-disruption-week",
-      title: "Cutting the line: a joint operation against Myanmar's scam centres",
-      story: "Thailand's Anti Cyber Scam Centre, part of the Royal Thai Police, and the FBI cut illegal internet and phone connections to 40 scam centres in Myanmar during an operation called Disruption Week Bangkok, held from 2 to 4 December, Thaiger reported. Results announced on 3 December included 50 arrests in connection with 36 online fraud cases, 422 digital wallets linked to scam networks identified, about 231 million baht (US$6.8 million) in digital currency frozen, and at least 1,210 IP addresses linked to scam compounds identified. More than 30 organisations took part, including law enforcement agencies from 12 countries and companies including Meta, SpaceX, TRM Labs, Silent Push and Chainalysis.",
-      why: "Scam compounds sit in conflict zones across a border, so acting against them depends on security cooperation between states and with private companies, which is a question of international relations, security and conflict resolution.",
-      angles: [
-        "Who did what in the operation: which agencies and companies took part, and what each can do from outside Myanmar.",
-        "What cutting connections and freezing wallets can and cannot change for the people held inside the compounds.",
-        "What has worked in one region to cut the money and communications of cross-border criminal networks, in Southeast Asia or East Africa, and could it work in the other?"
-      ],
-      titles: [
-        "Forty Centres Gone Dark",
-        "Pulling the Plug: Police, Platforms and the Scam Compounds",
-        "Frozen Wallets, Cut Cables: What a Week of Disruption Can Do"
-      ],
-      outline: [
-        "What the operation did",
-        "Who took part, and under which powers",
-        "What it means for people inside the compounds",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Thaiger (Royal Thai Police)", date: "2026-12-04", url: "https://thethaiger.com/news/national/thai-police-fbi-meta-myanmar-scam-centres" }
       ]
     },
     {
@@ -650,38 +682,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "damazin-arrivals",
-      date: "2026-11-30",
-      for: ["albert"],
-      focus: "health",
-      photo: "khartoum-confluence",
-      dispatch: "sudan-blue-nile",
-      title: "A town filling with neighbours: displaced families in Al-Damazin",
-      story: "According to the UN, more than 100,000 people from surrounding villages have fled into Al-Damazin, the capital of Sudan's Blue Nile state, over the past few months, AFP reported on 25 November. Bau's commissioner said more than 6,000 families had fled Bau and nearby areas, Asharq Al-Awsat reported on 21 November. IOM says more than 250,000 people have been displaced from seven localities across Blue Nile State since January, Radio Dabanga reported on 30 November. On the evening of 24 November drones struck three adjacent houses in Al-Damazin, killing at least 14 people, including children, a medical source told AFP; the rights group Emergency Lawyers put the toll at 19.",
-      why: "When displaced families arrive in a town that is itself under attack, host communities, local volunteers and aid agencies carry the load; how they are supported is a question of migration, humanitarian and community support.",
-      angles: [
-        "Who receives displaced families in Al-Damazin: host households, local volunteers, aid agencies, and what each provides.",
-        "How families who have fled once plan for the next move when the town they reached is also struck.",
-        "What has helped host communities and displaced people support each other elsewhere, in the Great Lakes or in Southeast Asia, and could it work in Blue Nile?"
-      ],
-      titles: [
-        "One Hundred Thousand Neighbours: Al-Damazin's Arrivals",
-        "Fleeing Into the Line of Fire",
-        "Who Hosts the Displaced When the Host Town Is Hit?"
-      ],
-      outline: [
-        "Who has arrived in Al-Damazin, and from where",
-        "Who is helping them",
-        "Lessons from host communities elsewhere",
-        "What should be done"
-      ],
-      sources: [
-        { name: "AFP (via Arab News)", date: "2026-11-25", url: "https://www.arabnews.pk/middle-east/drone-attack-in-southeast-sudan-kills-14-medical-source-3008046" },
-        { name: "Asharq Al-Awsat", date: "2026-11-21", url: "https://english.aawsat.com/arab-world/5343858-sudans-tasis-alliance-seizes-blue-nile%E2%80%99s-strategic-bau-district" },
-        { name: "Radio Dabanga (IOM)", date: "2026-11-30", url: "https://www.dabangasudan.org/en/all-news/article/fighting-intensifies-as-sudans-warring-parties-both-claim-control-of-blue-nile-territories" }
-      ]
-    },
-    {
       id: "ebola-vaccine-trials",
       date: "2026-11-30",
       for: ["pavious", "dominick"],
@@ -713,39 +713,6 @@ window.CPM_IDEAS = {
         { name: "Euronews (AFP)", date: "2026-11-27", url: "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial" },
         { name: "AFP (via Arab News)", date: "2026-11-18", url: "https://www.arabnews.com/world/strain-specific-ebola-jab-trials-to-start-in-dr-congo-next-week-who-3012781" },
         { name: "Anadolu Agency (via A News)", date: "2026-11-18", url: "https://www.anews.com.tr/africa/2026/11/18/who-says-ebola-outbreak-in-dr-congo-remains-public-health-emergency-of-international-concern" }
-      ]
-    },
-    {
-      id: "blue-nile-front",
-      date: "2026-11-30",
-      for: ["ohn"],
-      focus: "peace",
-      photo: "khartoum-confluence",
-      dispatch: "sudan-blue-nile",
-      title: "A new front on two borders: displacement in Sudan's Blue Nile",
-      story: "On 21 November the Tasis alliance of the RSF and the SPLM-N said it had captured Bau locality in southeastern Blue Nile state, about 70 km southwest of Ed Damazin, Asharq Al-Awsat reported; the army had not commented, and Bau's commissioner said the RSF had entered the locality but not taken all of it. He said more than 6,000 families had fled Bau and nearby areas towards the south of Damazin, according to preliminary figures. On 12 November a Sudanese rights group said more than 3,000 families had fled Damazin and surrounding areas after drone attacks and clashes, most of them to Sennar state, Darfur24 reported. IOM says more than 250,000 people have been displaced from seven localities across Blue Nile State since January, Radio Dabanga reported on 30 November.",
-      why: "Blue Nile state borders Ethiopia and South Sudan, so the fighting bears on cross-border displacement and on relations between neighbouring governments in the Nile Basin, which sit at the centre of international relations, security and conflict resolution.",
-      angles: [
-        "Where people displaced from Blue Nile go, inside Sudan and across its borders, and who assists them.",
-        "What local groups' calls for safe corridors would require of the warring parties and of neighbouring states.",
-        "What has kept humanitarian corridors open in border regions at war elsewhere, in the Great Lakes or on the Thai–Myanmar border, and what could apply in Blue Nile."
-      ],
-      titles: [
-        "Seventy Kilometres from Damazin",
-        "Blue Nile: The War Reaches Sudan's Southeastern Edge",
-        "Six Thousand Families on the Road South"
-      ],
-      outline: [
-        "What happened in Bau and Damazin",
-        "Who has fled, and where to",
-        "Why a border state matters for the region",
-        "Lessons from other border regions at war",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Asharq Al-Awsat", date: "2026-11-21", url: "https://english.aawsat.com/arab-world/5343858-sudans-tasis-alliance-seizes-blue-nile%E2%80%99s-strategic-bau-district" },
-        { name: "Darfur24", date: "2026-11-12", url: "https://darfur24.com/en/2026/11/12/3000-families-displaced-by-fighting-in-blue-nile/" },
-        { name: "Radio Dabanga (IOM)", date: "2026-11-30", url: "https://www.dabangasudan.org/en/all-news/article/fighting-intensifies-as-sudans-warring-parties-both-claim-control-of-blue-nile-territories" }
       ]
     },
     {

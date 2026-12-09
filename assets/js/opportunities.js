@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-12-09",
+  updated: "2026-12-10",
   items: [
     {
       id: "exchange-of-notes",
@@ -376,6 +376,33 @@ window.CPM_OPPORTUNITIES = {
         sw: "Raia wa nchi yoyote waliosajiliwa katika programu ya uzamivu iliyoidhinishwa katika chuo kikuu cha Afrika na wanaoishi Afrika, katika sayansi za jamii au za asili au fani zinazohusiana, wenye mradi unaohusiana moja kwa moja na Afrika."
       },
       checked: "2026-11-24"
+    },
+    {
+      id: "seaga-2027",
+      type: "event",
+      org: "Southeast Asian Geography Association (SEAGA)",
+      region: "sea",
+      deadline: "2027-03-15",
+      link: "https://www.seaga.org/news/international-conference-2027/",
+      title: {
+        en: "Call for abstracts: SEAGA conference on uncertain futures and sustainability, Ho Chi Minh City",
+        fr: "Appel à résumés : conférence de la SEAGA sur les avenirs incertains et la durabilité, Hô Chi Minh-Ville",
+        th: "เปิดรับบทคัดย่อ: การประชุม SEAGA ว่าด้วยอนาคตที่ไม่แน่นอนและความยั่งยืน นครโฮจิมินห์",
+        sw: "Mwito wa muhtasari: mkutano wa SEAGA kuhusu mustakabali usio na uhakika na uendelevu, Jiji la Ho Chi Minh"
+      },
+      summary: {
+        en: "A conference on sustainability for environment and society in Southeast Asia and beyond, from 29 June to 2 July 2027, held with ICERES 2027. Abstracts are due by 15 March 2027. Five travel awards of US$400 each. Registration fees apply: the page lists rates from US$25 to US$250.",
+        fr: "Une conférence sur la durabilité pour l'environnement et la société en Asie du Sud-Est et au-delà, du 29 juin au 2 juillet 2027, organisée avec ICERES 2027. Résumés attendus au plus tard le 15 mars 2027. Cinq bourses de voyage de 400 USD chacune. Des frais d'inscription s'appliquent : la page indique des tarifs de 25 à 250 USD.",
+        th: "การประชุมว่าด้วยความยั่งยืนเพื่อสิ่งแวดล้อมและสังคมในเอเชียตะวันออกเฉียงใต้และภูมิภาคอื่น วันที่ 29 มิถุนายนถึง 2 กรกฎาคม 2027 จัดร่วมกับ ICERES 2027 ส่งบทคัดย่อภายในวันที่ 15 มีนาคม 2027 มีทุนเดินทางห้าทุน ทุนละ 400 ดอลลาร์สหรัฐ มีค่าลงทะเบียน หน้าเว็บระบุอัตรา 25 ถึง 250 ดอลลาร์สหรัฐ",
+        sw: "Mkutano kuhusu uendelevu kwa mazingira na jamii Kusini-Mashariki mwa Asia na kwingineko, kuanzia 29 Juni hadi 2 Julai 2027, unaofanyika pamoja na ICERES 2027. Muhtasari uwasilishwe kufikia 15 Machi 2027. Kuna tuzo tano za safari za dola 400 kila moja. Kuna ada ya usajili: ukurasa unaonyesha viwango vya dola 25 hadi 250."
+      },
+      who: {
+        en: "Researchers and students whose work involves Southeast Asia or other world regions; the page sets no limit on nationality or residence.",
+        fr: "Chercheurs et étudiants dont les travaux portent sur l'Asie du Sud-Est ou d'autres régions du monde ; la page ne fixe aucune limite de nationalité ou de résidence.",
+        th: "นักวิจัยและนักศึกษาที่ศึกษาเกี่ยวกับเอเชียตะวันออกเฉียงใต้หรือภูมิภาคอื่นของโลก หน้าเว็บไม่ได้จำกัดสัญชาติหรือถิ่นที่อยู่",
+        sw: "Watafiti na wanafunzi ambao kazi zao zinahusu Kusini-Mashariki mwa Asia au kanda nyingine za dunia; ukurasa hauweki kikomo cha uraia au makazi."
+      },
+      checked: "2026-12-10"
     },
     {
       id: "stias-iso-lomso-2027",
