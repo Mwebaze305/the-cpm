@@ -13,8 +13,24 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-10",
+  updated: "2026-12-11",
   items: {
+    "myanmar-appeal-2027": {
+      dept: "gov", focus: "health", contested: true,
+      questions: [
+        "The UN and partners appealed for $2 billion to help 11.1 million people in Myanmar in 2027, and say the 2026 response was 52 per cent funded by 30 November. Which services in the plan have been cut or delayed when funding fell short, according to UN reports?",
+        "More than 4 million people are internally displaced in Myanmar. How do UN agencies and local organisations reach displaced people near the Thai border, and what role does Thailand play in that?",
+        "What has worked to keep basic services going for displaced people when appeals are badly underfunded, in the Great Lakes or the Nile Basin, and could it work for Myanmar?"
+      ]
+    },
+    "nakivale-aid-cuts": {
+      dept: "gov", focus: "health", contested: false,
+      questions: [
+        "Refugees with disabilities in Nakivale say support fell from food rations to cash and then to \"almost negligible levels\". How has assistance in Uganda's refugee settlements changed as funding fell, according to UNHCR and WFP reports?",
+        "Nakivale hosts more than 260,000 refugees, about 13,600 of them reported to live with disabilities. How do Uganda's refugee response plans provide for refugees with disabilities, and who pays for it?",
+        "What has worked to protect the most vulnerable refugees when aid is cut, in the camps on the Thai–Myanmar border or elsewhere in Southeast Asia, and could it work in Uganda?"
+      ]
+    },
     "malaria-report-2026": {
       dept: "health", focus: "health", contested: false,
       questions: [
@@ -45,22 +61,6 @@ window.CPM_DESK_QUESTIONS = {
         "Interpol has identified scam-centre workers from 90 countries, five times as many nationalities as in 2023. How do countries of origin and Southeast Asian governments share information on trafficking victims, and what role do Interpol, UNODC and IOM play?",
         "Interpol says AI helps traffickers write convincing job adverts offering about $1,000 to $1,500 a month. What warnings and checks on overseas job offers do East African governments and recruitment regulators provide?",
         "What has worked to warn jobseekers and stop recruitment into scam centres, in Southeast Asia or in East Africa, and could it work in the other region?"
-      ]
-    },
-    "mae-sot-fire": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "A 14-year-old Thai boy was wounded at a school in Mae Sot during fighting on the Myanmar side of the border, and the Thai army sent a written protest through the local border committee. How do Thailand and Myanmar's local border committees work, and what can they do when fighting reaches the Thai side?",
-        "Ban Mae Kon Ken School cancelled classes after the incident and had suspended classes in June for the same reason. What do Thai authorities do to protect schools and residents along the Mae Sot border during fighting across it?",
-        "What has worked to protect border communities when fighting in a neighbouring country spills over, in the Great Lakes or the Nile Basin, and could it work on the Thai–Myanmar border?"
-      ]
-    },
-    "sudan-nyala-aid": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "A drone hit a humanitarian guesthouse in Nyala with UN and NGO staff inside. Which rules of international humanitarian law protect aid workers and their premises, and how are attacks on them recorded and reported?",
-        "WHO has verified 33 attacks on health care in Sudan this year and says drone-caused power cuts and fuel shortages affect surgery, dialysis and intensive care. Which services for displaced people are most affected, and how do hospitals keep running?",
-        "What has helped keep aid and health services reaching displaced people during conflicts in the Great Lakes or Southeast Asia, and could it work in Sudan?"
       ]
     },
     "malaysia-myanmar-returns": {
@@ -122,9 +122,9 @@ window.CPM_DESK_QUESTIONS = {
     "ebola": {
       dept: "health", focus: "health",
       questions: [
-        "Africa CDC says more than 80 per cent of new cases arise outside known contact lists. What stops response teams from finding contacts in conflict-hit areas, and what has kept contact tracing going elsewhere under insecurity?",
-        "WHO says seven in 10 confirmed children under five have died and two-thirds of confirmed deaths happen in the community. What would help families bring sick children to care sooner?",
-        "Kenya has begun a 42-day countdown after nine cases. Which parts of its response, from screening at points of entry to following contacts, could other Great Lakes countries copy, and what has worked at Thailand's border posts?"
+        "WHO's Director-General asked the Security Council for truces of at least six months so that health and humanitarian workers can reach every affected area. How have health or humanitarian truces been agreed and kept in past outbreaks or conflicts, and who monitored them?",
+        "WHO has verified 119 attacks on health care since May, and says transmission continues in the four provinces where violence continues. What protects health workers, supply convoys and treatment centres in areas of fighting?",
+        "Nigeria declared its outbreak over and Kenya discharged its last patient after imported cases. Which parts of their response, from screening at points of entry to following contacts, could other Great Lakes countries copy, and what has worked at Thailand's border posts?"
       ]
     },
     "drc-south-kivu": {

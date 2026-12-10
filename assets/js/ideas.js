@@ -18,8 +18,99 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-10",
+  updated: "2026-12-11",
   items: [
+    {
+      id: "truce-for-ebola",
+      date: "2026-12-09",
+      for: ["ohn"],
+      focus: "peace",
+      photo: "goma-kivu",
+      dispatch: "ebola",
+      title: "Six months of quiet: WHO's call for truces to stop Ebola",
+      story: "On 9 December WHO's Director-General, Tedros Adhanom Ghebreyesus, asked the UN Security Council to call for, and work for, truces of at least six months between all parties in all provinces of DR Congo affected by Ebola, so that health and humanitarian workers have safe and sustained access; he said 90 days was \"nowhere near enough\". He said more than 12,700 cases have been confirmed, with more than 6,300 deaths, that WHO has verified 119 attacks on health care since May, and that transmission has stopped in the four affected provinces without violence but continues in the four where violence continues. Two men carrying supplies to an Ebola treatment centre in Biakato were killed in an armed attack at the weekend before.",
+      why: "A truce to fight a disease is a question of conflict resolution and of how the UN, governments and armed groups deal with one another, with health workers' safety at stake.",
+      angles: [
+        "Set out what the Director-General asked of the Security Council, and what a truce between all parties in all provinces would need in practice.",
+        "Compare the four provinces where transmission has stopped with the four where it continues, using only WHO's figures.",
+        "What has worked to secure health or humanitarian truces in conflicts in Southeast Asia or the Nile Basin, and could it work in eastern DR Congo?"
+      ],
+      titles: [
+        "Six Months of Quiet",
+        "The Best Medicine Is Peace: Ebola and the Case for a Truce",
+        "Four Provinces Without Fighting, Four Without an End"
+      ],
+      outline: [
+        "What WHO asked the Security Council",
+        "Where the outbreak has stopped, and where it has not",
+        "How health truces have worked before",
+        "What should be done"
+      ],
+      sources: [
+        { name: "WHO Director-General (UN Security Council briefing)", date: "2026-12-09", url: "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026" },
+        { name: "Al Jazeera (AP, WHO)", date: "2026-12-10", url: "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak" }
+      ]
+    },
+    {
+      id: "half-funded-myanmar",
+      date: "2026-12-09",
+      for: ["aaron"],
+      focus: "health",
+      photo: "mae-la",
+      dispatch: "myanmar-appeal-2027",
+      title: "Half-funded and growing: Myanmar's 2027 humanitarian appeal",
+      story: "The UN and partners launched a $2 billion appeal on 9 December to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027, UN News reported. The plan gives priority to food, health, nutrition, shelter, safe water and education. The UN Humanitarian Coordinator for Myanmar, Gwyn Lewis, said an estimated 14.8 million people will need assistance and protection next year, including 7.5 million facing \"extreme or catastrophic levels of need\", and that this year's response was \"only 52 per cent funded as of 30 November\". More than 4 million people are internally displaced in Myanmar.",
+      why: "How donors, the UN and neighbouring governments share the cost of a long crisis is a question of partnership and policy implementation, and it bears on hosting along Thailand's border.",
+      angles: [
+        "Read the appeal as a set of choices: what it puts first, and what a 52 per cent funded year meant for people in need.",
+        "Who pays for humanitarian plans in Southeast Asia, and how has that changed as aid budgets shrink?",
+        "What has worked to keep underfunded appeals going in the Great Lakes or the Nile Basin, such as pooled funds or regional partners, and could it work for Myanmar?"
+      ],
+      titles: [
+        "Fifty-Two Per Cent: Myanmar's Aid Gap",
+        "Two Billion Dollars for 11 Million People",
+        "When Half an Appeal Is Paid"
+      ],
+      outline: [
+        "What the 2027 appeal asks for",
+        "What a half-funded year meant",
+        "Who pays, and who could",
+        "What should be done"
+      ],
+      sources: [
+        { name: "UN News (UN Humanitarian Coordinator for Myanmar)", date: "2026-12-09", url: "https://news.un.org/en/story/2026/12/1168971" }
+      ]
+    },
+    {
+      id: "nakivale-disability",
+      date: "2026-12-06",
+      for: ["albert", "yidnekachew"],
+      focus: "health",
+      photo: "bidibidi",
+      dispatch: "nakivale-aid-cuts",
+      title: "Last in line: refugees with disabilities in Nakivale after the aid cuts",
+      story: "Refugees with disabilities in Nakivale refugee settlement, Isingiro District, Uganda, say aid cuts have left them struggling: agencies first replaced food distribution with cash, then reduced support to \"almost negligible levels\", Nile Post reported on 6 December. Nakivale hosts more than 260,000 refugees, of whom about 13,600 are reported to live with disabilities. James Muomamungu, executive director of the Association of Refugees Living with Disabilities, asked aid agencies and the government to enrol refugees with disabilities in resilience programmes. Mayleen Kyomuhendo of the Tunaweza Foundation said some go days without food; the report says many public facilities lack ramps and many cannot afford mobility aids.",
+      why: "When aid falls, community support and welfare policy decide who still gets help; refugees with disabilities show where the gaps are first.",
+      angles: [
+        "Follow the change from food rations to cash to almost nothing, and ask what each step meant for people who cannot work or move easily.",
+        "What would it take to include refugees with disabilities in resilience and livelihood programmes, as their association asks?",
+        "What has worked to support refugees with disabilities in the camps on the Thai–Myanmar border or elsewhere in Southeast Asia, and could it work in Nakivale?"
+      ],
+      titles: [
+        "Last in Line at Nakivale",
+        "No Ramps, No Rations",
+        "From Cash to Almost Nothing"
+      ],
+      outline: [
+        "What refugees with disabilities in Nakivale report",
+        "How support changed as funding fell",
+        "Who could include them, and how",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Nile Post (via allAfrica)", date: "2026-12-06", url: "https://allafrica.com/stories/202612070056.html" }
+      ]
+    },
     {
       id: "ten-countries",
       date: "2026-12-09",
@@ -53,13 +144,13 @@ window.CPM_IDEAS = {
     },
     {
       id: "held-across-the-moei",
-      date: "2026-12-09",
+      date: "2026-12-10",
       for: ["ohn"],
       focus: "peace",
       photo: "moei-bridge",
       dispatch: "mae-sot-detained-thais",
       title: "Held across the Moei: 827 Thais, two governments and the way home",
-      story: "Tak's governor opened a help centre in Mae Sot on 8 December for relatives of 827 Thais held in Myanmar after raids on casinos and scam compounds in late November, Thaiger reported. Thailand's foreign minister, Sihasak Phuangketkeow, said the ambassador had gone to Naypyidaw to press for faster help, and called for Thais not involved in scams to be sent home without delay. Thai officials have given no timetable. Also on 8 December, Myanmar began sending home 478 Chinese nationals arrested in Myawaddy, through Mae Sot, Pattaya Mail reported.",
+      story: "Tak's governor opened a help centre in Mae Sot on 8 December for relatives of 827 Thais held in Myanmar after raids on casinos and scam compounds in late November, Thaiger reported. Thailand's foreign minister, Sihasak Phuangketkeow, said the ambassador had gone to Naypyidaw to press for faster help, and called for Thais not involved in scams to be sent home without delay. On 10 December Sihasak said Thailand had secured permission to visit the 827, held in four prisons across Myanmar, and urged Myanmar to speed up proceedings and consider lighter penalties for those held for illegal entry; none had returned home by then, Khaosod English reported. Also on 8 December, Myanmar began sending home 478 Chinese nationals arrested in Myawaddy, through Mae Sot, Pattaya Mail reported.",
       why: "Getting citizens home from a conflict zone depends on dealings between governments, and on how security operations treat people who may be suspects or victims.",
       angles: [
         "Compare how the returns of Chinese and Thai nationals are being arranged, using only what each government has said.",
@@ -78,6 +169,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "Khaosod English (Thai Foreign Minister)", date: "2026-12-10", url: "https://www.khaosodenglish.com/politics/2026/12/10/thailand-seeks-leniency-for-827-thai-nationals-detained-in-myanmar/" },
         { name: "Thaiger (Tak governor, Thai Foreign Minister)", date: "2026-12-09", url: "https://thethaiger.com/hot-news/crime/mae-sot-help-centre-827-thais-held-in-myanmar" },
         { name: "Pattaya Mail (TNA)", date: "2026-12-09", url: "https://www.pattayamail.com/news/myanmar-repatriates-478-chinese-cyber-scam-suspects-through-thailand-574381" }
       ]
@@ -149,36 +241,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "school-on-the-border",
-      date: "2026-12-07",
-      for: ["aaron"],
-      focus: "peace",
-      photo: "mae-sot-gate",
-      dispatch: "mae-sot-fire",
-      title: "A school pitch on the front line: protecting Mae Sot from fighting across the border",
-      story: "A 14-year-old Thai boy was hit in the neck while playing football at Ban Mae Kon Ken School in Mae Sot district, Tak province, on 6 December, during fighting on the Myanmar side of the border, The Nation reported. Prime Minister Anutin Charnvirakul said doctors removed a bullet and the boy was out of danger. The Thai army's Ratchamanu Task Force phoned the Myanmar side of the local border committee and sent a written protest to Myanmar's border officials, and Foreign Minister Sihasak Phuangketkeow called for a formal protest. The school, which cancelled classes on 7 December, had also suspended classes in June after rounds from fighting in Myanmar landed on the Thai side.",
-      why: "How governments respond when a neighbour's conflict reaches their territory, through local border committees, protests and regional bodies, is central to intergovernmental relations and to the safety of border communities.",
-      angles: [
-        "Explain how Thailand and Myanmar's local border committees work, and what a written protest through them can and cannot do.",
-        "Follow what happens to a border school and its pupils when classes stop because of fighting across the border.",
-        "What has worked to protect border communities from a neighbour's conflict, in the Great Lakes or the Nile Basin, and could it work on the Thai–Myanmar border?"
-      ],
-      titles: [
-        "A Bullet on the School Pitch: Mae Sot and the War Next Door",
-        "Classes Cancelled Again: Living Beside Myanmar's Fighting",
-        "From Protest Letter to Protection: What Mae Sot Needs from Two Governments"
-      ],
-      outline: [
-        "What happened at Ban Mae Kon Ken School",
-        "How the border committees and the two governments responded",
-        "What fighting across the border means for schools and families",
-        "What should be done"
-      ],
-      sources: [
-        { name: "The Nation Thailand (Thai Foreign Minister, Prime Minister)", date: "2026-12-07", url: "https://www.nationthailand.com/news/general/40074352" }
-      ]
-    },
-    {
       id: "hosting-and-helping",
       date: "2026-12-04",
       for: ["albert"],
@@ -239,36 +301,6 @@ window.CPM_IDEAS = {
       sources: [
         { name: "The National (Interpol)", date: "2026-12-04", url: "https://www.thenationalnews.com/news/2026/12/04/how-scam-centres-snare-workers-from-around-world-to-target-victims-with-familiar-accent/" },
         { name: "The Independent, Kampala (via allAfrica), Uganda Ministry of Foreign Affairs", date: "2026-11-27", url: "https://allafrica.com/stories/202611270061.html" }
-      ]
-    },
-    {
-      id: "aid-under-the-drones",
-      date: "2026-12-03",
-      for: ["albert"],
-      focus: "peace",
-      photo: "khartoum-confluence",
-      dispatch: "sudan-nyala-aid",
-      title: "When the aid house is hit: protecting the people who reach Sudan's displaced",
-      story: "A drone hit a humanitarian guesthouse in Nyala on the night of 2 December while UN and NGO staff, including Sudan's Deputy Humanitarian Coordinator, were inside, UN News reported. Denise Brown, the UN's Resident and Humanitarian Coordinator in Sudan, said: \"We are not a legitimate target.\" UN Secretary-General António Guterres called for accountability for attacks on aid workers and facilities. WHO has verified 33 attacks on health care in Sudan this year, including by drones, with 198 deaths and 330 injuries; its representative in Sudan said drone-caused power cuts and fuel shortages are affecting surgery, dialysis and intensive care.",
-      why: "Humanitarian and community support depends on aid workers being able to reach people: the UN says 9 million people are internally displaced in Sudan and nearly 5 million are refugees, mainly in Chad, South Sudan and Egypt.",
-      angles: [
-        "How aid agencies decide whether staff can stay and work after an attack, and what that means for the displaced families they serve.",
-        "What drone strikes on power and fuel mean for hospitals that serve displaced people, using WHO's figures.",
-        "What has helped protect aid workers and keep help reaching displaced people during a conflict in Southeast Asia or the Great Lakes, and could it work in Sudan?"
-      ],
-      titles: [
-        "Not a Target: Aid Workers in Sudan's Drone War",
-        "Lights Out in the Wards: Drones, Fuel and Sudan's Hospitals",
-        "The Guesthouse in Nyala: Who Protects the Helpers?"
-      ],
-      outline: [
-        "What happened in Nyala",
-        "Attacks on health care and aid in Sudan this year",
-        "What it means for displaced people",
-        "What should be done"
-      ],
-      sources: [
-        { name: "UN News (UN in Sudan, WHO)", date: "2026-12-03", url: "https://news.un.org/en/story/2026/12/1168923" }
       ]
     },
     {
@@ -590,13 +622,13 @@ window.CPM_IDEAS = {
     },
     {
       id: "kordofan-again",
-      date: "2026-12-08",
+      date: "2026-12-09",
       for: ["albert", "ohn"],
       focus: "peace",
       photo: "khartoum-confluence",
       dispatch: "kordofan-displacement",
       title: "Fleeing time and again: Kordofan's displaced families",
-      story: "RSF raids on villages in the Al-Mureib area of South Kordofan killed at least 14 civilians and drove thousands of villagers westwards towards Al-Abbasiya Tagali, military and government sources told Al Jazeera on 8 December. More than 383,000 people have fled Sudan's Kordofan region in the past year, and renewed insecurity forced a further 15,000 to flee in November alone, IOM said on 26 November, UN News reported. Nearly nine in ten of those uprooted came from West Kordofan, including more than 12,700 people from Abu Zabad locality. IOM's chief of mission in Sudan, Mohamed Refaat, said families across Kordofan \"are being forced to flee time and again\", and called for greater protection of civilians and more humanitarian access. FAO and WFP said on 27 November that up to 13 areas in North Darfur and South Kordofan could face famine conditions by January 2027.",
+      story: "RSF raids on villages in the Al-Mureib area of South Kordofan killed at least 14 civilians and drove thousands of villagers westwards towards Al-Abbasiya Tagali, military and government sources told Al Jazeera on 8 December. More than 383,000 people have fled Sudan's Kordofan region in the past year, and renewed insecurity forced a further 15,000 to flee in November alone, IOM said on 26 November, UN News reported. Nearly nine in ten of those uprooted came from West Kordofan, including more than 12,700 people from Abu Zabad locality. IOM's chief of mission in Sudan, Mohamed Refaat, said families across Kordofan \"are being forced to flee time and again\", and called for greater protection of civilians and more humanitarian access. FAO and WFP said on 27 November that up to 13 areas in North Darfur and South Kordofan could face famine conditions by January 2027. In Blue Nile state, IOM said on 8 December, more than 257,000 people have been forced from their homes since the start of the year, more than double the nearly 120,000 recorded in mid-October, and thousands of families have sought safety in 16 localities in four other states, UN News reported.",
       why: "Repeated displacement tests how humanitarian and community support reaches people who keep moving, and how security and conflict shape where they can go, in a war whose effects cross Sudan's borders.",
       angles: [
         "Follow what repeated displacement means for a family's shelter, food and services, using IOM's figures for Kordofan.",
@@ -615,6 +647,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "UN News (IOM)", date: "2026-12-09", url: "https://news.un.org/en/story/2026/12/1168971" },
         { name: "Al Jazeera (OCHA, military and government sources)", date: "2026-12-08", url: "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee" },
         { name: "UN News (IOM, FAO, WFP)", date: "2026-11-27", url: "https://news.un.org/en/story/2026/11/1168893" }
       ]
