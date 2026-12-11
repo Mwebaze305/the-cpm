@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-11",
+  updated: "2026-12-12",
   items: {
     "myanmar-appeal-2027": {
       dept: "gov", focus: "health", contested: true,
@@ -55,28 +55,12 @@ window.CPM_DESK_QUESTIONS = {
         "What has worked in refugee-led self-reliance in Uganda, or in cross-border health care on the Thailand–Myanmar border, that could work in the other region?"
       ]
     },
-    "scam-nationalities": {
-      dept: "gov", focus: "peace", contested: false,
-      questions: [
-        "Interpol has identified scam-centre workers from 90 countries, five times as many nationalities as in 2023. How do countries of origin and Southeast Asian governments share information on trafficking victims, and what role do Interpol, UNODC and IOM play?",
-        "Interpol says AI helps traffickers write convincing job adverts offering about $1,000 to $1,500 a month. What warnings and checks on overseas job offers do East African governments and recruitment regulators provide?",
-        "What has worked to warn jobseekers and stop recruitment into scam centres, in Southeast Asia or in East Africa, and could it work in the other region?"
-      ]
-    },
     "malaysia-myanmar-returns": {
       dept: "gov", focus: "health", contested: true,
       questions: [
         "Malaysia says its second round of returns, begun on 7 December, includes only people who completed sentences for immigration offences and chose to return; Human Rights Watch says some people returned in September were not given an option to decline. What screening does Malaysia carry out before a return, and what can UNHCR do without access to immigration detention centres?",
         "How do ASEAN's commitments and the International Court of Justice's 19 November ruling bear on returns of Myanmar nationals from ASEAN member states?",
         "What has worked in the Great Lakes, where Uganda and Tanzania have hosted refugees for years, to check that returns are voluntary, and could it work for Myanmar nationals in Southeast Asia?"
-      ]
-    },
-    "sudan-quad": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "The UAE left the Quad, saying its call for an immediate ceasefire and a civilian-led transition did not win full consensus. Which groups and forums now work on ending Sudan's war, who takes part in each, and how do they coordinate?",
-        "The UAE says its engagement in Sudan will now be solely humanitarian. How is humanitarian aid to Sudan coordinated, and how do mediation efforts and aid access relate to each other?",
-        "What has helped mediation go forward when several outside groups were working on the same conflict, in the Great Lakes or in ASEAN's approach to Myanmar, and could any of it apply to Sudan?"
       ]
     },
     "mekong-arsenic": {
@@ -101,22 +85,6 @@ window.CPM_DESK_QUESTIONS = {
         "What did the November 2022 Pretoria agreement provide for, and which of its mechanisms for monitoring and dialogue are still in place?",
         "Which regional and international bodies have spoken on the renewed fighting in northern Ethiopia and along the Ethiopia–Eritrea border, and what have they proposed?",
         "What has helped keep tensions between neighbouring governments from turning into open war, in the Great Lakes or in Southeast Asia, and could any of it apply to Ethiopia and Eritrea?"
-      ]
-    },
-    "south-sudan-aid-access": {
-      dept: "gov", focus: "peace", contested: false,
-      questions: [
-        "The presidential order tells authorities at all levels to remove arbitrary checkpoints and stop charging fees that obstruct aid. Who is responsible for carrying it out, and how will compliance be monitored and reported?",
-        "The UN says 42 humanitarian workers and contractors have been killed and 42 abducted in South Sudan so far this year. What measures to protect aid workers have the UN and the government set out?",
-        "What has worked elsewhere, in the Great Lakes or in Southeast Asia, to keep aid routes open and free of informal fees, and could any of it work in South Sudan?"
-      ]
-    },
-    "eac-council": {
-      dept: "gov", focus: "trade",
-      questions: [
-        "The EAC Council adopted an amendment bill on eliminating non-tariff barriers. What does the current law provide, and which barriers do traders at border posts such as Busia and Malaba report most often?",
-        "What do the new EAC regulations on portable social security benefits mean for a worker who moves from one member state to another, and how will member states apply them?",
-        "What has worked in ASEAN to cut non-tariff barriers or to let workers carry social security across borders, and could it work in the EAC?"
       ]
     },
     "ebola": {
@@ -149,6 +117,22 @@ window.CPM_DESK_QUESTIONS = {
         "Ethiopia's water minister cites the 2015 Declaration of Principles, and Egypt and Sudan's joint statement speaks of their indivisible water security. What does each text say, and where do the three governments' positions overlap?",
         "The minister proposed joint investments in Blue Nile infrastructure. What joint projects already exist among Nile Basin countries, and how are they run?",
         "What has helped countries sharing a river, for example the members of the Mekong River Commission, share data and consult on new dams, and could any of it work on the Nile?"
+      ]
+    },
+    "south-sudan-hunger": {
+      dept: "gov", focus: "health", contested: false,
+      questions: [
+        "IPC projections say 8.7 million people in South Sudan will face crisis-level hunger or worse in the April–July 2027 lean season. Which counties are classified in Emergency or at risk of famine, and what drives hunger in each, according to the IPC and the agencies?",
+        "UNICEF says funding shortfalls have forced some nutrition sites to close or merge. How is treatment for severe acute malnutrition funded and delivered in South Sudan, and what happens to children when sites close?",
+        "What has worked in one region, in the Great Lakes, the Nile Basin or Southeast Asia, to act on early warnings of hunger before a lean season, and could it work in South Sudan?"
+      ]
+    },
+    "myanmar-thai-imports": {
+      dept: "gov", focus: "trade", contested: true,
+      questions: [
+        "Myanmar's authorities are inspecting warehouses, trucks and markets for Thai goods until 20 December. What rules govern imports from Thailand through the Myawaddy and Tachileik crossings, and what licences do traders need?",
+        "Thai government data put border trade with Myanmar at 141.31 billion baht in the first nine months of the year. How is that trade divided between crossings and goods, and who along the Mae Sot–Myawaddy route depends on it?",
+        "What has worked to keep small cross-border traders in business when border rules tighten, at East African posts such as Busia and Malaba or in Southeast Asia, and could it work in the other region?"
       ]
     }
   }

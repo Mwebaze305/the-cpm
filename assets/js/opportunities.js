@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-12-11",
+  updated: "2026-12-12",
   items: [
     {
       id: "exchange-of-notes",
@@ -292,7 +292,7 @@ window.CPM_OPPORTUNITIES = {
         th: "ผู้สมัครทุกสัญชาติและทุกช่วงอาชีพที่มีพื้นฐานหรือตำแหน่งงานด้านสังคมศาสตร์หรือมนุษยศาสตร์ และศึกษาเอเชียตะวันออกเฉียงใต้ร่วมสมัย ผู้สมัครสาย NUS สมัครผ่านระบบของ NUS แยกต่างหาก",
         sw: "Waombaji wa mataifa yote na hatua zote za taaluma wenye historia ya kitaaluma au nyadhifa katika sayansi ya jamii au ubinadamu, wanaofanya kazi kuhusu Kusini-Mashariki mwa Asia ya kisasa. Waombaji wa njia ya NUS hutuma maombi kupitia mfumo tofauti wa NUS."
       },
-      checked: "2026-12-04"
+      checked: "2026-12-12"
     },
     {
       id: "ssrc-apdd-2027",

@@ -18,8 +18,69 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-11",
+  updated: "2026-12-12",
   items: [
+    {
+      id: "record-lean-season",
+      date: "2026-12-10",
+      for: ["yidnekachew", "badri"],
+      focus: "health",
+      photo: "juba",
+      dispatch: "south-sudan-hunger",
+      title: "A record lean season: 8.7 million facing severe hunger in South Sudan",
+      story: "A record 8.7 million people in South Sudan, 58 per cent of the population analysed, are projected to face crisis-level hunger or worse in the April–July 2027 lean season, about 900,000 more than a year earlier, WFP, FAO and UNICEF said on 10 December; 111,000 would be in Catastrophe (IPC Phase 5), up from 73,000. Eight areas in five counties, Akobo, Uror, Nyirol, Luakpiny/Nasir and Ulang, are at risk of famine under a reasonable worst-case scenario. About 2.2 million young children are suffering or expected to suffer acute malnutrition between July 2026 and June 2027, including 681,000 with severe acute malnutrition. UNICEF said funding shortfalls have forced some nutrition sites to close or merge, and that inflation, a weak currency and trade disrupted by the war in Sudan have pushed food prices up.",
+      why: "Food security and welfare are questions of development economics and public administration: how hunger is measured, how aid is funded and how nutrition services are run decide who is reached before the 2027 lean season.",
+      angles: [
+        "What the IPC figures say about where hunger is worst, and why the numbers have risen since 2026.",
+        "How funding shortfalls that closed or merged nutrition sites change who can get treatment, and how services are organised.",
+        "What early action before a lean season has worked in Southeast Asia or elsewhere in our regions, and could it work in South Sudan?"
+      ],
+      titles: [
+        "Eight Point Seven Million: South Sudan's Hungriest Season Yet",
+        "Before the Lean Season: Five Counties on the Edge of Famine",
+        "When Nutrition Sites Close: Children and Hunger in South Sudan"
+      ],
+      outline: [
+        "What the IPC found",
+        "Where hunger is worst, and why",
+        "Nutrition services and funding",
+        "What should be done"
+      ],
+      sources: [
+        { name: "UNICEF (WFP, FAO, UNICEF joint release)", date: "2026-12-10", url: "https://www.unicef.org/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child" },
+        { name: "UN News (WFP, FAO, UNICEF)", date: "2026-12-10", url: "https://news.un.org/en/story/2026/12/1168980" }
+      ]
+    },
+    {
+      id: "myawaddy-trucks",
+      date: "2026-12-11",
+      for: ["aaron"],
+      focus: "trade",
+      photo: "moei-bridge",
+      dispatch: "myanmar-thai-imports",
+      title: "Fewer trucks at the Friendship Bridge: Myanmar's crackdown on Thai goods",
+      story: "From 8 December, inspection teams from Myanmar's Commerce Ministry, Customs Department and police began a crackdown on Thai goods coming through border gates, targeting warehouses, cargo trucks and distribution networks, until 20 December, The Irrawaddy reported on 11 December. At Myawaddy, opposite Mae Sot, about 20 to 30 trucks normally cross each day; traffic has reportedly fallen to about 10 going out and five coming in. Min Aung Hlaing wants all trade to go through the two Myawaddy Friendship Bridges and the Tachileik crossing. Thai government data put border trade at 141.31 billion baht in the first nine months of the year.",
+      why: "Rules set by governments decide what crosses a border: the crackdown is a question of relations between Thailand and Myanmar and of how trade policy is carried out at Mae Sot, one of the border posts in our trade focus area.",
+      angles: [
+        "What the crackdown covers, who carries it out and how long it lasts, as reported.",
+        "How channelling all trade through the Myawaddy bridges and Tachileik would affect traders and relations between the two governments.",
+        "What has worked to keep border trade predictable for small traders, in the EAC at Busia and Malaba or elsewhere in Southeast Asia, and could it work at Mae Sot?"
+      ],
+      titles: [
+        "Ten Trucks a Day: Inside Myanmar's Crackdown on Thai Goods",
+        "Fewer Trucks at the Friendship Bridge: Trade Between Mae Sot and Myawaddy",
+        "One Route for All Trade? Myanmar's New Push at the Thai Border"
+      ],
+      outline: [
+        "What Myanmar's authorities are doing",
+        "What traders at Myawaddy report",
+        "Border trade in figures",
+        "What should be done"
+      ],
+      sources: [
+        { name: "The Irrawaddy (Thai government data)", date: "2026-12-11", url: "https://www.irrawaddy.com/news/burma/myanmar-regime-intensifies-crackdown-on-illegal-imports-from-thailand.html" }
+      ]
+    },
     {
       id: "truce-for-ebola",
       date: "2026-12-09",
@@ -273,37 +334,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "ninety-nationalities",
-      date: "2026-12-04",
-      for: ["aaron"],
-      focus: "peace",
-      photo: "shwe-kokko",
-      dispatch: "scam-nationalities",
-      title: "Ninety nationalities: why scam centres now recruit from Africa, and what governments can do together",
-      story: "Citizens of 90 countries have been identified by Interpol as working as scammers, a five-fold increase in the number of nationalities since 2023, with 26 countries added since March, according to figures obtained by The National and reported on 4 December. An Interpol analyst, Stephanie Baroud, said the countries targeted for trafficking had grown to include Latin America, Africa, Europe and the Arab world, as operations traffic more victims to target their own nationals, and that AI helps traffickers write convincing job adverts. The National said scam centres are concentrated in Myanmar, Cambodia, Laos and Thailand, and that adverts offer around $1,000 to $1,500 a month. More than 2,030 Ugandans trafficked or stranded in Southeast Asia have returned home, and at least 1,500 are estimated to remain, The Independent (Kampala) reported.",
-      why: "Trafficking into scam centres links the Great Lakes and Southeast Asia through governments, police cooperation and consular help; it tests how countries of origin and transit work together through bodies such as Interpol, ASEAN and the AU.",
-      angles: [
-        "How countries of origin and Southeast Asian governments share information and coordinate rescues and returns.",
-        "What job-advert warnings and recruitment checks East African governments use, and whether they reach jobseekers.",
-        "What has worked to stop recruitment into scam centres in one region, in Southeast Asia or East Africa, that could work in the other?"
-      ],
-      titles: [
-        "Ninety Passports in the Compounds",
-        "The Job Advert That Leads to a Scam Centre",
-        "From Kampala to the Compounds: Who Is Responsible for Bringing People Home?"
-      ],
-      outline: [
-        "What Interpol's figures show",
-        "How recruitment reaches East Africa",
-        "Cooperation between governments of origin and of Southeast Asia",
-        "What should be done"
-      ],
-      sources: [
-        { name: "The National (Interpol)", date: "2026-12-04", url: "https://www.thenationalnews.com/news/2026/12/04/how-scam-centres-snare-workers-from-around-world-to-target-victims-with-familiar-accent/" },
-        { name: "The Independent, Kampala (via allAfrica), Uganda Ministry of Foreign Affairs", date: "2026-11-27", url: "https://allafrica.com/stories/202611270061.html" }
-      ]
-    },
-    {
       id: "returns-by-sea",
       date: "2026-12-07",
       for: ["aaron"],
@@ -335,38 +365,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "famine-before-it-begins",
-      date: "2026-12-04",
-      for: ["yidnekachew"],
-      focus: "health",
-      photo: "juba",
-      dispatch: "south-sudan-aid-access",
-      title: "Before famine begins: money, roads and hunger in South Sudan",
-      story: "On 2 December UN Secretary-General António Guterres said more than half of South Sudan's population faces crisis-level hunger or worse, with a credible risk of famine in hard-to-reach parts of Jonglei and Upper Nile, and that humanitarian plans for South Sudan, Sudan and Somalia are not even half funded, leaving a $2.8 billion gap, UN News reported. On 4 December the European Commission said it had allocated €94 million in humanitarian aid to South Sudan in 2026, after €106 million in 2025. On 1 December the UN welcomed a presidential order telling authorities to remove arbitrary checkpoints and stop fees that obstruct aid or raise its costs, Xinhua reported.",
-      why: "Food security and welfare are development economics questions: how much aid arrives, and what it costs to move it by road and river, shapes hunger in one of the gravest hunger hotspots named by FAO and WFP.",
-      angles: [
-        "What the funding gap and the EU's 2026 allocation mean for food aid in hard-to-reach areas of Jonglei and Upper Nile.",
-        "How checkpoints and fees on roads and rivers raise the cost of moving food, and what the presidential order could change.",
-        "Guterres said famine prevention works if action comes in time; what anticipatory action against hunger has worked in Southeast Asia, and could it work in South Sudan?"
-      ],
-      titles: [
-        "Flashing Red: South Sudan's Hunger and the $2.8 Billion Gap",
-        "Fewer Checkpoints, More Food? South Sudan's Aid Roads",
-        "Acting Before Famine: What Early Aid Can Do in South Sudan"
-      ],
-      outline: [
-        "What the UN and the EU said",
-        "Hunger in South Sudan, in figures",
-        "The cost of moving aid",
-        "What should be done"
-      ],
-      sources: [
-        { name: "European Commission (DG ECHO)", date: "2026-12-04", url: "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-provides-eur94-million-humanitarian-aid-south-sudan-2026-2026-12-04_en" },
-        { name: "UN News (UN Secretary-General)", date: "2026-12-02", url: "https://news.un.org/en/story/2026/12/1168919" },
-        { name: "Xinhua (UN in South Sudan)", date: "2026-12-01", url: "https://english.news.cn/20261201/d91fb9641d6344cfab266853be64bbce/c.html" }
-      ]
-    },
-    {
       id: "checking-every-crate",
       date: "2026-12-04",
       for: ["yidnekachew"],
@@ -395,39 +393,6 @@ window.CPM_IDEAS = {
       ],
       sources: [
         { name: "The Nation Thailand", date: "2026-12-04", url: "https://www.nationthailand.com/news/general/40074246" }
-      ]
-    },
-    {
-      id: "quad-without-uae",
-      date: "2026-12-03",
-      for: ["ohn"],
-      focus: "peace",
-      photo: "khartoum-confluence",
-      dispatch: "sudan-quad",
-      title: "One fewer mediator: Sudan's peace efforts after the UAE leaves the Quad",
-      story: "The United Arab Emirates withdrew with immediate effect on 2 December from the Quad, whose other members are the United States, Saudi Arabia and Egypt, a group set up to try to end the war in Sudan, The National reported. A foreign ministry representative, Afra Al Hameli, said the UAE's call for an immediate and unconditional ceasefire and a transition to an independent, civilian-led government had not won full consensus within the group, and called it \"a difference in the approach, not in the objective itself\"; the ministry said the UAE's engagement in Sudan would now be solely humanitarian. Anwar Gargash, diplomatic adviser to the UAE's president, said the decision reflected a difference of opinion on the priorities of a solution and its path. On 3 December Sudan's foreign ministry welcomed the UAE's withdrawal, saying it would let Khartoum engage more positively with the remaining members, and said it hoped the move would be followed by \"practical steps demonstrating an end to interference in Sudan's internal affairs\", Al Jazeera reported, citing AFP and Reuters; the UAE has been accused of backing the RSF, which it denies. A separate group, the Quintet, brings together the UN, the EU, the African Union, the Arab League and IGAD. A week earlier, Sudan's government rejected an offer by Ethiopia's prime minister, Abiy Ahmed, to host talks among Sudan's parties, saying Ethiopia lacked the neutrality needed; it cited allegations that Ethiopia supported the RSF, which Ethiopia denies, Radio Dabanga and The New Arab reported.",
-      why: "Who mediates a war, and through which forum, is a question of international relations, security and conflict resolution; the war has displaced more than 14 million people, the World Food Programme says.",
-      angles: [
-        "Map the forums that work on Sudan's war, the Quad and the Quintet among them, and what each has asked the parties to do.",
-        "How the UAE's move to a solely humanitarian role could affect aid to the displaced, and who coordinates that aid.",
-        "What has helped peace efforts when several groups of mediators worked on the same war, in the Great Lakes or in ASEAN's approach to Myanmar, and what could Sudan's mediators borrow from it?"
-      ],
-      titles: [
-        "Four Became Three: The Quad After the UAE",
-        "Too Many Tables, No Ceasefire: Who Mediates Sudan's War",
-        "From Mediator to Donor: The UAE's New Role in Sudan"
-      ],
-      outline: [
-        "What happened on 2 December",
-        "The forums working on Sudan's war",
-        "What mediation means for the displaced",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Al Jazeera (AFP, Reuters)", date: "2026-12-03", url: "https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs" },
-        { name: "The National", date: "2026-12-02", url: "https://www.thenationalnews.com/news/2026/12/02/uae-withdraws-from-sudan-negotiating-quad/" },
-        { name: "The New Arab (SUNA)", date: "2026-11-27", url: "https://www.newarab.com/news/sudan-rules-out-ethiopia-host-national-dialogue" },
-        { name: "Radio Dabanga", date: "2026-11-25", url: "https://www.dabangasudan.org/en/all-news/article/sudan-rejects-ethiopias-initiative-to-host-peace-talks" }
       ]
     },
     {
@@ -527,97 +492,6 @@ window.CPM_IDEAS = {
         { name: "Radio Okapi", date: "2026-12-03", url: "https://www.radiookapi.net/2026/12/03/actualite/securite/combats-fardc-frn-les-prix-galopent-sur-le-marche-duvira" },
         { name: "Radio Okapi", date: "2026-12-01", url: "https://www.radiookapi.net/2026/12/01/actualite/securite/combats-frn-fardc-dans-la-ruzizi-des-milliers-de-deplaces-se" },
         { name: "Actualité.cd (OCHA)", date: "2026-11-12", url: "https://actualite.cd/2026/11/12/rdc-la-suite-dintenses-combats-au-sud-kivu-plus-de-323-000-deplaces-enregistres-en" }
-      ]
-    },
-    {
-      id: "checkpoints-and-convoys",
-      date: "2026-12-01",
-      for: ["badri"],
-      focus: "peace",
-      photo: "juba",
-      dispatch: "south-sudan-aid-access",
-      title: "Clearing the road: South Sudan's order to keep aid moving",
-      story: "The UN on 1 December welcomed an order by South Sudan's President Salva Kiir guaranteeing the unhindered movement of humanitarian convoys, relief flights, and road and river transport across the country, Xinhua reported. The order instructs authorities at all levels to dismantle arbitrary and unauthorised checkpoints and to stop imposing fees or charges that obstruct aid delivery or raise its costs. The UN said insecurity, movement restrictions, administrative obstacles and weather-damaged infrastructure have significantly hampered aid operations this year, and that 42 humanitarian workers and contractors have been killed and another 42 abducted so far this year. FAO and WFP name South Sudan, with Sudan, as the gravest of 16 hunger hotspots, UN News reported on 27 November.",
-      why: "Whether an order made at the centre changes what happens at a roadside checkpoint is a question of public administration, and it decides how quickly humanitarian and community support reaches displaced people and host communities.",
-      angles: [
-        "Follow one aid route, by road or by river, and set out who stops convoys along it and on what authority, as far as sources allow.",
-        "Ask how the order will be carried out and checked at county and local level, and who aid agencies can report a breach to.",
-        "What has worked in Southeast Asia or elsewhere in East Africa to remove informal fees on aid and trade routes, and could it work in South Sudan?"
-      ],
-      titles: [
-        "Forty-Two Killed: The Cost of Delivering Aid in South Sudan",
-        "Lifting the Checkpoints: Can an Order Clear South Sudan's Aid Routes?",
-        "Convoys, Flights and Riverboats: Keeping South Sudan's Aid Moving"
-      ],
-      outline: [
-        "What the order says",
-        "What has slowed aid this year",
-        "Turning an order into practice",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Xinhua (UN in South Sudan)", date: "2026-12-01", url: "https://english.news.cn/20261201/d91fb9641d6344cfab266853be64bbce/c.html" },
-        { name: "UN News (FAO, WFP)", date: "2026-11-27", url: "https://news.un.org/en/story/2026/11/1168893" }
-      ]
-    },
-    {
-      id: "eac-barriers-bill",
-      date: "2026-11-30",
-      for: ["yidnekachew", "badri"],
-      focus: "trade",
-      photo: "kampala-lake",
-      dispatch: "eac-council",
-      title: "From a bill to the border post: the EAC's new push on non-tariff barriers",
-      story: "The 48th Ordinary Meeting of the EAC Council of Ministers, held in Kampala, adopted the EAC Elimination of Non-Tariff Barriers (Amendment) Bill, 2026, for submission to the East African Legislative Assembly, the EAC said on 30 November. The EAC said intra-EAC trade rose from 13.8 billion US dollars in 2023 to 19.52 billion in 2025, and total EAC trade from about 95 billion in 2020 to about 156.6 billion in 2025. The Council's chair, Uganda's First Deputy Prime Minister Rebecca Kadaga, said: \"We must accelerate the implementation of Council decisions and directives.\"",
-      why: "Non-tariff barriers raise the cost of moving goods between neighbours, which bears on household welfare, prices and how regional rules are carried out by national administrations.",
-      angles: [
-        "Set out what the amendment bill changes, and what it still needs from the East African Legislative Assembly and from each member state.",
-        "Follow one trade route through a border post such as Busia or Malaba and ask which barriers traders face and who is responsible for removing each one.",
-        "What has worked in ASEAN to report and remove non-tariff barriers, and could it work in the EAC?"
-      ],
-      titles: [
-        "From Arusha to Busia: Will a New Law Clear the Road?",
-        "19.52 Billion Dollars of Trade, and the Barriers Still in the Way",
-        "Passing the Bill Is the Easy Part"
-      ],
-      outline: [
-        "What the Council adopted",
-        "How trade within the EAC has grown",
-        "Where barriers still bite",
-        "What should be done"
-      ],
-      sources: [
-        { name: "East African Community", date: "2026-11-30", url: "https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa" }
-      ]
-    },
-    {
-      id: "eac-portable-benefits",
-      date: "2026-11-30",
-      for: ["albert"],
-      focus: "trade",
-      photo: "kampala-lake",
-      dispatch: "eac-council",
-      title: "Taking your pension with you: portable social security in the EAC",
-      story: "The EAC Council of Ministers adopted the EAC Common Market (Portability of Social Security Benefits) Regulations, 2026, at its 48th Ordinary Meeting, held in Kampala, the EAC said on 30 November. The Council also reaffirmed that students from EAC partner states should pay the same tuition fees as national students, at public and private universities. The Council's chair, Rebecca Kadaga, said regional integration must continue to open opportunities, especially for young people.",
-      why: "Whether workers keep their social security when they move between countries shapes migration for work and how migrant workers and their families are protected.",
-      angles: [
-        "Explain what portability means for a worker who moves from one member state to another, using the regulations' name and purpose as the starting point.",
-        "Ask what national social security funds must do to apply the regulations, and what a worker would need to show.",
-        "What has worked in Southeast Asia to protect migrant workers' social security across borders, for example between Thailand and its neighbours, and could it work in the EAC?"
-      ],
-      titles: [
-        "Your Contributions Should Cross the Border Too",
-        "Working in Kampala, Retiring in Kigali: The EAC's Portability Rules",
-        "A Common Market for Workers, Not Only for Goods"
-      ],
-      outline: [
-        "What the Council adopted",
-        "Who moves for work in the EAC",
-        "What portability needs to work",
-        "What should be done"
-      ],
-      sources: [
-        { name: "East African Community", date: "2026-11-30", url: "https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa" }
       ]
     },
     {
