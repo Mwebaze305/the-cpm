@@ -18,8 +18,39 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-12",
+  updated: "2026-12-13",
   items: [
+    {
+      id: "twelve-per-cent",
+      date: "2026-12-11",
+      for: ["yidnekachew", "badri"],
+      focus: "trade",
+      photo: "dar-harbour",
+      dispatch: "eac-trade",
+      title: "Twelve per cent: why East Africans still trade so little with each other",
+      story: "Trade within the EAC stood at about 12 per cent, compared with about 70 per cent in Europe and more than 55 per cent in Asia, the outgoing vice-chair of the East African Business Council, Jas Bedi, said at its annual general meeting in Nairobi on 8 December, The Standard reported. The council's executive director, Ahmed Farah, cited a directive by EAC heads of state to eliminate 27 reported non-tariff barriers by 30 June 2026, and the listing of products eligible for the Simplified Trade Regime after talks at the Kobero–Kabanga border. Kenya's Cabinet Secretary for the EAC, Beatrice Askul Moe, said doubling trade within the EAC requires deliberate action by governments and the private sector. On 7 December the EAC launched regional digital transformation and AI strategies, which officials said aim to harmonise rules and make digital systems work across borders.",
+      why: "How much neighbours trade, and what stops them, is a question of development economics and of public administration: customs rules, simplified regimes for small traders and shared digital systems are policies that governments design and run.",
+      angles: [
+        "What the 12 per cent figure measures, and what the sources say keeps trade within the EAC low.",
+        "How the Simplified Trade Regime and the 27 reported non-tariff barriers affect small traders at posts such as Kobero–Kabanga.",
+        "What has worked in ASEAN to help small traders and digital trade cross borders, and could it work in the EAC?"
+      ],
+      titles: [
+        "Twelve Per Cent: East Africa's Unfinished Common Market",
+        "Twenty-Seven Barriers and a Border Post: Small Traders at Kobero–Kabanga",
+        "From Paper Forms to Shared Systems: Can Digital Rules Lift East African Trade?"
+      ],
+      outline: [
+        "Where trade within the EAC stands",
+        "The barriers small traders face",
+        "What the new digital strategies promise",
+        "What should be done"
+      ],
+      sources: [
+        { name: "The Standard (EABC)", date: "2026-12-11", url: "https://www.standardmedia.co.ke/business/article/2001564063/karera-takes-eabc-helm-pledges-action-on-barriers-to-regional-trade" },
+        { name: "The Standard (EAC)", date: "2026-12-09", url: "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade" }
+      ]
+    },
     {
       id: "record-lean-season",
       date: "2026-12-10",
@@ -302,38 +333,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "hosting-and-helping",
-      date: "2026-12-04",
-      for: ["albert"],
-      focus: "health",
-      photo: "mae-la",
-      dispatch: "nansen-awards",
-      title: "Refugees who help: self-reliance in Nakivale and a clinic on the Thailand–Myanmar border",
-      story: "UNHCR's 2026 Nansen Refugee Award ceremony was set for 8 December at Victoria Hall in Geneva, according to its programme; UNHCR was missing roughly two-thirds of its $8.5 billion requirement for this year, The National reported on 7 December. The regional winner for Africa is Paulinho Muzaliwa, a Congolese refugee in Uganda's Nakivale Refugee Settlement, who founded UNIDOS, which helps refugees and host communities become more self-reliant through regenerative agriculture, environmental restoration and livelihood projects; UNHCR says he is helping thousands of people grow their own food, earn an income and build resilience amid declining humanitarian assistance. The regional winner for Asia and the Pacific is Dr Cynthia Maung, who fled Myanmar in 1988 and founded the Mae Tao Clinic on the Thailand–Myanmar border; UNHCR says it has grown into a 134-bed facility caring for hundreds of patients a day, and trains health workers who reach displaced and conflict-affected communities on both sides of the border.",
-      why: "Humanitarian and community support for refugees and migrants is shifting as aid declines; both winners show support led from within displaced communities, in Uganda and on the Thailand–Myanmar border where many Myanmar migrant workers and refugees live.",
-      angles: [
-        "How refugee-led organisations fill gaps when humanitarian assistance declines, using what UNHCR says about UNIDOS.",
-        "How a border clinic and the health workers it trains serve displaced people and migrants on both sides of a border.",
-        "What could the refugee-led self-reliance work in Nakivale teach community support for Myanmar migrants and refugees in Thailand, and what could the Thailand–Myanmar border's community health model teach Uganda?"
-      ],
-      titles: [
-        "Farms in Nakivale, Beds in a Border Clinic: Refugees Who Help",
-        "When Aid Shrinks, Refugees Step In",
-        "Two Nansen Winners, Two Borders, One Lesson"
-      ],
-      outline: [
-        "Who the two regional winners are and what they built",
-        "Hosting and help as aid declines",
-        "What each model could offer the other region",
-        "What should be done"
-      ],
-      sources: [
-        { name: "The National (UNHCR)", date: "2026-12-07", url: "https://www.thenationalnews.com/news/2026/12/07/un-sounds-alarm-on-funding-crisis-as-it-marks-anniversary-of-refugee-convention" },
-        { name: "UNHCR (Nansen Refugee Award ceremony programme)", date: "2026-12-08", url: "https://www.unhcr.org/sites/default/files/docs/default/2026-12/2026-nansen-refugee-award-ceremony-programme.pdf" },
-        { name: "UNHCR", date: "2026-12-04", url: "https://www.unhcr.org/news/press-releases/libyan-rights-defender-among-extraordinary-humanitarians-honoured-unhcr-nansen" }
-      ]
-    },
-    {
       id: "returns-by-sea",
       date: "2026-12-07",
       for: ["aaron"],
@@ -528,17 +527,17 @@ window.CPM_IDEAS = {
     },
     {
       id: "tigray-border-front",
-      date: "2026-11-28",
-      for: ["aaron"],
+      date: "2026-12-11",
+      for: ["aaron", "ohn"],
       focus: "peace",
       photo: "au-addis",
       dispatch: "ethiopia-tigray-border",
       title: "Near Badme again: fighting on Ethiopia's border with Eritrea",
-      story: "Clashes between Ethiopian federal forces and Tigrayan troops have been reported near the Eritrean border, in Gual Gemhalo and Nafra, Ethiopia Observer reported on 28 November. Citing ACLED, it said federal forces took control of Gual Gemhalo, between Shiraro and Badme, on 26 November, and that Ethiopian drones struck suspected Eritrean positions near Badme on 12 November, prompting Eritrean artillery fire. Fighting in Tigray resumed in September, undermining the November 2022 Pretoria agreement, Anadolu Agency reported; Ethiopia and Eritrea have reinforced their forces along their shared border, and Prime Minister Abiy Ahmed accused Eritrea of arming groups hostile to his government while dismissing claims that Ethiopia intended to invade.",
+      story: "Ethiopian military and allied forces unlawfully shelled the towns of Alamata and Maichew, in Southern Tigray, during fighting with TPLF forces in late September, killing and wounding at least 62 civilians, Human Rights Watch said on 11 December, calling on Ethiopian authorities to investigate. Clashes between Ethiopian federal forces and Tigrayan troops have been reported near the Eritrean border, in Gual Gemhalo and Nafra, Ethiopia Observer reported on 28 November. Citing ACLED, it said federal forces took control of Gual Gemhalo, between Shiraro and Badme, on 26 November, and that Ethiopian drones struck suspected Eritrean positions near Badme on 12 November, prompting Eritrean artillery fire. Fighting in Tigray resumed in September, undermining the November 2022 Pretoria agreement, Anadolu Agency reported; Ethiopia and Eritrea have reinforced their forces along their shared border, and Prime Minister Abiy Ahmed accused Eritrea of arming groups hostile to his government while dismissing claims that Ethiopia intended to invade.",
       why: "Fighting near a border that two governments once went to war over is a question of intergovernmental relations, peace agreements and conflict resolution in the Nile Basin.",
       angles: [
         "Set out what the Pretoria agreement provided for, and which parts the sources say the renewed fighting has undermined.",
-        "Map the reported clashes and what each side has said, without taking a side.",
+        "Map the reported clashes, the shelling of Alamata and Maichew that Human Rights Watch documented, and what each side has said, without taking a side.",
         "What has helped keep tensions between neighbouring governments from becoming open war, in the Great Lakes or in Southeast Asia, and could it apply here?"
       ],
       titles: [
@@ -553,6 +552,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "Human Rights Watch", date: "2026-12-11", url: "https://www.hrw.org/news/2026/12/11/ethiopia-unlawful-shelling-kills-civilians-in-southern-tigray" },
         { name: "Ethiopia Observer (ACLED, BBC Amharic)", date: "2026-11-28", url: "https://www.ethiopiaobserver.com/2026/11/28/fighting-intensifies-near-eritrean-border-between-federal-forces-tigrayan-troops/" },
         { name: "Anadolu Agency", date: "2026-11-28", url: "https://www.aa.com.tr/en/africa/fighting-intensifies-between-ethiopian-federal-forces-tigrayan-troops-near-eritrean-border/4141394" }
       ]
