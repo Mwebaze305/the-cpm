@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-12",
+  updated: "2026-12-13",
   items: {
     "myanmar-appeal-2027": {
       dept: "gov", focus: "health", contested: true,
@@ -47,12 +47,12 @@ window.CPM_DESK_QUESTIONS = {
         "What has worked to bring home citizens detained or trafficked abroad, in Southeast Asia or in East African countries such as Uganda, and could it work in the other region?"
       ]
     },
-    "nansen-awards": {
-      dept: "health", focus: "health", contested: false,
+    "eac-trade": {
+      dept: "gov", focus: "trade", contested: false,
       questions: [
-        "UNHCR says Paulinho Muzaliwa's organisation, UNIDOS, helps refugees and host communities in Nakivale become more self-reliant through regenerative agriculture and livelihood projects as humanitarian assistance declines. How do Uganda's settlements give refugees land and the right to work, and what support do such refugee-led projects receive?",
-        "UNHCR says the Mae Tao Clinic on the Thailand–Myanmar border has 134 beds and trains health workers who reach displaced communities on both sides of the border. How are health services for displaced people and migrants at this border organised and paid for?",
-        "What has worked in refugee-led self-reliance in Uganda, or in cross-border health care on the Thailand–Myanmar border, that could work in the other region?"
+        "EAC heads of state directed that 27 reported non-tariff barriers be eliminated by 30 June 2026. Which barriers were on the list, and which have been removed, according to EAC and EABC reports?",
+        "How does the EAC's Simplified Trade Regime work for small traders at border posts such as Kobero–Kabanga, which goods does it cover, and what has changed since the list of eligible products was published?",
+        "What has worked in ASEAN to help small traders move goods across borders, for example simplified clearance or digital trade systems, and could it raise trade within the EAC, now about 12 per cent of the total?"
       ]
     },
     "malaysia-myanmar-returns": {
