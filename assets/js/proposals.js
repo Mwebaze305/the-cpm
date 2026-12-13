@@ -33,8 +33,49 @@
    outlines and briefs are suggestions the team edits. Proposals whose
    deadline has passed hide themselves. English only. */
 window.CPM_DESK_PROPOSALS = {
-  updated: "2026-12-10",
+  updated: "2026-12-14",
   items: [
+    {
+      id: "aseas-2027",
+      apply: "paper",
+      dept: "gov",
+      focus: "health",
+      contested: false,
+      deadline: "2027-01-27",
+      due: "2027-01-20",
+      title: "An online paper on hosting refugees for years as aid shrinks: Thailand's border camps and Uganda's settlements",
+      ask: "A proposal for an individual paper presented online, through the organisers' form, by 27 January 2027. The conference runs from 23 to 25 June 2027 with the University of Warwick's Department of Politics and International Studies; online presentations are on 16 June 2027.",
+      fit: "The page sets no eligibility rule for online individual papers; the calls for in-person papers and panels have closed. Submitting is free. Presenters pay registration: £65 for online only (£50 for ASEAS members), and the non-member fee includes a year's membership.",
+      ideas: [
+        {
+          title: "Long stays, short budgets",
+          problem: "Camps on the Thai–Myanmar border and settlements in Uganda have hosted refugees for years while aid has fallen.",
+          solution: "Compare how each has kept basic services going and propose one practice each could borrow."
+        },
+        {
+          title: "Papers that open doors",
+          problem: "Refugees often cannot use national programmes because the documents they hold are not accepted.",
+          solution: "Compare which documents give refugees and migrant workers access to services in Thailand and in Uganda, and suggest a simple rule for accepting them."
+        }
+      ],
+      pair: [
+        { id: "ohn", role: "Writes the paper" },
+        { id: "yidnekachew", role: "Reads the drafts and checks the welfare and aid figures" }
+      ],
+      why: "Ohn works on international relations, security and conflict resolution, including displacement; Yidnekachew works on development economics, poverty and welfare.",
+      outline: [
+        "Title and the question",
+        "Why it matters for Southeast Asia",
+        "The two cases: Thailand's border camps and Uganda's settlements",
+        "Sources and data to use",
+        "What should be done: the step the paper proposes"
+      ],
+      briefs: [
+        { title: "Who pays when hosting lasts for years?", angle: "What has worked in Uganda's settlements to keep refugees fed and in school as aid falls, and could it work in the camps on the Thai–Myanmar border?", contested: false }
+      ],
+      link: "https://aseasuk.org/aseas-2027-cfp/",
+      checked: "2026-12-14"
+    },
     {
       id: "seaga-2027",
       apply: "paper",
@@ -74,7 +115,7 @@ window.CPM_DESK_PROPOSALS = {
         { title: "Who tests a shared river?", angle: "What has worked in the Nile Basin or the Great Lakes to share water data between neighbours, and could it work on the Kok and Sai?" }
       ],
       link: "https://www.seaga.org/news/international-conference-2027/",
-      checked: "2026-12-10"
+      checked: "2026-12-14"
     },
     {
       id: "nus-stanford-sea-2027",
@@ -199,7 +240,7 @@ window.CPM_DESK_PROPOSALS = {
         { title: "Corridors for trucks, not for workers?", angle: "What do migrant workers on the Mekong's cross-border corridors need, and what could East Africa's one-stop border posts teach the Mekong?" }
       ],
       link: "https://www.paragoniu.edu.kh/call-for-papers-2nd-international-conference/",
-      checked: "2026-12-09"
+      checked: "2026-12-14"
     },
     {
       id: "noha-2027",

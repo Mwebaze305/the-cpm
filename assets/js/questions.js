@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-13",
+  updated: "2026-12-14",
   items: {
     "myanmar-appeal-2027": {
       dept: "gov", focus: "health", contested: true,
@@ -27,7 +27,7 @@ window.CPM_DESK_QUESTIONS = {
       dept: "gov", focus: "health", contested: false,
       questions: [
         "Refugees with disabilities in Nakivale say support fell from food rations to cash and then to \"almost negligible levels\". How has assistance in Uganda's refugee settlements changed as funding fell, according to UNHCR and WFP reports?",
-        "Nakivale hosts more than 260,000 refugees, about 13,600 of them reported to live with disabilities. How do Uganda's refugee response plans provide for refugees with disabilities, and who pays for it?",
+        "Refugees cannot get the national identity number that Uganda's Parish Revolving Fund requires. Which government programmes in Uganda are open to refugees, and which documents does each accept?",
         "What has worked to protect the most vulnerable refugees when aid is cut, in the camps on the Thai–Myanmar border or elsewhere in Southeast Asia, and could it work in Uganda?"
       ]
     },
@@ -69,6 +69,14 @@ window.CPM_DESK_QUESTIONS = {
         "Laos found arsenic slightly above the applicable standard at four sites in Vientiane but did not publish the measurements. How do Laos, Thailand and the Mekong River Commission share water-quality data, and what do they publish for the public?",
         "Officials warned that arsenic in irrigation water can build up in rice and vegetables, and Thailand plans to publish crop test results on 15 December. What testing of crops and drinking water do authorities on each side of the Mekong carry out?",
         "What has worked to control pollution from mining upstream on a shared river, in the Nile Basin, the Great Lakes or Southeast Asia, and could it work on the Mekong?"
+      ]
+    },
+    "sudan-sanctions-ethiopia-border": {
+      dept: "gov", focus: "peace", contested: true,
+      questions: [
+        "The Security Council extended the Sudan sanctions regime for two months on 11 December, without the proposed limits on drone supplies. What does the regime cover, how has it been renewed since 2005, and what have the Panel of Experts' published reports said about enforcement?",
+        "Sudan says RSF fighters are gathering in Ethiopia's Amhara and Benishangul-Gumuz regions, next to Gedaref and Blue Nile states. What do UN and humanitarian reports say about civilians and displacement on both sides of this border?",
+        "What has worked to monitor arms embargoes or to ease tensions between neighbouring governments in the Great Lakes, for example through the ICGLR, or in Southeast Asia through ASEAN, and could it work between Sudan and Ethiopia?"
       ]
     },
     "kordofan-displacement": {
