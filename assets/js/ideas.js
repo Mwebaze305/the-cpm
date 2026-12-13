@@ -18,8 +18,73 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-13",
+  updated: "2026-12-14",
   items: [
+    {
+      id: "claims-across-the-border",
+      date: "2026-12-13",
+      for: ["aaron", "ohn"],
+      focus: "peace",
+      photo: "khartoum-confluence",
+      dispatch: "sudan-sanctions-ethiopia-border",
+      title: "Two more months: Sudan's sanctions, and the claims about camps across the Ethiopian border",
+      story: "The UN Security Council unanimously extended the Sudan sanctions regime on 11 December until 12 February 2027, and its Panel of Experts until 12 March 2027; proposals to extend the arms embargo beyond Darfur and to restrict drone supplies were not adopted, Radio Tamazuj and Sudan Tribune reported. Latvia told the Council that drone strikes killed more than 1,630 civilians between January and October, citing the UN human rights office. Sudan's representative accused the UAE of financing RSF training camps in Ethiopia near the Sudanese border; Radio Tamazuj noted the allegations were not independently verified at the meeting. Sudan's army reports RSF concentrations in Ethiopia's Amhara region and reinforcements in Benishangul-Gumuz, Sudan Tribune reported. On 10 December Egypt's foreign minister discussed the situation with Sudan's foreign minister and a US adviser, and also spoke with the UAE's foreign minister about containing the tensions. No response from Ethiopia or the UAE to the latest claims was reported; Ethiopia rejected earlier Sudanese accusations as baseless in May, The Defense Post noted.",
+      why: "A war that crosses borders is managed between governments: through the Security Council, neighbours' diplomacy and border arrangements. How those tools work, and where they fall short, is the core of intergovernmental relations in the Nile Basin.",
+      angles: [
+        "Set out what the sanctions regime covers and what was proposed but not adopted, using the Council's own records.",
+        "Map who has spoken to whom since the claims were made, and which regional bodies (the AU, IGAD) could take the matter up.",
+        "What has worked to ease tensions between neighbouring governments in the Great Lakes, for example through the ICGLR's joint mechanisms, or between ASEAN members, and could it work on the Sudan–Ethiopia border?"
+      ],
+      titles: [
+        "Two More Months for Sudan's Sanctions",
+        "Claims Across the Gedaref Border",
+        "What a Rollover Leaves Undone"
+      ],
+      outline: [
+        "What the Council decided on 11 December",
+        "The claims about the Sudan–Ethiopia border",
+        "Who has responded, and how",
+        "What should be done"
+      ],
+      sources: [
+        { name: "The Defense Post", date: "2026-12-13", url: "https://thedefensepost.com/2026/12/13/sudan-accuses-ethiopia-uae-at-un-of-backing-rsf-border-buildup/" },
+        { name: "Radio Tamazuj", date: "2026-12-11", url: "https://www.radiotamazuj.org/en/news/article/un-security-council-extends-sudan-sanctions-for-two-months" },
+        { name: "Sudan Tribune", date: "2026-12-11", url: "https://sudantribune.com/article/322261" },
+        { name: "Sudan Tribune", date: "2026-12-10", url: "https://sudantribune.com/article/322222" }
+      ]
+    },
+    {
+      id: "id-card-at-the-door",
+      date: "2026-12-10",
+      for: ["albert"],
+      focus: "health",
+      photo: "bidibidi",
+      dispatch: "nakivale-aid-cuts",
+      title: "The card at the door: refugees, identity documents and Uganda's empowerment funds",
+      story: "In a commentary published by the Uganda Broadcasting Corporation on 10 December, the executive director of the Association of Refugees with Disability asked the government to accept refugee identity cards issued by the Office of the Prime Minister for its economic empowerment programmes, noting that the Parish Revolving Fund requires a national identity number, which refugees cannot obtain. Refugees with disabilities in Nakivale say aid cuts have reduced support to \"almost negligible levels\", Nile Post reported on 6 December. On 10 December Uganda handed over its role as a co-convenor of the Global Refugee Forum; its representative said the next forum, in 2027, \"must be about concrete delivery, not just pledges\", UBC reported.",
+      why: "As humanitarian aid shrinks, refugees' access to national programmes decides whether they can support themselves; which documents count is a practical question for migration and development.",
+      angles: [
+        "Follow one refugee with a disability through the steps of applying to a government programme, and note where the identity requirement stops them.",
+        "What concrete pledge could Uganda bring to the 2027 Global Refugee Forum on access to its own programmes?",
+        "What has worked in Thailand or elsewhere in Southeast Asia to give refugees or migrant workers documents that open access to services, and could it work in Uganda?"
+      ],
+      titles: [
+        "The Card at the Door",
+        "Right to Work, No Number to Apply",
+        "From Pledges to Delivery in Nakivale"
+      ],
+      outline: [
+        "What refugees with disabilities are asking for",
+        "Which documents Uganda's programmes accept",
+        "What the next Global Refugee Forum could deliver",
+        "What should be done"
+      ],
+      sources: [
+        { name: "UBC (commentary)", date: "2026-12-10", url: "https://ubc.go.ug/2026/12/10/uganda-must-open-economic-empowerment-programmes-to-refugees-with-disabilities/" },
+        { name: "UBC", date: "2026-12-10", url: "https://ubc.go.ug/2026/12/10/uganda-hands-over-role-as-co-convenor-of-the-global-refugee-forum-in-geneva" },
+        { name: "Nile Post (via allAfrica)", date: "2026-12-06", url: "https://allafrica.com/stories/202612070056.html" }
+      ]
+    },
     {
       id: "twelve-per-cent",
       date: "2026-12-11",

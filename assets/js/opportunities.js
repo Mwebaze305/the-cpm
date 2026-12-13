@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-12-12",
+  updated: "2026-12-14",
   items: [
     {
       id: "exchange-of-notes",
@@ -73,34 +73,6 @@ window.CPM_OPPORTUNITIES = {
         sw: "Wanafunzi na watafiti wa Maziwa Makuu, Bonde la Nile au Kusini-Mashariki mwa Asia."
       },
       checked: "2026-11-02"
-    },
-    {
-      id: "oborot-2026",
-      type: "event",
-      org: "Mae Fah Luang University and The Hong Kong Polytechnic University",
-      region: "sea",
-      eventStart: "2026-12-11",
-      eventEnd: "2026-12-13",
-      link: "https://www.polyu.edu.hk/shtm/news-and-events/events/2026/12/4th_oborot/",
-      title: {
-        en: "4th One Belt • One Road • One Tourism International Conference, Chiang Rai",
-        fr: "4e conférence internationale One Belt • One Road • One Tourism, Chiang Rai",
-        th: "การประชุมนานาชาติ One Belt • One Road • One Tourism ครั้งที่ 4 เชียงราย",
-        sw: "Mkutano wa 4 wa Kimataifa wa One Belt • One Road • One Tourism, Chiang Rai"
-      },
-      summary: {
-        en: "An international tourism conference in Chiang Rai, hosted by Mae Fah Luang University and the School of Hotel and Tourism Management at The Hong Kong Polytechnic University.",
-        fr: "Une conférence internationale sur le tourisme à Chiang Rai, organisée par l'université Mae Fah Luang et l'école d'hôtellerie et de tourisme de l'université polytechnique de Hong Kong.",
-        th: "การประชุมนานาชาติด้านการท่องเที่ยวที่เชียงราย จัดโดยมหาวิทยาลัยแม่ฟ้าหลวงและคณะการโรงแรมและการท่องเที่ยว มหาวิทยาลัยโปลีเทคนิคฮ่องกง",
-        sw: "Mkutano wa kimataifa wa utalii huko Chiang Rai, unaoandaliwa na Chuo Kikuu cha Mae Fah Luang na Shule ya Usimamizi wa Hoteli na Utalii ya Chuo Kikuu cha Polytechnic cha Hong Kong."
-      },
-      who: {
-        en: "Researchers, students and practitioners in tourism and regional development. See the organisers' page for registration.",
-        fr: "Chercheurs, étudiants et praticiens du tourisme et du développement régional. Voir la page des organisateurs pour l'inscription.",
-        th: "นักวิจัย นักศึกษา และผู้ปฏิบัติงานด้านการท่องเที่ยวและการพัฒนาภูมิภาค ดูรายละเอียดการลงทะเบียนในหน้าของผู้จัด",
-        sw: "Watafiti, wanafunzi na wataalamu wa utalii na maendeleo ya kikanda. Angalia ukurasa wa waandaaji kwa usajili."
-      },
-      checked: "2026-11-19"
     },
     {
       id: "noha-2027",
@@ -211,7 +183,7 @@ window.CPM_OPPORTUNITIES = {
         th: "นักวิจัยและผู้ปฏิบัติงานด้านภูมิภาคแม่น้ำโขง อาเซียน หรือความสัมพันธ์สหภาพยุโรป–แม่โขง ผู้เข้าร่วมออกค่าเดินทางและที่พักเอง",
         sw: "Watafiti na wataalamu wanaoshughulikia kanda ya Mekong, ASEAN au uhusiano wa EU na Mekong. Washiriki hulipia usafiri na malazi yao wenyewe."
       },
-      checked: "2026-12-11"
+      checked: "2026-12-14"
     },
     {
       id: "codesria-university-2027",
@@ -378,6 +350,33 @@ window.CPM_OPPORTUNITIES = {
       checked: "2026-11-24"
     },
     {
+      id: "aseas-2027",
+      type: "event",
+      org: "Association of Southeast Asian Studies in the UK (ASEAS UK)",
+      region: "sea",
+      deadline: "2027-01-27",
+      link: "https://aseasuk.org/aseas-2027-cfp/",
+      title: {
+        en: "Call for online papers: ASEAS 2027, the UK conference of Southeast Asian studies, with the University of Warwick",
+        fr: "Appel à communications en ligne : ASEAS 2027, la conférence britannique d'études sur l'Asie du Sud-Est, avec l'université de Warwick",
+        th: "เปิดรับบทความนำเสนอออนไลน์: ASEAS 2027 การประชุมวิชาการเอเชียตะวันออกเฉียงใต้ศึกษาในสหราชอาณาจักร ร่วมกับมหาวิทยาลัยวอริก",
+        sw: "Mwito wa makala za mtandaoni: ASEAS 2027, mkutano wa Uingereza wa masomo ya Kusini-Mashariki mwa Asia, pamoja na Chuo Kikuu cha Warwick"
+      },
+      summary: {
+        en: "The Association of Southeast Asian Studies in the UK holds its biennial conference from 23 to 25 June 2027 with the University of Warwick's Department of Politics and International Studies, with online presentations on 16 June 2027. The calls for in-person papers and panels have closed; proposals for online individual papers are open until 27 January 2027. Submitting is free; presenters pay registration, £65 for online only (£50 for members).",
+        fr: "L'Association of Southeast Asian Studies du Royaume-Uni tient sa conférence biennale du 23 au 25 juin 2027 avec le département de politique et d'études internationales de l'université de Warwick, avec des présentations en ligne le 16 juin 2027. Les appels pour les communications et panels en présentiel sont clos ; les propositions de communications individuelles en ligne sont ouvertes jusqu'au 27 janvier 2027. La soumission est gratuite ; les intervenants paient l'inscription, 65 £ pour la participation en ligne (50 £ pour les membres).",
+        th: "สมาคมเอเชียตะวันออกเฉียงใต้ศึกษาแห่งสหราชอาณาจักร (ASEAS) จัดการประชุมทุกสองปีระหว่างวันที่ 23 ถึง 25 มิถุนายน 2027 ร่วมกับภาควิชาการเมืองและการศึกษาระหว่างประเทศ มหาวิทยาลัยวอริก โดยมีการนำเสนอออนไลน์ในวันที่ 16 มิถุนายน 2027 การรับบทความและกลุ่มอภิปรายแบบนำเสนอในสถานที่ปิดแล้ว ส่วนข้อเสนอบทความเดี่ยวแบบออนไลน์เปิดรับถึงวันที่ 27 มกราคม 2027 การส่งไม่มีค่าใช้จ่าย ผู้นำเสนอต้องชำระค่าลงทะเบียน 65 ปอนด์สำหรับแบบออนไลน์ (50 ปอนด์สำหรับสมาชิก)",
+        sw: "Chama cha Masomo ya Kusini-Mashariki mwa Asia cha Uingereza (ASEAS) kinafanya mkutano wake wa kila miaka miwili kuanzia 23 hadi 25 Juni 2027 pamoja na Idara ya Siasa na Masomo ya Kimataifa ya Chuo Kikuu cha Warwick, na mawasilisho ya mtandaoni tarehe 16 Juni 2027. Miito ya makala na majopo ya ana kwa ana imefungwa; mapendekezo ya makala binafsi za mtandaoni yanapokelewa hadi 27 Januari 2027. Kuwasilisha ni bure; wawasilishaji hulipa ada ya usajili, pauni 65 kwa mtandaoni pekee (pauni 50 kwa wanachama)."
+      },
+      who: {
+        en: "Researchers whose work involves Southeast Asia; the page sets no limit on nationality, degree or residence for online papers.",
+        fr: "Chercheurs dont les travaux portent sur l'Asie du Sud-Est ; la page ne fixe aucune limite de nationalité, de diplôme ou de résidence pour les communications en ligne.",
+        th: "นักวิจัยที่ศึกษาเกี่ยวกับเอเชียตะวันออกเฉียงใต้ หน้าเว็บไม่ได้จำกัดสัญชาติ วุฒิการศึกษา หรือถิ่นที่อยู่สำหรับบทความนำเสนอออนไลน์",
+        sw: "Watafiti ambao kazi zao zinahusu Kusini-Mashariki mwa Asia; ukurasa hauweki kikomo cha uraia, shahada au makazi kwa makala za mtandaoni."
+      },
+      checked: "2026-12-14"
+    },
+    {
       id: "seaga-2027",
       type: "event",
       org: "Southeast Asian Geography Association (SEAGA)",
@@ -402,7 +401,7 @@ window.CPM_OPPORTUNITIES = {
         th: "นักวิจัยและนักศึกษาที่ศึกษาเกี่ยวกับเอเชียตะวันออกเฉียงใต้หรือภูมิภาคอื่นของโลก หน้าเว็บไม่ได้จำกัดสัญชาติหรือถิ่นที่อยู่",
         sw: "Watafiti na wanafunzi ambao kazi zao zinahusu Kusini-Mashariki mwa Asia au kanda nyingine za dunia; ukurasa hauweki kikomo cha uraia au makazi."
       },
-      checked: "2026-12-10"
+      checked: "2026-12-14"
     },
     {
       id: "stias-iso-lomso-2027",
