@@ -18,8 +18,69 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-14",
+  updated: "2026-12-15",
   items: [
+    {
+      id: "two-thirds-of-a-season",
+      date: "2026-12-14",
+      for: ["yidnekachew"],
+      focus: "health",
+      photo: "lake-victoria",
+      dispatch: "east-africa-rains",
+      title: "Two-thirds of a season: poor short rains across East Africa",
+      story: "FEWS NET said on 14 December that October–December rains have been below average across large parts of Kenya, in most of Uganda except Karamoja, and in central, eastern and southern South Sudan; in Rwanda and Burundi, most areas are 10 to 25 per cent below average after a poor start to Season A rains in September. Crop conditions are mixed, and FEWS NET said \"crops remain at risk given that the season is already two-thirds complete\". Pasture remains poor in Kenya's pastoral areas, with livestock deaths reported in Baringo and Turkana. Rain forecast through the third week of December is well below average, and slightly above-average rain is forecast for January 2027, which could bring flash floods.",
+      why: "A poor season reaches household welfare through harvests, food prices and livestock, and early warnings like FEWS NET's give planners time to act; this is the core of poverty and food-security analysis in the region.",
+      angles: [
+        "Trace how a below-average season shows up in household welfare: which indicators (prices, harvests, livestock) move first, and in which districts.",
+        "What do national early-warning and social-protection systems in Kenya, Uganda, Rwanda and Burundi do when FEWS NET signals a poor season?",
+        "What has worked in Southeast Asia to protect farmers' food and income after a failed rainy season, such as crop insurance or rapid cash transfers, and could it work in the Great Lakes?"
+      ],
+      titles: [
+        "Two-Thirds of a Season",
+        "When the Short Rains Come Up Short",
+        "Warned in December, Hungry by March?"
+      ],
+      outline: [
+        "What FEWS NET found",
+        "Where crops and pasture are failing",
+        "What the outlook means for households",
+        "What should be done"
+      ],
+      sources: [
+        { name: "FEWS NET", date: "2026-12-14", url: "https://fews.net/east-africa/seasonal-monitor/december-2026" }
+      ]
+    },
+    {
+      id: "closed-gates-open-talks",
+      date: "2026-12-14",
+      for: ["aaron"],
+      focus: "peace",
+      photo: "bangkok-river",
+      dispatch: "thai-cambodia-checkpoints",
+      title: "Closed gates, open talks: Thailand and Cambodia's land border",
+      story: "Thailand's prime minister, Anutin Charnvirakul, said on 12 December that border checkpoints with Cambodia \"will not reopen, not yet\", and that reopening must wait for progress on boundary demarcation and maritime benefit-sharing, Khaosod English reported. He cited progress after meeting Cambodia's prime minister, Hun Manet, in Hanoi; land demarcation under a 2000 memorandum of understanding is about 60 to 70 per cent complete, and neither country has an ambassador in the other's capital. On 14 December a Thai military adviser said 822 PMN-2 anti-personnel mines had been found along the border in 2025 and 2026 and urged Cambodia to resume mine clearance; Cambodia's Senior Minister Ly Thuch said demining must respect sovereignty, and Cambodia has called for joint investigations, The Nation reported.",
+      why: "How two ASEAN members settle a boundary dispute between themselves, and what that means for people who live and trade along the border, is intergovernmental relations in practice.",
+      angles: [
+        "Set out what each government has said about the talks and the conditions for reopening, using official statements on both sides.",
+        "Who loses most while the land border is closed: small traders, workers who cross daily, or border towns? Look for figures from official or established sources.",
+        "What has worked in the EAC or along Nile Basin borders to keep trade and movement going for border communities while governments settle a dispute, and could it work here?"
+      ],
+      titles: [
+        "Closed Gates, Open Talks",
+        "Sixty Per Cent of a Border",
+        "Waiting at a Shut Checkpoint"
+      ],
+      outline: [
+        "What the two governments have said",
+        "The talks and what they cover",
+        "Life on a closed border",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Khaosod English", date: "2026-12-12", url: "https://www.khaosodenglish.com/politics/2026/12/12/anutin-rules-out-border-reopening-as-thailand-and-cambodia-pursue-bilateral-talks/" },
+        { name: "The Nation (Thai military, Cambodian officials)", date: "2026-12-14", url: "https://www.nationthailand.com/news/general/40074605" }
+      ]
+    },
     {
       id: "claims-across-the-border",
       date: "2026-12-13",
@@ -398,37 +459,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "returns-by-sea",
-      date: "2026-12-07",
-      for: ["aaron"],
-      focus: "health",
-      photo: "mae-la",
-      dispatch: "malaysia-myanmar-returns",
-      title: "Ships home: Malaysia's returns to Myanmar after the genocide ruling",
-      story: "On 7 December Malaysia began returning more than 1,400 Myanmar nationals in a second round, from the Lumut naval base; the Home Ministry said only people who had completed sentences for immigration offences and chose to return were included, and Human Rights Watch said some of those returned in September had not been given an option to decline, Al Jazeera and Reuters reported. Earlier, malaysia's prime minister, Anwar Ibrahim, told parliament on 24 November that Malaysia would return 6,803 Myanmar nationals in December, 1,500 of them on three Myanmar navy vessels on 6 and 7 December, Human Rights Watch reported. Malaysia says it has already returned 10,476 Myanmar nationals in 2026 and that all returns were voluntary; Human Rights Watch calls that misleading and asks for forced returns to be suspended and for UNHCR, which has had no access to immigration detention centres since 2019, to screen everyone first. Anwar said Malaysia would respect the International Court of Justice's 19 November ruling that Myanmar committed genocide against the Rohingya, but must negotiate with Myanmar's leadership on repatriation.",
-      why: "How ASEAN governments handle returns to Myanmar is a question of intergovernmental relations and policy implementation; more than 225,000 refugees and asylum seekers are registered with UNHCR in Malaysia, about 90 per cent of them from Myanmar, Human Rights Watch said.",
-      angles: [
-        "What Malaysia has said about screening people before return, and what Human Rights Watch and UNHCR ask for.",
-        "How the ICJ's 19 November ruling and ASEAN's approach to Myanmar bear on returns from member states.",
-        "What has worked in the Great Lakes, where Uganda and Tanzania have hosted refugees for years, to make sure returns are voluntary, and could it work in Southeast Asia?"
-      ],
-      titles: [
-        "Six Thousand Eight Hundred Places on the Boats: Malaysia's December Returns",
-        "Who Decides to Go Home? Returns from Malaysia to Myanmar",
-        "After the Ruling: Refugee Returns and ASEAN's Neighbours"
-      ],
-      outline: [
-        "What Malaysia announced",
-        "What Human Rights Watch reports",
-        "Refugees from Myanmar in Malaysia",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Al Jazeera (Reuters, Malaysian Home Ministry)", date: "2026-12-07", url: "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round" },
-        { name: "Human Rights Watch (Malaysian government statements)", date: "2026-12-02", url: "https://www.hrw.org/news/2026/12/03/malaysia-thousands-face-deportation-to-myanmar" }
-      ]
-    },
-    {
       id: "checking-every-crate",
       date: "2026-12-04",
       for: ["yidnekachew"],
@@ -623,37 +653,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "nile-two-texts",
-      date: "2026-11-24",
-      for: ["aaron"],
-      focus: "rivers",
-      photo: "gerd-space",
-      dispatch: "nile-water-use",
-      title: "Two texts, one river: what Ethiopia, Egypt and Sudan each say about the Nile",
-      story: "In an interview with the Ethiopian News Agency published on 24 November, Ethiopia's Minister of Water and Energy, Habtamu Itefa, said Egypt should use Nile water more efficiently rather than blame upstream countries, should seek Ethiopia's consent for its own development projects because Ethiopia also has plans, and should stop unilateral actions; he proposed joint investments in Blue Nile infrastructure, including dams. He said the Blue Nile contributes more than 86 per cent of the Nile's annual flow. On 2 November, after a meeting of their foreign and irrigation ministers in Cairo, Egypt and Sudan said in a joint statement that their water security is indivisible and called on Ethiopia to abandon unilateral policies, Addis Standard reported, citing Egyptian media. Ethiopia inaugurated the Grand Ethiopian Renaissance Dam in September 2025; Addis Standard puts its installed capacity at about 5,150 megawatts.",
-      why: "How governments that share a river talk to one another, and which agreements each side relies on, is a question of intergovernmental relations and policy at the heart of the shared rivers focus area.",
-      angles: [
-        "Set the minister's points beside Egypt and Sudan's joint statement: where do they differ, and where do they meet?",
-        "What the 1959 agreement and the 2015 Declaration of Principles each cover, and what neither covers.",
-        "What has worked on the Mekong, through the Mekong River Commission's data sharing and prior consultation on new dams, that could help Nile Basin governments, and what has not?"
-      ],
-      titles: [
-        "Eighty-Six Per Cent: Ethiopia's Case on the Blue Nile",
-        "1959 or 2015? The Texts Behind the Nile Dispute",
-        "Consent Upstream, Consent Downstream"
-      ],
-      outline: [
-        "What each government said in November",
-        "The agreements each side cites",
-        "What the Mekong's experience shows",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Ethiopian News Agency (via AllAfrica)", date: "2026-11-24", url: "https://allafrica.com/stories/202611250085.html" },
-        { name: "Addis Standard (via AllAfrica)", date: "2026-11-03", url: "https://allafrica.com/stories/202611030630.html" }
-      ]
-    },
-    {
       id: "ebola-vaccine-trials",
       date: "2026-11-30",
       for: ["pavious", "dominick"],
@@ -717,37 +716,6 @@ window.CPM_IDEAS = {
       sources: [
         { name: "UN News (WHO)", date: "2026-11-17", url: "https://news.un.org/en/story/2026/11/1168827" },
         { name: "Al Jazeera (Reuters, Africa CDC)", date: "2026-11-15", url: "https://www.aljazeera.com/news/2026/11/15/africa-cdc-says-ebola-outbreak-in-dr-congo-still-not-under-control" }
-      ]
-    },
-    {
-      id: "ebola-money",
-      date: "2026-11-15",
-      for: ["yidnekachew", "badri", "dominick"],
-      focus: "health",
-      photo: "goma-kivu",
-      dispatch: "ebola",
-      title: "Pledged but not paid: money, payroll and the Ebola response",
-      story: "Africa CDC's director-general, Jean Kaseya, told Reuters on 15 November that only $1.3 billion of the $2.9 billion pledged by donors for the Ebola response has been released, and that DR Congo is digitising the payroll of health workers who have gone months without pay, Al Jazeera reported. He called coordination between donors and DR Congo “a collective failure”. WHO said on 15 November that delays in paying frontline health workers and responders create tension and slow the response, and that fast, flexible funding must be sustained through 2027. Government data show more than 11,200 cases and 5,500 deaths in eight of DR Congo's 26 provinces.",
-      why: "How money reaches the front line, and how health workers are paid, decides whether an outbreak response can keep going. It is a question of public finance and administration as much as of public health.",
-      angles: [
-        "Where pledged money goes before it reaches a health worker, and why releases lag behind pledges.",
-        "What digitising a payroll can and cannot fix when health workers have gone unpaid for months.",
-        "What has worked to pay health workers on time in past outbreaks, in Africa or in Southeast Asia, that could help now?"
-      ],
-      titles: [
-        "$1.3 Billion of $2.9 Billion: The Gap Between Pledges and the Front Line",
-        "Unpaid in an Outbreak: Why Payroll Matters for Ebola",
-        "Paying the People Who Stop Ebola"
-      ],
-      outline: [
-        "What has been pledged and what has been released",
-        "Why late pay slows a response",
-        "What has worked elsewhere to pay health workers on time",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Al Jazeera (Reuters, Africa CDC)", date: "2026-11-15", url: "https://www.aljazeera.com/news/2026/11/15/africa-cdc-says-ebola-outbreak-in-dr-congo-still-not-under-control" },
-        { name: "WHO Regional Office for Africa", date: "2026-11-15", url: "https://www.afro.who.int/countries/democratic-republic-of-congo/news/six-months-accessing-hard-reach-communities-key-halting-ebola-outbreak" }
       ]
     },
     {
