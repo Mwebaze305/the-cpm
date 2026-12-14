@@ -13,8 +13,24 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-14",
+  updated: "2026-12-15",
   items: {
+    "east-africa-rains": {
+      dept: "gov", focus: "health", contested: false,
+      questions: [
+        "FEWS NET says October–December rains were below average in Kenya, Uganda, Rwanda, Burundi and South Sudan, with Rwanda and Burundi 10 to 25 per cent below average in most areas. Which districts are worst affected, and what do national and FEWS NET reports say about harvests and food prices there?",
+        "How do Uganda's refugee settlements and their host communities depend on the short rains for food, and how have WFP and the government responded to poor seasons in the past?",
+        "What has worked in Southeast Asia, for example in the Mekong countries, to protect smallholder farmers' food and income when a rainy season fails, and could it work in the Great Lakes?"
+      ]
+    },
+    "thai-cambodia-checkpoints": {
+      dept: "gov", focus: "trade", contested: true,
+      questions: [
+        "Thailand's prime minister says border checkpoints with Cambodia will stay closed until boundary demarcation and maritime talks progress. Which checkpoints are closed, since when, and what do Thai and Cambodian official sources say about the effect on cross-border trade?",
+        "What do the 2000 memorandum of understanding on land boundary demarcation and the joint bodies set up under it provide for, and how far has demarcation gone, according to both governments?",
+        "What has worked to keep trade and movement going for border communities while two neighbouring governments settle a boundary dispute, in the EAC or along Nile Basin borders, and could it work on the Thai–Cambodian border?"
+      ]
+    },
     "myanmar-appeal-2027": {
       dept: "gov", focus: "health", contested: true,
       questions: [
@@ -53,14 +69,6 @@ window.CPM_DESK_QUESTIONS = {
         "EAC heads of state directed that 27 reported non-tariff barriers be eliminated by 30 June 2026. Which barriers were on the list, and which have been removed, according to EAC and EABC reports?",
         "How does the EAC's Simplified Trade Regime work for small traders at border posts such as Kobero–Kabanga, which goods does it cover, and what has changed since the list of eligible products was published?",
         "What has worked in ASEAN to help small traders move goods across borders, for example simplified clearance or digital trade systems, and could it raise trade within the EAC, now about 12 per cent of the total?"
-      ]
-    },
-    "malaysia-myanmar-returns": {
-      dept: "gov", focus: "health", contested: true,
-      questions: [
-        "Malaysia says its second round of returns, begun on 7 December, includes only people who completed sentences for immigration offences and chose to return; Human Rights Watch says some people returned in September were not given an option to decline. What screening does Malaysia carry out before a return, and what can UNHCR do without access to immigration detention centres?",
-        "How do ASEAN's commitments and the International Court of Justice's 19 November ruling bear on returns of Myanmar nationals from ASEAN member states?",
-        "What has worked in the Great Lakes, where Uganda and Tanzania have hosted refugees for years, to check that returns are voluntary, and could it work for Myanmar nationals in Southeast Asia?"
       ]
     },
     "mekong-arsenic": {
@@ -117,14 +125,6 @@ window.CPM_DESK_QUESTIONS = {
         "Thailand ordered checks on all agricultural imports, with particular attention to goods from Myanmar, and is testing 350 samples of soil, water and produce from 65 subdistricts in Chiang Rai. How do food-safety checks at the border work, and how will results reach farmers and consumers?",
         "Thailand wants its officials to join water tests at six agreed sites inside Myanmar before the end of December, after Myanmar declined to suspend the mines for six months. How would joint testing be run, who would see the results, and what would each government need to act on them?",
         "What has worked elsewhere when pollution from mining crosses a border into a shared river, for example on the Mekong or on rivers shared in the Great Lakes, and could it work here?"
-      ]
-    },
-    "nile-water-use": {
-      dept: "gov", focus: "rivers", contested: true,
-      questions: [
-        "Ethiopia's water minister cites the 2015 Declaration of Principles, and Egypt and Sudan's joint statement speaks of their indivisible water security. What does each text say, and where do the three governments' positions overlap?",
-        "The minister proposed joint investments in Blue Nile infrastructure. What joint projects already exist among Nile Basin countries, and how are they run?",
-        "What has helped countries sharing a river, for example the members of the Mekong River Commission, share data and consult on new dams, and could any of it work on the Nile?"
       ]
     },
     "south-sudan-hunger": {
