@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-12-14",
+  updated: "2026-12-16",
   items: [
     {
       id: "exchange-of-notes",
@@ -73,34 +73,6 @@ window.CPM_OPPORTUNITIES = {
         sw: "Wanafunzi na watafiti wa Maziwa Makuu, Bonde la Nile au Kusini-Mashariki mwa Asia."
       },
       checked: "2026-11-02"
-    },
-    {
-      id: "noha-2027",
-      type: "scholarship",
-      org: "NOHA+ Erasmus Mundus consortium",
-      region: "global",
-      focus: "health",
-      deadline: "2026-12-15",
-      link: "https://apply.nohanet.org/",
-      title: {
-        en: "Erasmus Mundus scholarships: NOHA+ Master's in International Humanitarian Action, 2027–2029",
-        fr: "Bourses Erasmus Mundus : master NOHA+ en action humanitaire internationale, 2027–2029",
-        th: "ทุน Erasmus Mundus: หลักสูตรปริญญาโท NOHA+ ด้านปฏิบัติการด้านมนุษยธรรมระหว่างประเทศ 2027–2029",
-        sw: "Ufadhili wa Erasmus Mundus: Shahada ya Uzamili ya NOHA+ katika Hatua za Kibinadamu za Kimataifa, 2027–2029"
-      },
-      summary: {
-        en: "A two-year joint master's at European universities on humanitarian action, with Erasmus Mundus scholarships for the 2027–2029 cohort.",
-        fr: "Un master conjoint de deux ans dans des universités européennes sur l'action humanitaire, avec des bourses Erasmus Mundus pour la promotion 2027–2029.",
-        th: "หลักสูตรปริญญาโทร่วมสองปีในมหาวิทยาลัยยุโรปด้านปฏิบัติการด้านมนุษยธรรม พร้อมทุน Erasmus Mundus สำหรับรุ่น 2027–2029",
-        sw: "Shahada ya uzamili ya pamoja ya miaka miwili katika vyuo vikuu vya Ulaya kuhusu hatua za kibinadamu, na ufadhili wa Erasmus Mundus kwa kundi la 2027–2029."
-      },
-      who: {
-        en: "Applicants from any country with a bachelor's degree in a relevant field, completed by 15 December 2026, and the required language level.",
-        fr: "Candidats de tous pays titulaires d'une licence dans un domaine pertinent, obtenue au plus tard le 15 décembre 2026, et du niveau de langue requis.",
-        th: "ผู้สมัครจากทุกประเทศที่สำเร็จปริญญาตรีในสาขาที่เกี่ยวข้องภายในวันที่ 15 ธันวาคม 2026 และมีระดับภาษาตามที่กำหนด",
-        sw: "Waombaji kutoka nchi yoyote wenye shahada ya kwanza katika fani husika, iliyokamilika kufikia 15 Desemba 2026, na kiwango cha lugha kinachohitajika."
-      },
-      checked: "2026-11-19"
     },
     {
       id: "emmir-2027",

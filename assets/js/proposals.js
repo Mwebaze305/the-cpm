@@ -33,7 +33,7 @@
    outlines and briefs are suggestions the team edits. Proposals whose
    deadline has passed hide themselves. English only. */
 window.CPM_DESK_PROPOSALS = {
-  updated: "2026-12-14",
+  updated: "2026-12-16",
   items: [
     {
       id: "aseas-2027",
@@ -241,41 +241,6 @@ window.CPM_DESK_PROPOSALS = {
       ],
       link: "https://www.paragoniu.edu.kh/call-for-papers-2nd-international-conference/",
       checked: "2026-12-14"
-    },
-    {
-      id: "noha-2027",
-      apply: "personal",
-      dept: "health",
-      focus: "health",
-      deadline: "2026-12-15",
-      due: "2026-12-08",
-      title: "An application for the NOHA+ master's in International Humanitarian Action",
-      ask: "An online application with all documents by 15 December 2026 (23:59 GMT) to be considered for an Erasmus Mundus scholarship for the 2027–2029 cohort.",
-      fit: "For the scholarship, a bachelor's degree in a field relevant to humanitarian action must be finished by 15 December 2026, and people who already had an Erasmus Mundus scholarship cannot get another. The master's is two years, full time, at universities in Europe. Check the document list and language rules on the application portal.",
-      ideas: [
-        {
-          title: "From the border to the field",
-          problem: "Humanitarian programmes need people who understand how disease and displacement cross borders.",
-          solution: "Build the motivation statement around work on the health of migrants and mobile populations at points of entry, and what the degree would add to it."
-        }
-      ],
-      pair: [
-        { id: "dominick", role: "Applies" },
-        { id: "albert", role: "Reads the drafts" }
-      ],
-      why: "Dominick's work is the health of migrants and mobile populations at borders. Albert's research is humanitarian and community support for migrant workers.",
-      outline: [
-        "Motivation statement: why humanitarian action, and why now",
-        "Experience: border health and work with mobile populations",
-        "What you will bring to the cohort, and take home",
-        "Choice of universities, and the language each needs",
-        "Documents to gather (check the portal's list)"
-      ],
-      briefs: [
-        { title: "When aid shrinks, who keeps border health running?", angle: "What has kept health screening and care going for mobile populations at points of entry when funding fell, in East Africa or the Mekong, and what could the other region copy?" }
-      ],
-      link: "https://apply.nohanet.org/",
-      checked: "2026-11-15"
     },
     {
       id: "emmir-2027",

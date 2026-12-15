@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-15",
+  updated: "2026-12-16",
   items: {
     "east-africa-rains": {
       dept: "gov", focus: "health", contested: false,
@@ -71,12 +71,12 @@ window.CPM_DESK_QUESTIONS = {
         "What has worked in ASEAN to help small traders move goods across borders, for example simplified clearance or digital trade systems, and could it raise trade within the EAC, now about 12 per cent of the total?"
       ]
     },
-    "mekong-arsenic": {
-      dept: "gov", focus: "rivers", contested: false,
+    "un-water-conference": {
+      dept: "gov", focus: "rivers", contested: true,
       questions: [
-        "Laos found arsenic slightly above the applicable standard at four sites in Vientiane but did not publish the measurements. How do Laos, Thailand and the Mekong River Commission share water-quality data, and what do they publish for the public?",
-        "Officials warned that arsenic in irrigation water can build up in rice and vegetables, and Thailand plans to publish crop test results on 15 December. What testing of crops and drinking water do authorities on each side of the Mekong carry out?",
-        "What has worked to control pollution from mining upstream on a shared river, in the Nile Basin, the Great Lakes or Southeast Asia, and could it work on the Mekong?"
+        "Eighty heads of state and government endorsed the voluntary Abu Dhabi Declaration on Water for Shared Prosperity, one of whose four objectives is international water cooperation. What does the text say about rivers shared between countries, and which Nile Basin and Mekong states are on the published list of endorsements?",
+        "Egypt told the conference that Ethiopia's unilateral operation of its Nile dam exposes Egypt and Sudan to drought and flood risks, and called for a legally binding agreement. What have Egypt, Ethiopia and Sudan each said in official statements about sharing data on the dam's operation, and what has the Nile Basin Initiative done on it?",
+        "What has worked on the Mekong, for example the Mekong River Commission's procedures for notifying and sharing data on projects, that could help Nile Basin states manage a shared river, and what could the Mekong learn from the Nile Basin?"
       ]
     },
     "sudan-sanctions-ethiopia-border": {
@@ -123,7 +123,7 @@ window.CPM_DESK_QUESTIONS = {
       dept: "gov", focus: "rivers",
       questions: [
         "Thailand ordered checks on all agricultural imports, with particular attention to goods from Myanmar, and is testing 350 samples of soil, water and produce from 65 subdistricts in Chiang Rai. How do food-safety checks at the border work, and how will results reach farmers and consumers?",
-        "Thailand wants its officials to join water tests at six agreed sites inside Myanmar before the end of December, after Myanmar declined to suspend the mines for six months. How would joint testing be run, who would see the results, and what would each government need to act on them?",
+        "Thailand plans to use military channels, including the Third Army Region and the two countries' border committees, to reach authorities and armed groups in Myanmar about mines that a working group links to turbid water in the rivers. How do the Regional Border Committee and the Mae Sai–Tachileik Township Border Committee work, and what have they agreed on river pollution before?",
         "What has worked elsewhere when pollution from mining crosses a border into a shared river, for example on the Mekong or on rivers shared in the Great Lakes, and could it work here?"
       ]
     },

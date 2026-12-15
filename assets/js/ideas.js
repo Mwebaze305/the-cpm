@@ -18,8 +18,40 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-15",
+  updated: "2026-12-16",
   items: [
+    {
+      id: "eighty-signatures-one-river",
+      date: "2026-12-11",
+      for: ["aaron"],
+      focus: "rivers",
+      photo: "gerd-space",
+      dispatch: "un-water-conference",
+      title: "Eighty signatures, two rivers: shared water at the Abu Dhabi conference",
+      story: "Eighty heads of state and government had endorsed the Abu Dhabi Declaration on Water for Shared Prosperity by 11 December, after the 2026 UN Water Conference in Abu Dhabi on 8–10 December, the UAE's foreign ministry said. The declaration is voluntary and non-binding, and one of its four objectives is international water cooperation. The Earth Negotiations Bulletin reported that several leaders stressed greater cooperation across borders, and that Cambodia spoke of the role of the Mekong and the Tonle Sap. Egypt's water minister, Hani Sewilam, told the conference that Ethiopia's unilateral operation of its Nile dam exposes Egypt and Sudan to drought and flood risks, and renewed Egypt's call for a legally binding agreement, Ahram Online reported; Ahram Online reported no Ethiopian response.",
+      why: "Global water meetings set the language that governments then use with their neighbours; how that language applies to the Nile and the Mekong is a question of intergovernmental relations and policy implementation in two of our regions.",
+      angles: [
+        "Read the declaration's text on international water cooperation against what the Nile and Mekong states actually do: where does a voluntary text help, and where does it stop?",
+        "Lay out, from official statements only, what Egypt, Ethiopia and Sudan each ask of the others on the dam, and where their asks overlap.",
+        "What has worked on the Mekong, such as the Mekong River Commission's notification and data-sharing procedures, that could help Nile Basin states, and what could the Mekong learn from the Nile Basin?"
+      ],
+      titles: [
+        "Eighty Signatures, Two Rivers",
+        "A Voluntary Text for a Binding Problem",
+        "From Abu Dhabi to the Blue Nile: What a Water Declaration Can and Cannot Do"
+      ],
+      outline: [
+        "What was agreed in Abu Dhabi",
+        "What Egypt said, and what is on record from Ethiopia and Sudan",
+        "What the Mekong's experience shows",
+        "What should be done"
+      ],
+      sources: [
+        { name: "UAE Ministry of Foreign Affairs", date: "2026-12-11", url: "https://www.mofa.gov.ae/en/MediaHub/News/2026/12/11/uae-water-declaration" },
+        { name: "Ahram Online (Egypt's water minister)", date: "2026-12-09", url: "https://english.ahram.org.eg/News/585465.aspx" },
+        { name: "Earth Negotiations Bulletin (IISD)", date: "2026-12-08", url: "https://enb.iisd.org/2026-un-water-conference-daily-report-8dec2026" }
+      ]
+    },
     {
       id: "two-thirds-of-a-season",
       date: "2026-12-14",
@@ -487,72 +519,6 @@ window.CPM_IDEAS = {
       ],
       sources: [
         { name: "The Nation Thailand", date: "2026-12-04", url: "https://www.nationthailand.com/news/general/40074246" }
-      ]
-    },
-    {
-      id: "arsenic-in-vientiane",
-      date: "2026-12-03",
-      for: ["badri"],
-      focus: "rivers",
-      photo: "mekong-laos",
-      dispatch: "mekong-arsenic",
-      title: "Arsenic in the Mekong: who tests a shared river, and who is told",
-      story: "Laos's Ministry of Agriculture and Environment said on 1 December that preliminary tests found arsenic slightly above the applicable standard in Mekong water samples from all four sites tested in Vientiane Capital, in Sikhottabong and Hadxayfong districts, the Laotian Times reported on 3 December; officials did not disclose the exact measurements, and other indicators were within standard limits. Officials advised people not to collect Mekong water for drinking or cooking, warned that arsenic in irrigation water can build up in rice and vegetables, and planned another round of sampling on 4 December; a joint assessment with Thailand and the Mekong River Commission is expected in early December. In Thailand, the government is tightening checks on imports of minerals and toxic waste over pollution in northern rivers and plans to publish crop test results on 15 December, The Nation reported on 1 December. Last month Lao authorities linked cyanide found in the Huai Hin Lai stream in Xieng Khouang province to illegal gold ore processing, the Laotian Times reported.",
-      why: "How governments test a shared river, publish the results and act together on mining upstream is a question of public policy and governance; Thailand and Myanmar are to hold talks on river pollution this month.",
-      angles: [
-        "What the public was told in Vientiane, and what was not published, and how that compares with Thailand's plans to publish crop test results.",
-        "What a joint assessment with the Mekong River Commission can and cannot do, and who acts on its findings.",
-        "What has worked to control pollution from mining upstream on a shared river, in the Nile Basin or the Great Lakes, and could Mekong governments use it?"
-      ],
-      titles: [
-        "Slightly Above the Standard: Arsenic and the Right to Know",
-        "Four Samples in Vientiane, One River for Four Countries",
-        "Before It Reaches the Rice: Arsenic and the Mekong"
-      ],
-      outline: [
-        "What Laos found in Vientiane",
-        "What Thailand and Laos are doing",
-        "Who governs pollution on a shared river",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Laotian Times (Lao Ministry of Agriculture and Environment)", date: "2026-12-03", url: "https://laotiantimes.com/2026/12/03/laos-finds-arsenic-above-safety-threshold-in-mekong-river-samples-in-vientiane" },
-        { name: "The Nation Thailand", date: "2026-12-01", url: "https://www.nationthailand.com/news/general/40074146" },
-        { name: "Khaosod English", date: "2026-12-01", url: "https://www.khaosodenglish.com/politics/2026/12/01/thailand-to-hold-river-pollution-talks-with-myanmar-in-december/" },
-        { name: "Laotian Times", date: "2026-11-23", url: "https://laotiantimes.com/2026/11/23/xieng-khouang-fish-deaths-linked-to-illegal-gold-processing-authorities-say" }
-      ]
-    },
-    {
-      id: "arsenic-rice-health",
-      date: "2026-12-03",
-      for: ["pavious"],
-      focus: "rivers",
-      photo: "mekong-laos",
-      dispatch: "mekong-arsenic",
-      title: "From river to rice: arsenic in the Mekong and the health of people who farm it",
-      story: "Laos's Ministry of Agriculture and Environment said on 1 December that preliminary tests found arsenic slightly above the applicable standard in Mekong water samples from all four sites tested in Vientiane Capital, in Sikhottabong and Hadxayfong districts, the Laotian Times reported on 3 December; officials did not disclose the exact measurements, and other indicators were within standard limits. Officials advised people not to collect Mekong water for drinking or cooking, warned that arsenic in irrigation water can build up in rice and vegetables, and planned another round of sampling on 4 December; a joint assessment with Thailand and the Mekong River Commission is expected in early December. In Thailand, the government is tightening checks on imports of minerals and toxic waste over pollution in northern rivers and plans to publish crop test results on 15 December, The Nation reported on 1 December. Last month Lao authorities linked cyanide found in the Huai Hin Lai stream in Xieng Khouang province to illegal gold ore processing, the Laotian Times reported.",
-      why: "Lao officials warned that arsenic in irrigation water can build up in rice and vegetables; how exposure is measured and prevented is a question for biomedical science and public health.",
-      angles: [
-        "What testing of water, crops and people would show who is exposed, and which laboratories along the Mekong can do it.",
-        "What advice to stop collecting river water for drinking and cooking asks of households without other supplies.",
-        "What has worked to monitor heavy metals in water and food near mining areas, in the Great Lakes or in Southeast Asia, and could it work along the Mekong?"
-      ],
-      titles: [
-        "Arsenic in the Paddy: Testing the Mekong's Food",
-        "Don't Drink the River: What Vientiane's Warning Means",
-        "Measuring Exposure Before It Becomes Illness"
-      ],
-      outline: [
-        "What was found and what was advised",
-        "How arsenic reaches people",
-        "Testing water, crops and people",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Laotian Times (Lao Ministry of Agriculture and Environment)", date: "2026-12-03", url: "https://laotiantimes.com/2026/12/03/laos-finds-arsenic-above-safety-threshold-in-mekong-river-samples-in-vientiane" },
-        { name: "The Nation Thailand", date: "2026-12-01", url: "https://www.nationthailand.com/news/general/40074146" },
-        { name: "Khaosod English", date: "2026-12-01", url: "https://www.khaosodenglish.com/politics/2026/12/01/thailand-to-hold-river-pollution-talks-with-myanmar-in-december/" },
-        { name: "Laotian Times", date: "2026-11-23", url: "https://laotiantimes.com/2026/11/23/xieng-khouang-fish-deaths-linked-to-illegal-gold-processing-authorities-say" }
       ]
     },
     {
