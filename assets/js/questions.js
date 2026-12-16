@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   items: {
     "east-africa-rains": {
       dept: "gov", focus: "health", contested: false,
@@ -39,28 +39,12 @@ window.CPM_DESK_QUESTIONS = {
         "What has worked to keep basic services going for displaced people when appeals are badly underfunded, in the Great Lakes or the Nile Basin, and could it work for Myanmar?"
       ]
     },
-    "nakivale-aid-cuts": {
-      dept: "gov", focus: "health", contested: false,
-      questions: [
-        "Refugees with disabilities in Nakivale say support fell from food rations to cash and then to \"almost negligible levels\". How has assistance in Uganda's refugee settlements changed as funding fell, according to UNHCR and WFP reports?",
-        "Refugees cannot get the national identity number that Uganda's Parish Revolving Fund requires. Which government programmes in Uganda are open to refugees, and which documents does each accept?",
-        "What has worked to protect the most vulnerable refugees when aid is cut, in the camps on the Thai–Myanmar border or elsewhere in Southeast Asia, and could it work in Uganda?"
-      ]
-    },
     "malaria-report-2026": {
       dept: "health", focus: "health", contested: false,
       questions: [
         "WHO says partial resistance to artemisinin is confirmed or suspected in 10 African countries, up from eight. Which countries are they, and how do Rwanda, Uganda and their neighbours test for resistance and share results across borders?",
         "WHO says malaria funding reached $3.55 billion in 2025, 38 per cent of what is needed. How has funding changed in the countries of the Great Lakes and the Nile Basin, and which services have been affected?",
         "What has worked in the Greater Mekong to contain artemisinin-resistant malaria among mobile and border populations, and could it work in the Great Lakes?"
-      ]
-    },
-    "mae-sot-detained-thais": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "Mae Sot opened a help centre for relatives of 827 Thais held in Myanmar. What consular help can a government give citizens detained abroad, and how do the agreements between Thailand and Myanmar provide for their return?",
-        "Thai leaders distinguish people involved in scams from those who were not. What standards exist for telling suspects from trafficking victims after raids on scam compounds, and who applies them?",
-        "What has worked to bring home citizens detained or trafficked abroad, in Southeast Asia or in East African countries such as Uganda, and could it work in the other region?"
       ]
     },
     "eac-trade": {
@@ -85,6 +69,22 @@ window.CPM_DESK_QUESTIONS = {
         "The Security Council extended the Sudan sanctions regime for two months on 11 December, without the proposed limits on drone supplies. What does the regime cover, how has it been renewed since 2005, and what have the Panel of Experts' published reports said about enforcement?",
         "Sudan says RSF fighters are gathering in Ethiopia's Amhara and Benishangul-Gumuz regions, next to Gedaref and Blue Nile states. What do UN and humanitarian reports say about civilians and displacement on both sides of this border?",
         "What has worked to monitor arms embargoes or to ease tensions between neighbouring governments in the Great Lakes, for example through the ICGLR, or in Southeast Asia through ASEAN, and could it work between Sudan and Ethiopia?"
+      ]
+    },
+    "irc-watchlist-2027": {
+      dept: "gov", focus: "health", contested: false,
+      questions: [
+        "The IRC says its 20 watchlist countries hold 189 million people in humanitarian need and that government aid fell 23 per cent in 2025. How has humanitarian funding changed for Sudan, South Sudan, Ethiopia, DR Congo and Myanmar, according to OCHA's financial tracking?",
+        "The IRC says aid cuts have reduced response capacity in DR Congo by over 30 per cent during its largest Ebola outbreak. Which services have been cut or merged, and how do health agencies report the effect on the response?",
+        "What has worked to keep services running for refugees and displaced people when aid falls, in Southeast Asia or in the Great Lakes, and could it work in the other region?"
+      ]
+    },
+    "south-sudan-uk-sanctions": {
+      dept: "gov", focus: "peace", contested: true,
+      questions: [
+        "The UK sanctioned four people in South Sudan under its South Sudan sanctions regulations. How do UK, UN and other sanctions regimes on South Sudan work, who designates people, and how are they reviewed?",
+        "The UK says its support to South Sudan is over £78 million this financial year. Where does humanitarian funding for South Sudan come from, and how has it changed in recent years, according to OCHA?",
+        "What has worked to support peace agreements in one region, in the Great Lakes, the Nile Basin or Southeast Asia, through regional bodies such as IGAD or ASEAN, and could it work in another?"
       ]
     },
     "kordofan-displacement": {
