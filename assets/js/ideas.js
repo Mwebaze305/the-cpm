@@ -18,8 +18,70 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   items: [
+    {
+      id: "forever-wars-fewer-funds",
+      date: "2026-12-15",
+      for: ["yidnekachew", "albert"],
+      focus: "health",
+      photo: "khartoum-confluence",
+      dispatch: "irc-watchlist-2027",
+      title: "Hosting as aid shrinks: the IRC's 2027 watchlist",
+      story: "Sudan tops the IRC's Emergency Watchlist for a record fourth year, followed by Yemen, Ethiopia, South Sudan, the Occupied Palestinian Territory and DR Congo, with Myanmar ninth, the IRC said on 15 December. The 20 countries on the list have 12 per cent of the world's population but 189 million people in humanitarian need, 80 per cent of the global total. The IRC said two years of aid cuts have reduced humanitarian response capacity in DR Congo by over 30 per cent as the country faces its largest Ebola outbreak, that Ethiopia hosts 1 million refugees, and that government aid fell a historic 23 per cent in 2025 and is projected to fall by nearly 7 per cent more in 2026.",
+      why: "Falling aid shapes welfare, food security and the support that refugees and their hosts receive across the Great Lakes and the Nile Basin, the focus of hosting as aid shrinks.",
+      angles: [
+        "Set the IRC's figures on falling aid beside what host countries such as Ethiopia and Uganda report about services for refugees.",
+        "Ask which services are cut first when funding falls, and who decides, using the agencies' own reports.",
+        "What has worked to keep support going for refugees and hosts when aid falls, in Southeast Asia or in the Great Lakes, and could it work in the other region?"
+      ],
+      titles: [
+        "189 Million in Need, 23 Per Cent Less Aid",
+        "Ethiopia's Million Refugees and a Shrinking Budget",
+        "When the Money Leaves First: Hosting on the IRC Watchlist"
+      ],
+      outline: [
+        "What the watchlist says",
+        "Who hosts, and with what",
+        "Where the cuts fall",
+        "What should be done"
+      ],
+      sources: [
+        { name: "IRC", date: "2026-12-15", url: "https://www.rescue.org/press-release/irc-emergency-watchlist-2027-sudan-tops-list-forever-wars" },
+        { name: "IRC (Top 10 crises, 2027)", date: "2026-12-15", url: "https://www.rescue.org/10-worst-crises" }
+      ]
+    },
+    {
+      id: "sanctions-and-aid-juba",
+      date: "2026-12-16",
+      for: ["aaron", "ohn"],
+      focus: "peace",
+      photo: "juba",
+      dispatch: "south-sudan-uk-sanctions",
+      title: "Sanctions and aid: the UK's two tools in South Sudan",
+      story: "The UK has sanctioned four people in South Sudan, Johnson Olony, Paul Nang Majok, Oyet Nathaniel Pierino and Thomas Cirillo, for what it called driving violence and instability, with asset freezes and travel bans, the UK Foreign, Commonwealth and Development Office said on 15 December, allAfrica reported. The UK also announced an extra £6.5 million in humanitarian aid, bringing its support to over £78 million this financial year. \"The situation in South Sudan is desperate,\" said the UK Minister for Africa, Kirsty McNeill.",
+      why: "Sanctions and aid are instruments of intergovernmental relations and policy, and how they work alongside regional mediation bears on peace in a state that touches both the Great Lakes and the Nile Basin.",
+      angles: [
+        "Explain how sanctions designations work and how they relate to the 2018 peace agreement, using official documents only.",
+        "Compare the roles of outside governments and regional bodies such as IGAD and the AU in South Sudan's peace process.",
+        "What has worked to support a peace agreement through regional bodies, in Southeast Asia through ASEAN or in Africa through IGAD, and could it work in the other region?"
+      ],
+      titles: [
+        "Four Names and £6.5 Million: The UK's Message to Juba",
+        "Asset Freezes and Aid Flights: Two Tools for One Crisis",
+        "What Sanctions Can and Cannot Do for South Sudan's Peace"
+      ],
+      outline: [
+        "What the UK announced",
+        "How sanctions work",
+        "Aid alongside pressure",
+        "The regional bodies' role",
+        "What should be done"
+      ],
+      sources: [
+        { name: "allAfrica (UK Foreign, Commonwealth and Development Office)", date: "2026-12-16", url: "https://allafrica.com/stories/202612160345.html" }
+      ]
+    },
     {
       id: "eighty-signatures-one-river",
       date: "2026-12-11",
@@ -116,7 +178,7 @@ window.CPM_IDEAS = {
     {
       id: "claims-across-the-border",
       date: "2026-12-13",
-      for: ["aaron", "ohn"],
+      for: ["ohn"],
       focus: "peace",
       photo: "khartoum-confluence",
       dispatch: "sudan-sanctions-ethiopia-border",
@@ -144,38 +206,6 @@ window.CPM_IDEAS = {
         { name: "Radio Tamazuj", date: "2026-12-11", url: "https://www.radiotamazuj.org/en/news/article/un-security-council-extends-sudan-sanctions-for-two-months" },
         { name: "Sudan Tribune", date: "2026-12-11", url: "https://sudantribune.com/article/322261" },
         { name: "Sudan Tribune", date: "2026-12-10", url: "https://sudantribune.com/article/322222" }
-      ]
-    },
-    {
-      id: "id-card-at-the-door",
-      date: "2026-12-10",
-      for: ["albert"],
-      focus: "health",
-      photo: "bidibidi",
-      dispatch: "nakivale-aid-cuts",
-      title: "The card at the door: refugees, identity documents and Uganda's empowerment funds",
-      story: "In a commentary published by the Uganda Broadcasting Corporation on 10 December, the executive director of the Association of Refugees with Disability asked the government to accept refugee identity cards issued by the Office of the Prime Minister for its economic empowerment programmes, noting that the Parish Revolving Fund requires a national identity number, which refugees cannot obtain. Refugees with disabilities in Nakivale say aid cuts have reduced support to \"almost negligible levels\", Nile Post reported on 6 December. On 10 December Uganda handed over its role as a co-convenor of the Global Refugee Forum; its representative said the next forum, in 2027, \"must be about concrete delivery, not just pledges\", UBC reported.",
-      why: "As humanitarian aid shrinks, refugees' access to national programmes decides whether they can support themselves; which documents count is a practical question for migration and development.",
-      angles: [
-        "Follow one refugee with a disability through the steps of applying to a government programme, and note where the identity requirement stops them.",
-        "What concrete pledge could Uganda bring to the 2027 Global Refugee Forum on access to its own programmes?",
-        "What has worked in Thailand or elsewhere in Southeast Asia to give refugees or migrant workers documents that open access to services, and could it work in Uganda?"
-      ],
-      titles: [
-        "The Card at the Door",
-        "Right to Work, No Number to Apply",
-        "From Pledges to Delivery in Nakivale"
-      ],
-      outline: [
-        "What refugees with disabilities are asking for",
-        "Which documents Uganda's programmes accept",
-        "What the next Global Refugee Forum could deliver",
-        "What should be done"
-      ],
-      sources: [
-        { name: "UBC (commentary)", date: "2026-12-10", url: "https://ubc.go.ug/2026/12/10/uganda-must-open-economic-empowerment-programmes-to-refugees-with-disabilities/" },
-        { name: "UBC", date: "2026-12-10", url: "https://ubc.go.ug/2026/12/10/uganda-hands-over-role-as-co-convenor-of-the-global-refugee-forum-in-geneva" },
-        { name: "Nile Post (via allAfrica)", date: "2026-12-06", url: "https://allafrica.com/stories/202612070056.html" }
       ]
     },
     {
@@ -332,36 +362,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "nakivale-disability",
-      date: "2026-12-06",
-      for: ["albert", "yidnekachew"],
-      focus: "health",
-      photo: "bidibidi",
-      dispatch: "nakivale-aid-cuts",
-      title: "Last in line: refugees with disabilities in Nakivale after the aid cuts",
-      story: "Refugees with disabilities in Nakivale refugee settlement, Isingiro District, Uganda, say aid cuts have left them struggling: agencies first replaced food distribution with cash, then reduced support to \"almost negligible levels\", Nile Post reported on 6 December. Nakivale hosts more than 260,000 refugees, of whom about 13,600 are reported to live with disabilities. James Muomamungu, executive director of the Association of Refugees Living with Disabilities, asked aid agencies and the government to enrol refugees with disabilities in resilience programmes. Mayleen Kyomuhendo of the Tunaweza Foundation said some go days without food; the report says many public facilities lack ramps and many cannot afford mobility aids.",
-      why: "When aid falls, community support and welfare policy decide who still gets help; refugees with disabilities show where the gaps are first.",
-      angles: [
-        "Follow the change from food rations to cash to almost nothing, and ask what each step meant for people who cannot work or move easily.",
-        "What would it take to include refugees with disabilities in resilience and livelihood programmes, as their association asks?",
-        "What has worked to support refugees with disabilities in the camps on the Thai–Myanmar border or elsewhere in Southeast Asia, and could it work in Nakivale?"
-      ],
-      titles: [
-        "Last in Line at Nakivale",
-        "No Ramps, No Rations",
-        "From Cash to Almost Nothing"
-      ],
-      outline: [
-        "What refugees with disabilities in Nakivale report",
-        "How support changed as funding fell",
-        "Who could include them, and how",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Nile Post (via allAfrica)", date: "2026-12-06", url: "https://allafrica.com/stories/202612070056.html" }
-      ]
-    },
-    {
       id: "ten-countries",
       date: "2026-12-09",
       for: ["dominick", "pavious"],
@@ -390,38 +390,6 @@ window.CPM_IDEAS = {
       sources: [
         { name: "UN News (WHO)", date: "2026-12-09", url: "https://news.un.org/en/story/2026/12/1168965" },
         { name: "Xinhua (WHO)", date: "2026-12-09", url: "https://english.news.cn/20261209/93fa72cc573940d6989e0ffc36c5bacb/c.html" }
-      ]
-    },
-    {
-      id: "held-across-the-moei",
-      date: "2026-12-10",
-      for: ["ohn"],
-      focus: "peace",
-      photo: "moei-bridge",
-      dispatch: "mae-sot-detained-thais",
-      title: "Held across the Moei: 827 Thais, two governments and the way home",
-      story: "Tak's governor opened a help centre in Mae Sot on 8 December for relatives of 827 Thais held in Myanmar after raids on casinos and scam compounds in late November, Thaiger reported. Thailand's foreign minister, Sihasak Phuangketkeow, said the ambassador had gone to Naypyidaw to press for faster help, and called for Thais not involved in scams to be sent home without delay. On 10 December Sihasak said Thailand had secured permission to visit the 827, held in four prisons across Myanmar, and urged Myanmar to speed up proceedings and consider lighter penalties for those held for illegal entry; none had returned home by then, Khaosod English reported. Also on 8 December, Myanmar began sending home 478 Chinese nationals arrested in Myawaddy, through Mae Sot, Pattaya Mail reported.",
-      why: "Getting citizens home from a conflict zone depends on dealings between governments, and on how security operations treat people who may be suspects or victims.",
-      angles: [
-        "Compare how the returns of Chinese and Thai nationals are being arranged, using only what each government has said.",
-        "Who decides whether a person found in a compound is a suspect or a victim, and by what standard?",
-        "What has worked to bring home people held or trafficked abroad, in East Africa or Southeast Asia, and could it work in the other region?"
-      ],
-      titles: [
-        "Waiting at the Mae Sot District Office",
-        "Two Flights Home, One Long Wait",
-        "Suspect or Victim: The Question at the Moei"
-      ],
-      outline: [
-        "What happened, and who is held",
-        "What the governments have said",
-        "Suspects and victims",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Khaosod English (Thai Foreign Minister)", date: "2026-12-10", url: "https://www.khaosodenglish.com/politics/2026/12/10/thailand-seeks-leniency-for-827-thai-nationals-detained-in-myanmar/" },
-        { name: "Thaiger (Tak governor, Thai Foreign Minister)", date: "2026-12-09", url: "https://thethaiger.com/hot-news/crime/mae-sot-help-centre-827-thais-held-in-myanmar" },
-        { name: "Pattaya Mail (TNA)", date: "2026-12-09", url: "https://www.pattayamail.com/news/myanmar-repatriates-478-chinese-cyber-scam-suspects-through-thailand-574381" }
       ]
     },
     {
@@ -589,7 +557,7 @@ window.CPM_IDEAS = {
     {
       id: "tigray-border-front",
       date: "2026-12-11",
-      for: ["aaron", "ohn"],
+      for: ["ohn"],
       focus: "peace",
       photo: "au-addis",
       dispatch: "ethiopia-tigray-border",

@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-12-16",
+  updated: "2026-12-17",
   items: [
     {
       id: "exchange-of-notes",
@@ -127,7 +127,7 @@ window.CPM_OPPORTUNITIES = {
         th: "ผู้ที่มาจากและอาศัยอยู่ในประเทศที่ผู้จัดระบุว่าประชาธิปไตยยังไม่มั่นคง (ไม่รวมสหรัฐอเมริกา แคนาดา ออสเตรเลีย ญี่ปุ่น และประเทศสมาชิกสหภาพยุโรป) มีประสบการณ์อย่างน้อย 10 ถึง 12 ปี และมีอายุอย่างน้อย 28 ปีในเดือนกรกฎาคม 2027 ผู้ที่กำลังศึกษาหลักสูตรปริญญาเต็มเวลาไม่มีสิทธิ์สมัคร",
         sw: "Watu wanaotoka, na wanaoishi, katika nchi ambayo, kwa maneno ya waandaaji, demokrasia haijaimarika vizuri (si Marekani, Kanada, Australia, Japani wala nchi wanachama wa EU), wenye uzoefu wa angalau miaka 10 hadi 12 na umri wa angalau miaka 28 ifikapo Julai 2027. Walio katika programu za shahada za muda wote hawawezi kuomba."
       },
-      checked: "2026-12-02"
+      checked: "2026-12-17"
     },
     {
       id: "gms-forum-2027",
@@ -155,7 +155,7 @@ window.CPM_OPPORTUNITIES = {
         th: "นักวิจัยและผู้ปฏิบัติงานด้านภูมิภาคแม่น้ำโขง อาเซียน หรือความสัมพันธ์สหภาพยุโรป–แม่โขง ผู้เข้าร่วมออกค่าเดินทางและที่พักเอง",
         sw: "Watafiti na wataalamu wanaoshughulikia kanda ya Mekong, ASEAN au uhusiano wa EU na Mekong. Washiriki hulipia usafiri na malazi yao wenyewe."
       },
-      checked: "2026-12-14"
+      checked: "2026-12-17"
     },
     {
       id: "codesria-university-2027",
@@ -236,7 +236,7 @@ window.CPM_OPPORTUNITIES = {
         th: "ผู้สมัครทุกสัญชาติและทุกช่วงอาชีพที่มีพื้นฐานหรือตำแหน่งงานด้านสังคมศาสตร์หรือมนุษยศาสตร์ และศึกษาเอเชียตะวันออกเฉียงใต้ร่วมสมัย ผู้สมัครสาย NUS สมัครผ่านระบบของ NUS แยกต่างหาก",
         sw: "Waombaji wa mataifa yote na hatua zote za taaluma wenye historia ya kitaaluma au nyadhifa katika sayansi ya jamii au ubinadamu, wanaofanya kazi kuhusu Kusini-Mashariki mwa Asia ya kisasa. Waombaji wa njia ya NUS hutuma maombi kupitia mfumo tofauti wa NUS."
       },
-      checked: "2026-12-12"
+      checked: "2026-12-17"
     },
     {
       id: "ssrc-apdd-2027",
@@ -291,7 +291,7 @@ window.CPM_OPPORTUNITIES = {
         th: "ผู้มีสัญชาติแอฟริกันที่จบปริญญาเอกในสาขาที่เกี่ยวข้อง อายุไม่เกิน 35 ปี ณ วันที่สมัคร (อาจได้รับการยกเว้นเรื่องอายุ ดูประกาศรับสมัคร)",
         sw: "Raia wa nchi za Afrika wenye shahada ya uzamivu katika fani husika, wenye umri wa miaka 35 au chini wakati wa kuomba (msamaha wa umri unawezekana; angalia tangazo)."
       },
-      checked: "2026-12-08"
+      checked: "2026-12-17"
     },
     {
       id: "hfg-african-fellows-2027",
@@ -319,7 +319,7 @@ window.CPM_OPPORTUNITIES = {
         th: "ผู้มีสัญชาติใดก็ได้ที่ศึกษาในหลักสูตรปริญญาเอกที่ได้รับการรับรองของมหาวิทยาลัยในแอฟริกาและอาศัยอยู่ในแอฟริกา ในสาขาสังคมศาสตร์ วิทยาศาสตร์ธรรมชาติ หรือสาขาที่เกี่ยวข้อง โดยมีโครงการที่เกี่ยวข้องกับแอฟริกาโดยตรง",
         sw: "Raia wa nchi yoyote waliosajiliwa katika programu ya uzamivu iliyoidhinishwa katika chuo kikuu cha Afrika na wanaoishi Afrika, katika sayansi za jamii au za asili au fani zinazohusiana, wenye mradi unaohusiana moja kwa moja na Afrika."
       },
-      checked: "2026-11-24"
+      checked: "2026-12-17"
     },
     {
       id: "aseas-2027",
@@ -373,7 +373,7 @@ window.CPM_OPPORTUNITIES = {
         th: "นักวิจัยและนักศึกษาที่ศึกษาเกี่ยวกับเอเชียตะวันออกเฉียงใต้หรือภูมิภาคอื่นของโลก หน้าเว็บไม่ได้จำกัดสัญชาติหรือถิ่นที่อยู่",
         sw: "Watafiti na wanafunzi ambao kazi zao zinahusu Kusini-Mashariki mwa Asia au kanda nyingine za dunia; ukurasa hauweki kikomo cha uraia au makazi."
       },
-      checked: "2026-12-14"
+      checked: "2026-12-17"
     },
     {
       id: "stias-iso-lomso-2027",
@@ -400,7 +400,7 @@ window.CPM_OPPORTUNITIES = {
         th: "ผู้มีสัญชาติของประเทศใดก็ได้ในแอฟริกา ที่สังกัดสถาบันวิจัยหรือสถาบันอุดมศึกษาในแอฟริกา จบปริญญาเอกหลังวันที่ 1 มกราคม 2019 ผ่านการวิจัยหลังปริญญาเอกหรือเทียบเท่าแล้ว และอายุไม่เกิน 42 ปี ณ วันที่ 1 มกราคม 2027",
         sw: "Raia wa nchi yoyote ya Afrika walio na uhusiano na taasisi ya utafiti au ya elimu ya juu barani Afrika, wenye shahada ya uzamivu iliyotolewa baada ya 1 Januari 2019, waliokamilisha utafiti wa baada ya uzamivu au unaolingana nao, na wenye umri wa miaka 42 au chini tarehe 1 Januari 2027."
       },
-      checked: "2026-12-09"
+      checked: "2026-12-17"
     }
   ]
 };
