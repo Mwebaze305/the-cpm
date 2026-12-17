@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-12-17",
+  updated: "2026-12-18",
   items: [
     {
       id: "exchange-of-notes",
@@ -401,6 +401,33 @@ window.CPM_OPPORTUNITIES = {
         sw: "Raia wa nchi yoyote ya Afrika walio na uhusiano na taasisi ya utafiti au ya elimu ya juu barani Afrika, wenye shahada ya uzamivu iliyotolewa baada ya 1 Januari 2019, waliokamilisha utafiti wa baada ya uzamivu au unaolingana nao, na wenye umri wa miaka 42 au chini tarehe 1 Januari 2027."
       },
       checked: "2026-12-17"
+    },
+    {
+      id: "african-stars-att-2027",
+      type: "fellowship",
+      org: "African STARS (CERI, Stellenbosch University, and Institut Pasteur de Dakar)",
+      region: "africa",
+      deadline: "2027-02-15",
+      link: "https://www.starsfellows.africa/call-for-applications-african-stars-advanced-and-translational-training-att-fellowship-2027/",
+      title: {
+        en: "African STARS Fellowship 2027: four to six months of training in genomics, diagnostics and vaccine manufacturing",
+        fr: "Bourse African STARS 2027 : quatre à six mois de formation en génomique, en diagnostic et en fabrication de vaccins",
+        th: "ทุน African STARS ปี 2027: การฝึกอบรมสี่ถึงหกเดือนด้านจีโนมิกส์ การวินิจฉัยโรค และการผลิตวัคซีน",
+        sw: "Ufadhili wa African STARS 2027: mafunzo ya miezi minne hadi sita ya jenomiki, uchunguzi wa magonjwa na utengenezaji wa chanjo"
+      },
+      summary: {
+        en: "In-person training in Stellenbosch, South Africa, or Dakar, Senegal, in genomics for public health, the design of diagnostic tests or vaccine manufacturing, with leadership development. Funding covers travel, accommodation and a stipend. Free to apply; applications close at 23:59 South African time.",
+        fr: "Une formation en présentiel à Stellenbosch, en Afrique du Sud, ou à Dakar, au Sénégal, en génomique pour la santé publique, en conception de tests diagnostiques ou en fabrication de vaccins, avec un volet leadership. Le financement couvre le voyage, le logement et une allocation. Candidature gratuite ; clôture à 23 h 59, heure d'Afrique du Sud.",
+        th: "การฝึกอบรมแบบพบตัวที่สเตลเลนบอช แอฟริกาใต้ หรือดาการ์ เซเนกัล ด้านจีโนมิกส์เพื่อสาธารณสุข การออกแบบชุดตรวจวินิจฉัย หรือการผลิตวัคซีน พร้อมการพัฒนาภาวะผู้นำ ทุนครอบคลุมค่าเดินทาง ที่พัก และเงินยังชีพ สมัครฟรี ปิดรับเวลา 23:59 น. ตามเวลาแอฟริกาใต้",
+        sw: "Mafunzo ya ana kwa ana Stellenbosch, Afrika Kusini, au Dakar, Senegal, kuhusu jenomiki kwa afya ya umma, ubunifu wa vipimo vya magonjwa au utengenezaji wa chanjo, pamoja na ukuzaji wa uongozi. Ufadhili unajumuisha usafiri, malazi na posho. Kuomba ni bure; maombi yanafungwa saa 23:59 kwa saa za Afrika Kusini."
+      },
+      who: {
+        en: "Early-career scientists and professionals born in or living in Africa, aged 35 or younger, with a master's degree in a relevant field (awarded by July 2027), at least three years of research, innovation or industry experience, and fluent English or French.",
+        fr: "Scientifiques et professionnels en début de carrière, nés ou vivant en Afrique, âgés de 35 ans au plus, titulaires d'un master dans un domaine pertinent (obtenu au plus tard en juillet 2027), avec au moins trois ans d'expérience en recherche, en innovation ou dans l'industrie, et parlant couramment anglais ou français.",
+        th: "นักวิทยาศาสตร์และผู้ประกอบวิชาชีพช่วงต้นที่เกิดหรืออาศัยอยู่ในแอฟริกา อายุไม่เกิน 35 ปี มีปริญญาโทในสาขาที่เกี่ยวข้อง (ได้รับภายในเดือนกรกฎาคม 2027) มีประสบการณ์ด้านวิจัย นวัตกรรม หรืออุตสาหกรรมอย่างน้อยสามปี และใช้ภาษาอังกฤษหรือฝรั่งเศสได้คล่อง",
+        sw: "Wanasayansi na wataalamu walio mwanzoni mwa taaluma, waliozaliwa au wanaoishi Afrika, wenye umri wa miaka 35 au chini, wenye shahada ya uzamili katika fani husika (iliyotolewa kufikia Julai 2027), uzoefu wa angalau miaka mitatu wa utafiti, ubunifu au viwanda, na wanaozungumza Kiingereza au Kifaransa kwa ufasaha."
+      },
+      checked: "2026-12-18"
     }
   ]
 };

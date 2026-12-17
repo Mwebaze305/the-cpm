@@ -18,7 +18,7 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-17",
+  updated: "2026-12-18",
   items: [
     {
       id: "forever-wars-fewer-funds",
@@ -115,36 +115,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "two-thirds-of-a-season",
-      date: "2026-12-14",
-      for: ["yidnekachew"],
-      focus: "health",
-      photo: "lake-victoria",
-      dispatch: "east-africa-rains",
-      title: "Two-thirds of a season: poor short rains across East Africa",
-      story: "FEWS NET said on 14 December that October–December rains have been below average across large parts of Kenya, in most of Uganda except Karamoja, and in central, eastern and southern South Sudan; in Rwanda and Burundi, most areas are 10 to 25 per cent below average after a poor start to Season A rains in September. Crop conditions are mixed, and FEWS NET said \"crops remain at risk given that the season is already two-thirds complete\". Pasture remains poor in Kenya's pastoral areas, with livestock deaths reported in Baringo and Turkana. Rain forecast through the third week of December is well below average, and slightly above-average rain is forecast for January 2027, which could bring flash floods.",
-      why: "A poor season reaches household welfare through harvests, food prices and livestock, and early warnings like FEWS NET's give planners time to act; this is the core of poverty and food-security analysis in the region.",
-      angles: [
-        "Trace how a below-average season shows up in household welfare: which indicators (prices, harvests, livestock) move first, and in which districts.",
-        "What do national early-warning and social-protection systems in Kenya, Uganda, Rwanda and Burundi do when FEWS NET signals a poor season?",
-        "What has worked in Southeast Asia to protect farmers' food and income after a failed rainy season, such as crop insurance or rapid cash transfers, and could it work in the Great Lakes?"
-      ],
-      titles: [
-        "Two-Thirds of a Season",
-        "When the Short Rains Come Up Short",
-        "Warned in December, Hungry by March?"
-      ],
-      outline: [
-        "What FEWS NET found",
-        "Where crops and pasture are failing",
-        "What the outlook means for households",
-        "What should be done"
-      ],
-      sources: [
-        { name: "FEWS NET", date: "2026-12-14", url: "https://fews.net/east-africa/seasonal-monitor/december-2026" }
-      ]
-    },
-    {
       id: "closed-gates-open-talks",
       date: "2026-12-14",
       for: ["aaron"],
@@ -177,13 +147,13 @@ window.CPM_IDEAS = {
     },
     {
       id: "claims-across-the-border",
-      date: "2026-12-13",
+      date: "2026-12-17",
       for: ["ohn"],
       focus: "peace",
       photo: "khartoum-confluence",
       dispatch: "sudan-sanctions-ethiopia-border",
       title: "Two more months: Sudan's sanctions, and the claims about camps across the Ethiopian border",
-      story: "The UN Security Council unanimously extended the Sudan sanctions regime on 11 December until 12 February 2027, and its Panel of Experts until 12 March 2027; proposals to extend the arms embargo beyond Darfur and to restrict drone supplies were not adopted, Radio Tamazuj and Sudan Tribune reported. Latvia told the Council that drone strikes killed more than 1,630 civilians between January and October, citing the UN human rights office. Sudan's representative accused the UAE of financing RSF training camps in Ethiopia near the Sudanese border; Radio Tamazuj noted the allegations were not independently verified at the meeting. Sudan's army reports RSF concentrations in Ethiopia's Amhara region and reinforcements in Benishangul-Gumuz, Sudan Tribune reported. On 10 December Egypt's foreign minister discussed the situation with Sudan's foreign minister and a US adviser, and also spoke with the UAE's foreign minister about containing the tensions. No response from Ethiopia or the UAE to the latest claims was reported; Ethiopia rejected earlier Sudanese accusations as baseless in May, The Defense Post noted.",
+      story: "On 16 December the G7 countries, the EU and Sweden urged all parties to show restraint over the military build-up on the border between Ethiopia and Sudan, without saying which groups were responsible, and UN Secretary-General António Guterres warned of serious consequences for the region if the conflict widens, Sudan Tribune reported. The UN Security Council unanimously extended the Sudan sanctions regime on 11 December until 12 February 2027, and its Panel of Experts until 12 March 2027; proposals to extend the arms embargo beyond Darfur and to restrict drone supplies were not adopted, Radio Tamazuj and Sudan Tribune reported. Latvia told the Council that drone strikes killed more than 1,630 civilians between January and October, citing the UN human rights office. Sudan's representative accused the UAE of financing RSF training camps in Ethiopia near the Sudanese border; Radio Tamazuj noted the allegations were not independently verified at the meeting. Sudan's army reports RSF concentrations in Ethiopia's Amhara region and reinforcements in Benishangul-Gumuz, Sudan Tribune reported. On 10 December Egypt's foreign minister discussed the situation with Sudan's foreign minister and a US adviser, and also spoke with the UAE's foreign minister about containing the tensions. Ethiopia denies supporting the RSF and accuses Khartoum of supporting Ethiopian rebel groups, Sudan Tribune reported.",
       why: "A war that crosses borders is managed between governments: through the Security Council, neighbours' diplomacy and border arrangements. How those tools work, and where they fall short, is the core of intergovernmental relations in the Nile Basin.",
       angles: [
         "Set out what the sanctions regime covers and what was proposed but not adopted, using the Council's own records.",
@@ -202,6 +172,8 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "Sudan Tribune (UN Secretary-General)", date: "2026-12-17", url: "https://sudantribune.com/article/322474" },
+        { name: "Sudan Tribune (G7, EU and Sweden)", date: "2026-12-16", url: "https://sudantribune.com/article/322441" },
         { name: "The Defense Post", date: "2026-12-13", url: "https://thedefensepost.com/2026/12/13/sudan-accuses-ethiopia-uae-at-un-of-backing-rsf-border-buildup/" },
         { name: "Radio Tamazuj", date: "2026-12-11", url: "https://www.radiotamazuj.org/en/news/article/un-security-council-extends-sudan-sanctions-for-two-months" },
         { name: "Sudan Tribune", date: "2026-12-11", url: "https://sudantribune.com/article/322261" },
@@ -682,6 +654,36 @@ window.CPM_IDEAS = {
       sources: [
         { name: "Bloomberg (via Free Malaysia Today)", date: "2026-11-22", url: "https://www.freemalaysiatoday.com/category/business/2026/11/22/thailand-plans-to-ban-exports-of-chemicals-as-it-tackles-pollution" },
         { name: "Al Jazeera (AFP)", date: "2026-11-18", url: "https://www.aljazeera.com/news/2026/11/18/arsenic-pollution-linked-to-myanmar-mining-prompts-water-alert-in-thailand" }
+      ]
+    },
+    {
+      id: "two-basins-three-countries",
+      date: "2026-12-16",
+      for: ["badri"],
+      focus: "rivers",
+      photo: "lake-victoria",
+      dispatch: "mara-sio-basins",
+      title: "Two basins, three countries: a new programme for the Mara and Sio-Malaba-Malakisi rivers",
+      story: "Kenya, Tanzania and Uganda launched CREATES, a five-year programme on climate and water security, IUCN said in Kisumu on 16 December. It covers the Mara basin, shared by Kenya and Tanzania, and the Sio-Malaba-Malakisi basin, shared by Kenya and Uganda, from 2026 to 2030. Denmark is funding it with 300 million Danish kroner, about $43 million. IUCN and the UNEP-DHI Centre carry it out with the three countries, the Lake Victoria Basin Commission coordinates, and the Nile Basin Initiative supports.",
+      why: "Managing a river that crosses a border depends on public administration: who decides, who pays and who answers for results when several governments and regional bodies share the work.",
+      angles: [
+        "Map who does what: the three governments, the Lake Victoria Basin Commission, the Nile Basin Initiative, IUCN and the UNEP-DHI Centre.",
+        "Ask how a programme funded from outside for five years can leave behind institutions that the countries keep running.",
+        "What has worked in the Mekong countries to manage shared water through a regional commission, and could it work around Lake Victoria?"
+      ],
+      titles: [
+        "Two Rivers, Three Governments, Five Years",
+        "Who Answers for the Mara?",
+        "After 2030: Keeping a Shared River Programme Alive"
+      ],
+      outline: [
+        "Two basins and who shares them",
+        "Who decides, who pays, who carries it out",
+        "What the Mekong's experience offers",
+        "What should be done"
+      ],
+      sources: [
+        { name: "IUCN", date: "2026-12-16", url: "https://iucn.org/news/202612/kenya-tanzania-and-uganda-launch-usd-43-million-climate-and-water-security-programme" }
       ]
     },
     {
