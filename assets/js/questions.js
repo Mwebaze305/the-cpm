@@ -13,14 +13,14 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-17",
+  updated: "2026-12-18",
   items: {
-    "east-africa-rains": {
-      dept: "gov", focus: "health", contested: false,
+    "mara-sio-basins": {
+      dept: "gov", focus: "rivers", contested: false,
       questions: [
-        "FEWS NET says October–December rains were below average in Kenya, Uganda, Rwanda, Burundi and South Sudan, with Rwanda and Burundi 10 to 25 per cent below average in most areas. Which districts are worst affected, and what do national and FEWS NET reports say about harvests and food prices there?",
-        "How do Uganda's refugee settlements and their host communities depend on the short rains for food, and how have WFP and the government responded to poor seasons in the past?",
-        "What has worked in Southeast Asia, for example in the Mekong countries, to protect smallholder farmers' food and income when a rainy season fails, and could it work in the Great Lakes?"
+        "CREATES covers the Mara and Sio-Malaba-Malakisi basins from 2026 to 2030. What agreements and joint bodies already govern these two basins, and what do their published documents say has been done so far?",
+        "The Lake Victoria Basin Commission coordinates the programme, with support from the Nile Basin Initiative. How do the two bodies share the work, and how do communities along the rivers take part in decisions?",
+        "What has worked in the Mekong countries, for example through the Mekong River Commission, to share flood and drought information across borders, and could it work in the Mara or Sio-Malaba-Malakisi basins?"
       ]
     },
     "thai-cambodia-checkpoints": {
@@ -67,7 +67,7 @@ window.CPM_DESK_QUESTIONS = {
       dept: "gov", focus: "peace", contested: true,
       questions: [
         "The Security Council extended the Sudan sanctions regime for two months on 11 December, without the proposed limits on drone supplies. What does the regime cover, how has it been renewed since 2005, and what have the Panel of Experts' published reports said about enforcement?",
-        "Sudan says RSF fighters are gathering in Ethiopia's Amhara and Benishangul-Gumuz regions, next to Gedaref and Blue Nile states. What do UN and humanitarian reports say about civilians and displacement on both sides of this border?",
+        "Sudan says RSF fighters are gathering in Ethiopia's Amhara and Benishangul-Gumuz regions, next to Gedaref and Blue Nile states; Ethiopia denies supporting the RSF. What do UN and humanitarian reports say about civilians and displacement on both sides of this border?",
         "What has worked to monitor arms embargoes or to ease tensions between neighbouring governments in the Great Lakes, for example through the ICGLR, or in Southeast Asia through ASEAN, and could it work between Sudan and Ethiopia?"
       ]
     },

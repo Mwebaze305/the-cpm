@@ -33,7 +33,7 @@
    outlines and briefs are suggestions the team edits. Proposals whose
    deadline has passed hide themselves. English only. */
 window.CPM_DESK_PROPOSALS = {
-  updated: "2026-12-16",
+  updated: "2026-12-18",
   items: [
     {
       id: "aseas-2027",
@@ -275,6 +275,47 @@ window.CPM_DESK_PROPOSALS = {
       ],
       link: "https://www.emmir.org/applications",
       checked: "2026-11-12"
+    },
+    {
+      id: "african-stars-att-2027",
+      apply: "personal",
+      dept: "health",
+      contested: false,
+      deadline: "2027-02-15",
+      due: "2027-02-08",
+      title: "An application for the African STARS Fellowship 2027 (advanced and translational training)",
+      ask: "An online form with a CV on the template provided, a letter of recommendation and a video of no more than two minutes, by 15 February 2027, 23:59 South African time. The training lasts four to six months, in person, in Stellenbosch, South Africa, or Dakar, Senegal.",
+      fit: "Open to early-career scientists and professionals born in or living in Africa, aged 35 or younger, with a master's degree in a relevant field awarded by July 2027, at least three years of research, innovation or industry experience, and fluent English or French. There is no application fee; funding covers travel, accommodation and a stipend. Check the full call before applying.",
+      ideas: [
+        {
+          title: "Tests that keep up with an outbreak",
+          problem: "Outbreaks that cross borders need diagnostic tests that laboratories near the border can run.",
+          solution: "Build the application around learning to design genomic diagnostic tests, and using that skill in a laboratory at home after the fellowship."
+        },
+        {
+          title: "Reading resistance early",
+          problem: "Partial resistance to artemisinin is confirmed or suspected in 10 African countries, up from eight, WHO said in its World malaria report 2026.",
+          solution: "Propose to learn genomics for public health, to help laboratories in East Africa follow drug resistance."
+        }
+      ],
+      pair: [
+        { id: "pavious", role: "Applies" },
+        { id: "dominick", role: "Reads the drafts" }
+      ],
+      why: "Pavious is a biomedical laboratory scientist completing an MSc in Biochemistry at Makerere University. Dominick works on disease surveillance and outbreak preparedness.",
+      outline: [
+        "Why this training: the health problem you want to work on",
+        "Your laboratory and research work so far",
+        "The track you choose: genomics, diagnostics or vaccine manufacturing",
+        "What you will do with it at home",
+        "The two-minute video: script and main message",
+        "Documents to gather (CV template, recommendation letter)"
+      ],
+      briefs: [
+        { title: "Who can read the parasite? Genomics against drug-resistant malaria", angle: "How have laboratories in the Greater Mekong followed artemisinin resistance, and what could laboratories in East Africa borrow from them?" }
+      ],
+      link: "https://www.starsfellows.africa/call-for-applications-african-stars-advanced-and-translational-training-att-fellowship-2027/",
+      checked: "2026-12-18"
     }
   ]
 };
