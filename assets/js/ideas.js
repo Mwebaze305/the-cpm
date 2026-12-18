@@ -18,68 +18,98 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-18",
+  updated: "2026-12-19",
   items: [
     {
-      id: "forever-wars-fewer-funds",
-      date: "2026-12-15",
-      for: ["yidnekachew", "albert"],
-      focus: "health",
-      photo: "khartoum-confluence",
-      dispatch: "irc-watchlist-2027",
-      title: "Hosting as aid shrinks: the IRC's 2027 watchlist",
-      story: "Sudan tops the IRC's Emergency Watchlist for a record fourth year, followed by Yemen, Ethiopia, South Sudan, the Occupied Palestinian Territory and DR Congo, with Myanmar ninth, the IRC said on 15 December. The 20 countries on the list have 12 per cent of the world's population but 189 million people in humanitarian need, 80 per cent of the global total. The IRC said two years of aid cuts have reduced humanitarian response capacity in DR Congo by over 30 per cent as the country faces its largest Ebola outbreak, that Ethiopia hosts 1 million refugees, and that government aid fell a historic 23 per cent in 2025 and is projected to fall by nearly 7 per cent more in 2026.",
-      why: "Falling aid shapes welfare, food security and the support that refugees and their hosts receive across the Great Lakes and the Nile Basin, the focus of hosting as aid shrinks.",
+      id: "one-more-year-monusco",
+      date: "2026-12-18",
+      for: ["ohn"],
+      focus: "peace",
+      photo: "goma-kivu",
+      dispatch: "monusco-renewal",
+      title: "One more year for MONUSCO, and a ceasefire to watch",
+      story: "The UN Security Council voted unanimously on 18 December to extend MONUSCO, the UN peacekeeping mission in DR Congo, until 20 December 2027, Actualité.cd reported, with protecting civilians and strengthening the monitoring and verification of the ceasefire among the priorities. The final draft allowed the mission to monitor the ceasefire in South Kivu, which it left in June 2024, only once conditions are met and the Council has been notified in writing, Security Council Report said before the vote. The mission now works in North Kivu and Ituri. The rebel coalition FRN, which includes the M23, opposed the renewal, Actualité.cd said.",
+      why: "How a ceasefire is watched, and by whom, is a central question of conflict resolution and of security arrangements between neighbouring states.",
       angles: [
-        "Set the IRC's figures on falling aid beside what host countries such as Ethiopia and Uganda report about services for refugees.",
-        "Ask which services are cut first when funding falls, and who decides, using the agencies' own reports.",
-        "What has worked to keep support going for refugees and hosts when aid falls, in Southeast Asia or in the Great Lakes, and could it work in the other region?"
+        "Set out what ceasefire monitoring and verification involve: who reports, to whom, and what happens after a violation.",
+        "Compare what the mission was asked to do in December 2025 with what it is asked to do now, using the published texts.",
+        "What has worked to monitor a ceasefire in Southeast Asia, for example through ASEAN, and could it work in eastern DR Congo?"
       ],
       titles: [
-        "189 Million in Need, 23 Per Cent Less Aid",
-        "Ethiopia's Million Refugees and a Shrinking Budget",
-        "When the Money Leaves First: Hosting on the IRC Watchlist"
+        "Who Watches the Ceasefire in Eastern Congo?",
+        "One More Year: MONUSCO and the Question of South Kivu",
+        "Another Year, With Conditions"
       ],
       outline: [
-        "What the watchlist says",
-        "Who hosts, and with what",
-        "Where the cuts fall",
+        "What the Council decided",
+        "What monitoring a ceasefire takes",
+        "South Kivu: the conditions for a return",
         "What should be done"
       ],
       sources: [
-        { name: "IRC", date: "2026-12-15", url: "https://www.rescue.org/press-release/irc-emergency-watchlist-2027-sudan-tops-list-forever-wars" },
-        { name: "IRC (Top 10 crises, 2027)", date: "2026-12-15", url: "https://www.rescue.org/10-worst-crises" }
+        { name: "Actualité.cd", date: "2026-12-18", url: "https://actualite.cd/2026/12/18/rdc-le-conseil-de-securite-de-lonu-renouvelle-dune-annee-le-mandat-de-la-monusco" },
+        { name: "Security Council Report", date: "2026-12-17", url: "https://www.securitycouncilreport.org/whatsinblue/2026/12/democratic-republic-of-the-congo-vote-on-monusco-mandate-renewal-4.php" }
       ]
     },
     {
-      id: "sanctions-and-aid-juba",
-      date: "2026-12-16",
-      for: ["aaron", "ohn"],
+      id: "a-vote-in-abyei",
+      date: "2026-12-18",
+      for: ["aaron"],
       focus: "peace",
       photo: "juba",
-      dispatch: "south-sudan-uk-sanctions",
-      title: "Sanctions and aid: the UK's two tools in South Sudan",
-      story: "The UK has sanctioned four people in South Sudan, Johnson Olony, Paul Nang Majok, Oyet Nathaniel Pierino and Thomas Cirillo, for what it called driving violence and instability, with asset freezes and travel bans, the UK Foreign, Commonwealth and Development Office said on 15 December, allAfrica reported. The UK also announced an extra £6.5 million in humanitarian aid, bringing its support to over £78 million this financial year. \"The situation in South Sudan is desperate,\" said the UK Minister for Africa, Kirsty McNeill.",
-      why: "Sanctions and aid are instruments of intergovernmental relations and policy, and how they work alongside regional mediation bears on peace in a state that touches both the Great Lakes and the Nile Basin.",
+      dispatch: "abyei-vote",
+      title: "A vote in Abyei: two governments, one unsettled border area",
+      story: "Sudan renewed its rejection of South Sudan's inclusion of Abyei in its constituencies for the 2027 elections, and said it was ready for talks without preconditions, Radio Tamazuj reported on 18 December. South Sudan's government said of the residents that \"no legal instrument prevents them from exercising their democratic right\", and that electoral arrangements do not determine the area's final status, Eye Radio reported on 16 December. In Abyei, 77,589 people have registered to vote, and the elections are set for 11 February 2027. A referendum provided for in the 2005 peace agreement was never held.",
+      why: "The question joins intergovernmental relations and the carrying out of a peace agreement: what two governments signed, what was left undone, and how they talk about it now.",
       angles: [
-        "Explain how sanctions designations work and how they relate to the 2018 peace agreement, using official documents only.",
-        "Compare the roles of outside governments and regional bodies such as IGAD and the AU in South Sudan's peace process.",
-        "What has worked to support a peace agreement through regional bodies, in Southeast Asia through ASEAN or in Africa through IGAD, and could it work in the other region?"
+        "Trace what the 2005 agreement promised for Abyei and what has been carried out, using the agreement and UN documents only.",
+        "Set out each government's stated position side by side, in its own words.",
+        "What has worked elsewhere in our regions to let people in a disputed border area take part in public life while its status is settled, and could it work in Abyei?"
       ],
       titles: [
-        "Four Names and £6.5 Million: The UK's Message to Juba",
-        "Asset Freezes and Aid Flights: Two Tools for One Crisis",
-        "What Sanctions Can and Cannot Do for South Sudan's Peace"
+        "77,589 Voters and an Unanswered Question",
+        "The Referendum That Never Came to Abyei",
+        "February's Ballot in a Disputed Place"
       ],
       outline: [
-        "What the UK announced",
-        "How sanctions work",
-        "Aid alongside pressure",
-        "The regional bodies' role",
+        "What each government says",
+        "What the 2005 agreement promised",
+        "Who can help: the AU, IGAD and the UN",
         "What should be done"
       ],
       sources: [
-        { name: "allAfrica (UK Foreign, Commonwealth and Development Office)", date: "2026-12-16", url: "https://allafrica.com/stories/202612160345.html" }
+        { name: "Radio Tamazuj", date: "2026-12-18", url: "https://www.radiotamazuj.org/en/news/article/sudan-renews-rejection-of-abyeis-inclusion-in-south-sudan-polls" },
+        { name: "Eye Radio", date: "2026-12-16", url: "https://eyeradio.org/government-insists-abyei-residents-have-right-to-vote-in-2027-elections/" }
+      ]
+    },
+    {
+      id: "forty-one-per-cent",
+      date: "2026-12-18",
+      for: ["albert", "yidnekachew"],
+      focus: "health",
+      photo: "juba",
+      dispatch: "south-sudan-hunger",
+      title: "Forty-one per cent: planning aid for South Sudan on a shrinking budget",
+      story: "The UN and its partners launched a $1.9 billion appeal for South Sudan for 2027, UN News reported. An estimated 11.7 million people will need humanitarian assistance and protection; the plan aims to reach 7.6 million of them, with $1.4 billion given priority for the 6.3 million facing the most severe needs. This year's appeal was 41 per cent funded, forcing aid partners to cut food rations and scale back services.",
+      why: "When an appeal is less than half funded, someone has to decide who is reached first, a question of humanitarian support, welfare and planning.",
+      angles: [
+        "Follow the numbers from 11.7 million in need to 6.3 million given priority, and explain how the plan draws each line.",
+        "Ask which services were scaled back in 2026, using the agencies' own reports.",
+        "What has worked in Southeast Asia, for example among community groups supporting people on the Thai–Myanmar border, to keep help going when funding falls, and could it work in South Sudan?"
+      ],
+      titles: [
+        "From 11.7 Million to 6.3 Million: Who Is Reached First?",
+        "Forty-One Per Cent of What Was Needed",
+        "When Rations Are Cut: Aid Choices in South Sudan"
+      ],
+      outline: [
+        "What the appeal asks for",
+        "How priorities are set",
+        "What was cut in 2026",
+        "What should be done"
+      ],
+      sources: [
+        { name: "UN News (via The European Sting)", date: "2026-12-18", url: "https://europeansting.com/2026/12/18/south-sudan-un-peacekeeping-chief-presses-for-aid-access-as-1-9-billion-appeal-launches/" }
       ]
     },
     {
@@ -240,36 +270,6 @@ window.CPM_IDEAS = {
       sources: [
         { name: "UNICEF (WFP, FAO, UNICEF joint release)", date: "2026-12-10", url: "https://www.unicef.org/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child" },
         { name: "UN News (WFP, FAO, UNICEF)", date: "2026-12-10", url: "https://news.un.org/en/story/2026/12/1168980" }
-      ]
-    },
-    {
-      id: "myawaddy-trucks",
-      date: "2026-12-11",
-      for: ["aaron"],
-      focus: "trade",
-      photo: "moei-bridge",
-      dispatch: "myanmar-thai-imports",
-      title: "Fewer trucks at the Friendship Bridge: Myanmar's crackdown on Thai goods",
-      story: "From 8 December, inspection teams from Myanmar's Commerce Ministry, Customs Department and police began a crackdown on Thai goods coming through border gates, targeting warehouses, cargo trucks and distribution networks, until 20 December, The Irrawaddy reported on 11 December. At Myawaddy, opposite Mae Sot, about 20 to 30 trucks normally cross each day; traffic has reportedly fallen to about 10 going out and five coming in. Min Aung Hlaing wants all trade to go through the two Myawaddy Friendship Bridges and the Tachileik crossing. Thai government data put border trade at 141.31 billion baht in the first nine months of the year.",
-      why: "Rules set by governments decide what crosses a border: the crackdown is a question of relations between Thailand and Myanmar and of how trade policy is carried out at Mae Sot, one of the border posts in our trade focus area.",
-      angles: [
-        "What the crackdown covers, who carries it out and how long it lasts, as reported.",
-        "How channelling all trade through the Myawaddy bridges and Tachileik would affect traders and relations between the two governments.",
-        "What has worked to keep border trade predictable for small traders, in the EAC at Busia and Malaba or elsewhere in Southeast Asia, and could it work at Mae Sot?"
-      ],
-      titles: [
-        "Ten Trucks a Day: Inside Myanmar's Crackdown on Thai Goods",
-        "Fewer Trucks at the Friendship Bridge: Trade Between Mae Sot and Myawaddy",
-        "One Route for All Trade? Myanmar's New Push at the Thai Border"
-      ],
-      outline: [
-        "What Myanmar's authorities are doing",
-        "What traders at Myawaddy report",
-        "Border trade in figures",
-        "What should be done"
-      ],
-      sources: [
-        { name: "The Irrawaddy (Thai government data)", date: "2026-12-11", url: "https://www.irrawaddy.com/news/burma/myanmar-regime-intensifies-crackdown-on-illegal-imports-from-thailand.html" }
       ]
     },
     {
@@ -464,7 +464,7 @@ window.CPM_IDEAS = {
     {
       id: "ruzizi-flight",
       date: "2026-12-04",
-      for: ["albert", "ohn"],
+      for: ["albert"],
       focus: "peace",
       photo: "bukavu",
       dispatch: "drc-south-kivu",
@@ -688,13 +688,13 @@ window.CPM_IDEAS = {
     },
     {
       id: "rivers-across-the-line",
-      date: "2026-12-01",
+      date: "2026-12-18",
       for: ["badri"],
       focus: "rivers",
       photo: "mae-sai-towns",
       dispatch: "border-rivers",
       title: "Arsenic across the line: governing pollution in the Kok and Sai rivers",
-      story: "At talks in Tachileik on 30 November, Myanmar's delegation declined Thailand's request to suspend mining for at least six months, but agreed to seek its government's approval for six joint water-quality monitoring stations upstream of the Thai border, The Nation reported; Thailand hopes they will be working by the end of December, and the two countries' joint working group meets next in Nay Pyi Taw in December. Thailand's National Nanotechnology Center measured arsenic in the Sai River at 0.30 milligrams per litre on 5–6 November, against a Thai limit of 0.01, The Nation said; U Sai Wan Hlaing Tip, Shan State's minister for natural resources and environmental conservation, said one November sample, at Bridge 2 in Tachileik, exceeded a WHO drinking-water guideline and that samples from the other sites met Myanmar's national standards. Earlier, on 25 November, Thailand and Myanmar held the first meeting of their joint working group on water quality in border rivers, in Bangkok, and agreed in principle on a one-year plan: four sampling points on the Kok River and two on the Sai in each country, the first joint sampling between December 2026 and January 2027, and data exchanged at least twice a year, Xinhua reported. At talks with China and Myanmar on 24 November, Thailand asked China to help shut mines in north-eastern Myanmar for at least six months, Bloomberg reported; Thai officials said the three sides agreed that mining in Shan State was the source of the arsenic in the Kok and Sai, which has reached as much as 30 times the Thai standard. Thai officials said China had offered technical support, including joint surveys and a joint laboratory, Reuters reported; The Nation said Thailand and China plan the laboratory at Mae Fah Luang University in Chiang Rai. Thailand plans to ban exports and transit shipments of mining chemicals to Myanmar, and more than 150 km of the Kok River is to become a pollution control zone from 2 December. In the latest monthly tests, from 26 to 30 October, arsenic was above the standard at one of ten points on the Kok, near the border, and slightly above it at all three points on the Sai, Xinhua reported.",
+      story: "At talks in Tachileik on 30 November, Myanmar's delegation declined Thailand's request to suspend mining for at least six months, but agreed to seek its government's approval for six joint water-quality monitoring stations upstream of the Thai border, The Nation reported. Thailand's National Nanotechnology Center measured arsenic in the Sai River at 0.30 milligrams per litre on 5–6 November, against a Thai limit of 0.01, The Nation said; U Sai Wan Hlaing Tip, Shan State's minister for natural resources and environmental conservation, said one November sample, at Bridge 2 in Tachileik, exceeded a WHO drinking-water guideline and that samples from the other sites met Myanmar's national standards. Earlier, on 25 November, Thailand and Myanmar held the first meeting of their joint working group on water quality in border rivers, in Bangkok, and agreed in principle on a one-year plan: four sampling points on the Kok River and two on the Sai in each country, the first joint sampling between December 2026 and January 2027, and data exchanged at least twice a year, Xinhua reported. At talks with China and Myanmar on 24 November, Thailand asked China to help shut mines in north-eastern Myanmar for at least six months, Bloomberg reported; Thai officials said the three sides agreed that mining in Shan State was the source of the arsenic in the Kok and Sai, which has reached as much as 30 times the Thai standard. Thai officials said China had offered technical support, including joint surveys and a joint laboratory, Reuters reported; The Nation said Thailand and China plan the laboratory at Mae Fah Luang University in Chiang Rai. Thailand plans to ban exports and transit shipments of mining chemicals to Myanmar, and more than 150 km of the Kok River is to become a pollution control zone from 2 December. On 17 and 18 December, The Nation reported, Thailand proposed suspending suspected mining operations for at least six months if joint tests confirm arsenic above the standard, which Myanmar has not yet approved, and formally asked China to investigate 50 mines in Myanmar. In tests from 16 to 20 November, arsenic was above the Thai limit at six of 19 sites in Chiang Rai and Chiang Mai, including all three on the Sai.",
       why: "Pollution in a shared river is a public administration problem on both sides of a border: a working group, a monitoring plan, a pollution control zone, a planned export ban and a request to a third country each need an agency to carry them out and a way to check results.",
       angles: [
         "What the one-year work plan covers and leaves out: who takes the samples, who publishes the results, and what happens if a reading is high.",
@@ -714,6 +714,8 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "The Nation Thailand (Thai Foreign Minister)", date: "2026-12-18", url: "https://www.nationthailand.com/news/general/40074799" },
+        { name: "The Nation Thailand", date: "2026-12-18", url: "https://www.nationthailand.com/news/general/40074781" },
         { name: "The Nation Thailand", date: "2026-12-01", url: "https://www.nationthailand.com/news/asean/40074130" },
         { name: "The Nation Thailand", date: "2026-11-30", url: "https://www.nationthailand.com/news/asean/40074099" },
         { name: "Xinhua", date: "2026-11-25", url: "https://english.news.cn/asiapacific/20261125/1377013fdfc2436a8956b8dc898be116/c.html" },

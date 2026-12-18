@@ -13,8 +13,24 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-18",
+  updated: "2026-12-19",
   items: {
+    "monusco-renewal": {
+      dept: "gov", focus: "peace", contested: true,
+      questions: [
+        "The Security Council extended MONUSCO's mandate to 20 December 2027, with ceasefire monitoring and verification among its priorities. What does the adopted text ask the mission to do, and how does it differ from resolution 2808 of December 2025?",
+        "MONUSCO left South Kivu in June 2024 and now works in North Kivu and Ituri. What do UN reports say about how civilians have been protected in South Kivu since then?",
+        "What has worked to monitor a ceasefire in one region, in Southeast Asia through ASEAN or in the Great Lakes through the ICGLR, and could it work in the other?"
+      ]
+    },
+    "abyei-vote": {
+      dept: "gov", focus: "peace", contested: true,
+      questions: [
+        "What do the 2005 peace agreement and later agreements between Sudan and South Sudan say about Abyei's final status and who may take part in a vote there?",
+        "South Sudan says its electoral arrangements do not determine Abyei's final status, and Sudan says unilateral measures could complicate the dispute. What have the AU, the UN and IGAD said about voting in Abyei?",
+        "What has worked to run public services or local administration in a disputed border area while its status is open, in Southeast Asia or elsewhere in our regions, and could it work in Abyei?"
+      ]
+    },
     "mara-sio-basins": {
       dept: "gov", focus: "rivers", contested: false,
       questions: [
@@ -71,26 +87,10 @@ window.CPM_DESK_QUESTIONS = {
         "What has worked to monitor arms embargoes or to ease tensions between neighbouring governments in the Great Lakes, for example through the ICGLR, or in Southeast Asia through ASEAN, and could it work between Sudan and Ethiopia?"
       ]
     },
-    "irc-watchlist-2027": {
-      dept: "gov", focus: "health", contested: false,
-      questions: [
-        "The IRC says its 20 watchlist countries hold 189 million people in humanitarian need and that government aid fell 23 per cent in 2025. How has humanitarian funding changed for Sudan, South Sudan, Ethiopia, DR Congo and Myanmar, according to OCHA's financial tracking?",
-        "The IRC says aid cuts have reduced response capacity in DR Congo by over 30 per cent during its largest Ebola outbreak. Which services have been cut or merged, and how do health agencies report the effect on the response?",
-        "What has worked to keep services running for refugees and displaced people when aid falls, in Southeast Asia or in the Great Lakes, and could it work in the other region?"
-      ]
-    },
-    "south-sudan-uk-sanctions": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "The UK sanctioned four people in South Sudan under its South Sudan sanctions regulations. How do UK, UN and other sanctions regimes on South Sudan work, who designates people, and how are they reviewed?",
-        "The UK says its support to South Sudan is over £78 million this financial year. Where does humanitarian funding for South Sudan come from, and how has it changed in recent years, according to OCHA?",
-        "What has worked to support peace agreements in one region, in the Great Lakes, the Nile Basin or Southeast Asia, through regional bodies such as IGAD or ASEAN, and could it work in another?"
-      ]
-    },
     "kordofan-displacement": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
-        "IOM says more than 383,000 people have fled Kordofan in a year, nearly nine in ten of them from West Kordofan. Where have they gone, and what shelter and services do the places receiving them report?",
+        "IOM figures put the number of people displaced from the three Kordofan states at 439,791. Where have they gone, and what shelter and services do the places receiving them report?",
         "FAO and WFP say up to 13 areas in North Darfur and South Kordofan could face famine conditions by January 2027. What early warning and anticipatory action is planned for those areas, and how is it funded?",
         "What has helped families displaced again and again keep access to food and services, in the Great Lakes or on the Thai–Myanmar border, and could any of it work in Kordofan?"
       ]
@@ -107,7 +107,7 @@ window.CPM_DESK_QUESTIONS = {
       dept: "health", focus: "health",
       questions: [
         "WHO's Director-General asked the Security Council for truces of at least six months so that health and humanitarian workers can reach every affected area. How have health or humanitarian truces been agreed and kept in past outbreaks or conflicts, and who monitored them?",
-        "WHO has verified 119 attacks on health care since May, and says transmission continues in the four provinces where violence continues. What protects health workers, supply convoys and treatment centres in areas of fighting?",
+        "WHO counted 138 attacks on health care from 15 May to 16 December, and says transmission continues in the four provinces where violence continues. What protects health workers, supply convoys and treatment centres in areas of fighting?",
         "Nigeria declared its outbreak over and Kenya discharged its last patient after imported cases. Which parts of their response, from screening at points of entry to following contacts, could other Great Lakes countries copy, and what has worked at Thailand's border posts?"
       ]
     },
@@ -131,16 +131,8 @@ window.CPM_DESK_QUESTIONS = {
       dept: "gov", focus: "health", contested: false,
       questions: [
         "IPC projections say 8.7 million people in South Sudan will face crisis-level hunger or worse in the April–July 2027 lean season. Which counties are classified in Emergency or at risk of famine, and what drives hunger in each, according to the IPC and the agencies?",
-        "UNICEF says funding shortfalls have forced some nutrition sites to close or merge. How is treatment for severe acute malnutrition funded and delivered in South Sudan, and what happens to children when sites close?",
+        "This year's UN appeal for South Sudan was 41 per cent funded, and UNICEF says funding shortfalls have forced some nutrition sites to close or merge. How is treatment for severe acute malnutrition funded and delivered in South Sudan, and what happens to children when sites close?",
         "What has worked in one region, in the Great Lakes, the Nile Basin or Southeast Asia, to act on early warnings of hunger before a lean season, and could it work in South Sudan?"
-      ]
-    },
-    "myanmar-thai-imports": {
-      dept: "gov", focus: "trade", contested: true,
-      questions: [
-        "Myanmar's authorities are inspecting warehouses, trucks and markets for Thai goods until 20 December. What rules govern imports from Thailand through the Myawaddy and Tachileik crossings, and what licences do traders need?",
-        "Thai government data put border trade with Myanmar at 141.31 billion baht in the first nine months of the year. How is that trade divided between crossings and goods, and who along the Mae Sot–Myawaddy route depends on it?",
-        "What has worked to keep small cross-border traders in business when border rules tighten, at East African posts such as Busia and Malaba or in Southeast Asia, and could it work in the other region?"
       ]
     }
   }
