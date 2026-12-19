@@ -13,8 +13,16 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-19",
+  updated: "2026-12-20",
   items: {
+    "kivu-humanitarian-pause": {
+      dept: "gov", focus: "peace", contested: true,
+      questions: [
+        "A one-month humanitarian pause in eastern DR Congo is meant to let aid reach about 500,000 people. What have the Congolese government, the FRN, Rwanda and the International Contact Group each said about it in their own published statements, and where do they differ?",
+        "The FRN accuses the government of blocking aid to Minembwe, in the South Kivu highlands. What do OCHA, the ICRC and other humanitarian organisations report about who and what has kept aid from reaching the area?",
+        "What has made a short humanitarian pause hold, and allowed it to be renewed, in Southeast Asia or the Nile Basin, and could it work in eastern DR Congo?"
+      ]
+    },
     "monusco-renewal": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
@@ -63,14 +71,6 @@ window.CPM_DESK_QUESTIONS = {
         "What has worked in the Greater Mekong to contain artemisinin-resistant malaria among mobile and border populations, and could it work in the Great Lakes?"
       ]
     },
-    "eac-trade": {
-      dept: "gov", focus: "trade", contested: false,
-      questions: [
-        "EAC heads of state directed that 27 reported non-tariff barriers be eliminated by 30 June 2026. Which barriers were on the list, and which have been removed, according to EAC and EABC reports?",
-        "How does the EAC's Simplified Trade Regime work for small traders at border posts such as Kobero–Kabanga, which goods does it cover, and what has changed since the list of eligible products was published?",
-        "What has worked in ASEAN to help small traders move goods across borders, for example simplified clearance or digital trade systems, and could it raise trade within the EAC, now about 12 per cent of the total?"
-      ]
-    },
     "un-water-conference": {
       dept: "gov", focus: "rivers", contested: true,
       questions: [
@@ -90,7 +90,7 @@ window.CPM_DESK_QUESTIONS = {
     "kordofan-displacement": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
-        "IOM figures put the number of people displaced from the three Kordofan states at 439,791. Where have they gone, and what shelter and services do the places receiving them report?",
+        "UNHCR's latest weekly report counts 11.4 million people displaced by Sudan's war, with 1.5 million new arrivals in Egypt, 94,309 in Uganda and 77,219 in Ethiopia, and is reported to be lower than earlier estimates. How is this figure built, and what explains the difference from earlier ones?",
         "FAO and WFP say up to 13 areas in North Darfur and South Kordofan could face famine conditions by January 2027. What early warning and anticipatory action is planned for those areas, and how is it funded?",
         "What has helped families displaced again and again keep access to food and services, in the Great Lakes or on the Thai–Myanmar border, and could any of it work in Kordofan?"
       ]
@@ -123,7 +123,7 @@ window.CPM_DESK_QUESTIONS = {
       dept: "gov", focus: "rivers",
       questions: [
         "Thailand ordered checks on all agricultural imports, with particular attention to goods from Myanmar, and is testing 350 samples of soil, water and produce from 65 subdistricts in Chiang Rai. How do food-safety checks at the border work, and how will results reach farmers and consumers?",
-        "Thailand plans to use military channels, including the Third Army Region and the two countries' border committees, to reach authorities and armed groups in Myanmar about mines that a working group links to turbid water in the rivers. How do the Regional Border Committee and the Mae Sai–Tachileik Township Border Committee work, and what have they agreed on river pollution before?",
+        "China agreed to follow up on three Thai proposals about 50 mines in Myanmar: checking investors, owners and buyers, applying Chinese regulations, and tracing minerals. What do existing Chinese, Thai and Myanmar rules say about tracing minerals across these borders, and who would check the results?",
         "What has worked elsewhere when pollution from mining crosses a border into a shared river, for example on the Mekong or on rivers shared in the Great Lakes, and could it work here?"
       ]
     },
