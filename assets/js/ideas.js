@@ -18,8 +18,40 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-19",
+  updated: "2026-12-20",
   items: [
+    {
+      id: "thirty-days-of-quiet",
+      date: "2026-12-18",
+      for: ["aaron"],
+      focus: "peace",
+      photo: "bukavu",
+      dispatch: "kivu-humanitarian-pause",
+      title: "Thirty days for aid: the humanitarian pause proposed for eastern DR Congo",
+      story: "A renewable one-month humanitarian pause has been proposed for eastern DR Congo, to let aid reach about 500,000 people, Critical Threats reported on 18 December, citing a source close to the Doha talks who spoke to RFI. The International Contact Group for the Great Lakes, chaired by France, called on 5 December on the government and the rebel coalition FRN, which includes the M23, to accept a pause. Government spokesperson Patrick Muyaya said on 12 December that Kinshasa agreed to the idea but needed a public commitment from Rwanda. Rwanda's foreign minister, Olivier Nduhungirehe, rejected that condition on 14 December and said on 17 December that the proposal concerned only the government and the FRN. The FRN accused the government on 13 December of blocking aid to Minembwe, in the South Kivu highlands, and called for humanitarian corridors to be opened immediately.",
+      why: "How governments, an armed coalition and mediators deal with one another over a short pause is a question of intergovernmental relations and policy implementation: who must agree, who must commit, and who checks.",
+      angles: [
+        "Set out what each party has said, in its own words, about the pause, and where the positions differ.",
+        "What would a one-month pause need to work in practice: who opens the roads, who monitors, and what happens on day thirty-one?",
+        "What has worked to open humanitarian corridors in Southeast Asia or the Nile Basin, and could it work in the South Kivu highlands?"
+      ],
+      titles: [
+        "Thirty Days for Aid",
+        "A Pause Waiting for a Yes",
+        "The Road to Minembwe"
+      ],
+      outline: [
+        "What has been proposed, and by whom",
+        "What each party says",
+        "What a pause needs to hold",
+        "Pauses that worked elsewhere",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Critical Threats (citing RFI)", date: "2026-12-18", url: "https://www.criticalthreats.org/briefs/congo-war-security-review/december-18-2026" },
+        { name: "Democrata", date: "2026-12-14", url: "https://www.democrata.es/en/international/rdc-accepts-a-one-month-humanitarian-pause-in-the-east-if-rwanda-commits-to-respecting-it/" }
+      ]
+    },
     {
       id: "one-more-year-monusco",
       date: "2026-12-18",
@@ -208,37 +240,6 @@ window.CPM_IDEAS = {
         { name: "Radio Tamazuj", date: "2026-12-11", url: "https://www.radiotamazuj.org/en/news/article/un-security-council-extends-sudan-sanctions-for-two-months" },
         { name: "Sudan Tribune", date: "2026-12-11", url: "https://sudantribune.com/article/322261" },
         { name: "Sudan Tribune", date: "2026-12-10", url: "https://sudantribune.com/article/322222" }
-      ]
-    },
-    {
-      id: "twelve-per-cent",
-      date: "2026-12-11",
-      for: ["yidnekachew", "badri"],
-      focus: "trade",
-      photo: "dar-harbour",
-      dispatch: "eac-trade",
-      title: "Twelve per cent: why East Africans still trade so little with each other",
-      story: "Trade within the EAC stood at about 12 per cent, compared with about 70 per cent in Europe and more than 55 per cent in Asia, the outgoing vice-chair of the East African Business Council, Jas Bedi, said at its annual general meeting in Nairobi on 8 December, The Standard reported. The council's executive director, Ahmed Farah, cited a directive by EAC heads of state to eliminate 27 reported non-tariff barriers by 30 June 2026, and the listing of products eligible for the Simplified Trade Regime after talks at the Kobero–Kabanga border. Kenya's Cabinet Secretary for the EAC, Beatrice Askul Moe, said doubling trade within the EAC requires deliberate action by governments and the private sector. On 7 December the EAC launched regional digital transformation and AI strategies, which officials said aim to harmonise rules and make digital systems work across borders.",
-      why: "How much neighbours trade, and what stops them, is a question of development economics and of public administration: customs rules, simplified regimes for small traders and shared digital systems are policies that governments design and run.",
-      angles: [
-        "What the 12 per cent figure measures, and what the sources say keeps trade within the EAC low.",
-        "How the Simplified Trade Regime and the 27 reported non-tariff barriers affect small traders at posts such as Kobero–Kabanga.",
-        "What has worked in ASEAN to help small traders and digital trade cross borders, and could it work in the EAC?"
-      ],
-      titles: [
-        "Twelve Per Cent: East Africa's Unfinished Common Market",
-        "Twenty-Seven Barriers and a Border Post: Small Traders at Kobero–Kabanga",
-        "From Paper Forms to Shared Systems: Can Digital Rules Lift East African Trade?"
-      ],
-      outline: [
-        "Where trade within the EAC stands",
-        "The barriers small traders face",
-        "What the new digital strategies promise",
-        "What should be done"
-      ],
-      sources: [
-        { name: "The Standard (EABC)", date: "2026-12-11", url: "https://www.standardmedia.co.ke/business/article/2001564063/karera-takes-eabc-helm-pledges-action-on-barriers-to-regional-trade" },
-        { name: "The Standard (EAC)", date: "2026-12-09", url: "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade" }
       ]
     },
     {
@@ -496,13 +497,13 @@ window.CPM_IDEAS = {
     },
     {
       id: "kordofan-again",
-      date: "2026-12-09",
+      date: "2026-12-18",
       for: ["albert", "ohn"],
       focus: "peace",
       photo: "khartoum-confluence",
       dispatch: "kordofan-displacement",
       title: "Fleeing time and again: Kordofan's displaced families",
-      story: "RSF raids on villages in the Al-Mureib area of South Kordofan killed at least 14 civilians and drove thousands of villagers westwards towards Al-Abbasiya Tagali, military and government sources told Al Jazeera on 8 December. More than 383,000 people have fled Sudan's Kordofan region in the past year, and renewed insecurity forced a further 15,000 to flee in November alone, IOM said on 26 November, UN News reported. Nearly nine in ten of those uprooted came from West Kordofan, including more than 12,700 people from Abu Zabad locality. IOM's chief of mission in Sudan, Mohamed Refaat, said families across Kordofan \"are being forced to flee time and again\", and called for greater protection of civilians and more humanitarian access. FAO and WFP said on 27 November that up to 13 areas in North Darfur and South Kordofan could face famine conditions by January 2027. In Blue Nile state, IOM said on 8 December, more than 257,000 people have been forced from their homes since the start of the year, more than double the nearly 120,000 recorded in mid-October, and thousands of families have sought safety in 16 localities in four other states, UN News reported.",
+      story: "The war in Sudan has forcibly displaced 11.4 million people since 15 April 2023, according to UNHCR's latest weekly report, Sudan Tribune reported on 18 December. RSF raids on villages in the Al-Mureib area of South Kordofan killed at least 14 civilians and drove thousands of villagers westwards towards Al-Abbasiya Tagali, military and government sources told Al Jazeera on 8 December. More than 383,000 people have fled Sudan's Kordofan region in the past year, and renewed insecurity forced a further 15,000 to flee in November alone, IOM said on 26 November, UN News reported. Nearly nine in ten of those uprooted came from West Kordofan, including more than 12,700 people from Abu Zabad locality. IOM's chief of mission in Sudan, Mohamed Refaat, said families across Kordofan \"are being forced to flee time and again\", and called for greater protection of civilians and more humanitarian access. FAO and WFP said on 27 November that up to 13 areas in North Darfur and South Kordofan could face famine conditions by January 2027. In Blue Nile state, IOM said on 8 December, more than 257,000 people have been forced from their homes since the start of the year, more than double the nearly 120,000 recorded in mid-October, and thousands of families have sought safety in 16 localities in four other states, UN News reported.",
       why: "Repeated displacement tests how humanitarian and community support reaches people who keep moving, and how security and conflict shape where they can go, in a war whose effects cross Sudan's borders.",
       angles: [
         "Follow what repeated displacement means for a family's shelter, food and services, using IOM's figures for Kordofan.",
@@ -521,6 +522,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "Sudan Tribune (UNHCR)", date: "2026-12-18", url: "https://sudantribune.com/article/322491" },
         { name: "UN News (IOM)", date: "2026-12-09", url: "https://news.un.org/en/story/2026/12/1168971" },
         { name: "Al Jazeera (OCHA, military and government sources)", date: "2026-12-08", url: "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee" },
         { name: "UN News (IOM, FAO, WFP)", date: "2026-11-27", url: "https://news.un.org/en/story/2026/11/1168893" }
@@ -694,7 +696,7 @@ window.CPM_IDEAS = {
       photo: "mae-sai-towns",
       dispatch: "border-rivers",
       title: "Arsenic across the line: governing pollution in the Kok and Sai rivers",
-      story: "At talks in Tachileik on 30 November, Myanmar's delegation declined Thailand's request to suspend mining for at least six months, but agreed to seek its government's approval for six joint water-quality monitoring stations upstream of the Thai border, The Nation reported. Thailand's National Nanotechnology Center measured arsenic in the Sai River at 0.30 milligrams per litre on 5–6 November, against a Thai limit of 0.01, The Nation said; U Sai Wan Hlaing Tip, Shan State's minister for natural resources and environmental conservation, said one November sample, at Bridge 2 in Tachileik, exceeded a WHO drinking-water guideline and that samples from the other sites met Myanmar's national standards. Earlier, on 25 November, Thailand and Myanmar held the first meeting of their joint working group on water quality in border rivers, in Bangkok, and agreed in principle on a one-year plan: four sampling points on the Kok River and two on the Sai in each country, the first joint sampling between December 2026 and January 2027, and data exchanged at least twice a year, Xinhua reported. At talks with China and Myanmar on 24 November, Thailand asked China to help shut mines in north-eastern Myanmar for at least six months, Bloomberg reported; Thai officials said the three sides agreed that mining in Shan State was the source of the arsenic in the Kok and Sai, which has reached as much as 30 times the Thai standard. Thai officials said China had offered technical support, including joint surveys and a joint laboratory, Reuters reported; The Nation said Thailand and China plan the laboratory at Mae Fah Luang University in Chiang Rai. Thailand plans to ban exports and transit shipments of mining chemicals to Myanmar, and more than 150 km of the Kok River is to become a pollution control zone from 2 December. On 17 and 18 December, The Nation reported, Thailand proposed suspending suspected mining operations for at least six months if joint tests confirm arsenic above the standard, which Myanmar has not yet approved, and formally asked China to investigate 50 mines in Myanmar. In tests from 16 to 20 November, arsenic was above the Thai limit at six of 19 sites in Chiang Rai and Chiang Mai, including all three on the Sai.",
+      story: "At talks in Tachileik on 30 November, Myanmar's delegation declined Thailand's request to suspend mining for at least six months, but agreed to seek its government's approval for six joint water-quality monitoring stations upstream of the Thai border, The Nation reported. Thailand's National Nanotechnology Center measured arsenic in the Sai River at 0.30 milligrams per litre on 5–6 November, against a Thai limit of 0.01, The Nation said; U Sai Wan Hlaing Tip, Shan State's minister for natural resources and environmental conservation, said one November sample, at Bridge 2 in Tachileik, exceeded a WHO drinking-water guideline and that samples from the other sites met Myanmar's national standards. Earlier, on 25 November, Thailand and Myanmar held the first meeting of their joint working group on water quality in border rivers, in Bangkok, and agreed in principle on a one-year plan: four sampling points on the Kok River and two on the Sai in each country, the first joint sampling between December 2026 and January 2027, and data exchanged at least twice a year, Xinhua reported. At talks with China and Myanmar on 24 November, Thailand asked China to help shut mines in north-eastern Myanmar for at least six months, Bloomberg reported; Thai officials said the three sides agreed that mining in Shan State was the source of the arsenic in the Kok and Sai, which has reached as much as 30 times the Thai standard. Thai officials said China had offered technical support, including joint surveys and a joint laboratory, Reuters reported; The Nation said Thailand and China plan the laboratory at Mae Fah Luang University in Chiang Rai. Thailand plans to ban exports and transit shipments of mining chemicals to Myanmar, and more than 150 km of the Kok River is to become a pollution control zone from 2 December. On 17 and 18 December, The Nation reported, Thailand proposed suspending suspected mining operations for at least six months if joint tests confirm arsenic above the standard, which Myanmar has not yet approved, and formally asked China to investigate 50 mines in Myanmar. In tests from 16 to 20 November, arsenic was above the Thai limit at six of 19 sites in Chiang Rai and Chiang Mai, including all three on the Sai. China agreed on 18 December to follow up on three Thai proposals: checking investors, owners and mineral buyers, applying Chinese regulations where links to China are established, and tracing minerals, The Nation reported.",
       why: "Pollution in a shared river is a public administration problem on both sides of a border: a working group, a monitoring plan, a pollution control zone, a planned export ban and a request to a third country each need an agency to carry them out and a way to check results.",
       angles: [
         "What the one-year work plan covers and leaves out: who takes the samples, who publishes the results, and what happens if a reading is high.",
@@ -714,6 +716,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "The Nation Thailand (Thai Deputy Prime Minister)", date: "2026-12-18", url: "https://www.nationthailand.com/news/general/40074789" },
         { name: "The Nation Thailand (Thai Foreign Minister)", date: "2026-12-18", url: "https://www.nationthailand.com/news/general/40074799" },
         { name: "The Nation Thailand", date: "2026-12-18", url: "https://www.nationthailand.com/news/general/40074781" },
         { name: "The Nation Thailand", date: "2026-12-01", url: "https://www.nationthailand.com/news/asean/40074130" },
