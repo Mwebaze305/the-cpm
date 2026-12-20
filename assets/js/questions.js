@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-20",
+  updated: "2026-12-21",
   items: {
     "kivu-humanitarian-pause": {
       dept: "gov", focus: "peace", contested: true,
@@ -133,6 +133,14 @@ window.CPM_DESK_QUESTIONS = {
         "IPC projections say 8.7 million people in South Sudan will face crisis-level hunger or worse in the April–July 2027 lean season. Which counties are classified in Emergency or at risk of famine, and what drives hunger in each, according to the IPC and the agencies?",
         "This year's UN appeal for South Sudan was 41 per cent funded, and UNICEF says funding shortfalls have forced some nutrition sites to close or merge. How is treatment for severe acute malnutrition funded and delivered in South Sudan, and what happens to children when sites close?",
         "What has worked in one region, in the Great Lakes, the Nile Basin or Southeast Asia, to act on early warnings of hunger before a lean season, and could it work in South Sudan?"
+      ]
+    },
+    "kakuma-aid-cuts": {
+      dept: "health", focus: "health", contested: false,
+      questions: [
+        "AFP reports that five doctors at Ammusait Hospital in Kakuma handle up to 800 consultations a day after staff cuts. What do UNHCR, the IRC and Kenya's health authorities report about health staffing and services in Kakuma since aid was cut?",
+        "Admissions to the hospital's stabilisation ward reached 146 in November, a record since January 2025. What do nutrition surveys and UN reports say about malnutrition among children in Kakuma, and how is treatment organised?",
+        "What has worked in one region, in Thailand's border camps or in Uganda's settlements, to keep health care running in a long-term refugee camp as aid falls, and could it work in Kakuma?"
       ]
     }
   }

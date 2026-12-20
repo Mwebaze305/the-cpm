@@ -33,7 +33,7 @@
    outlines and briefs are suggestions the team edits. Proposals whose
    deadline has passed hide themselves. English only. */
 window.CPM_DESK_PROPOSALS = {
-  updated: "2026-12-18",
+  updated: "2026-12-21",
   items: [
     {
       id: "aseas-2027",
@@ -241,40 +241,6 @@ window.CPM_DESK_PROPOSALS = {
       ],
       link: "https://www.paragoniu.edu.kh/call-for-papers-2nd-international-conference/",
       checked: "2026-12-14"
-    },
-    {
-      id: "emmir-2027",
-      apply: "personal",
-      dept: "gov",
-      deadline: "2026-12-20",
-      due: "2026-12-13",
-      title: "An application for EMMIR, the European Master in Migration and Intercultural Relations",
-      ask: "An online application with all documents by 20 December 2026 (23:59 CET) to be considered for an Erasmus Mundus scholarship for 2027–2029.",
-      fit: "Graduates with a first degree in a field relevant to migration studies, finished by 20 December 2026, with proof of English. Scholars receive €1,400 a month for 24 months; the programme starts in Oldenburg, Germany, in September 2027. Check the full entry requirements on the EMMIR site.",
-      ideas: [
-        {
-          title: "Support that reaches migrant workers",
-          problem: "Migrant workers often get help from community groups rather than from official channels.",
-          solution: "Build the statement of purpose on research into how Myanmar migrant workers in Chiang Rai receive humanitarian and community support, and the question to study next."
-        }
-      ],
-      pair: [
-        { id: "albert", role: "Applies" },
-        { id: "ohn", role: "Reads the drafts" }
-      ],
-      why: "Albert's master's research is on Myanmar migrant workers in Chiang Rai. Ohn's research compares displaced and non-displaced households in Sudan.",
-      outline: [
-        "Statement of purpose: the migration question you want to study",
-        "Your research so far",
-        "Methods you have used, and want to learn",
-        "After EMMIR: how the degree serves migrants and the region",
-        "Documents to gather (check the portal's list)"
-      ],
-      briefs: [
-        { title: "Help that reaches migrant workers: what community groups do that agencies don't", angle: "What do community groups in Chiang Rai do for migrant workers, and what could work for refugees hosted for years in Uganda?" }
-      ],
-      link: "https://www.emmir.org/applications",
-      checked: "2026-11-12"
     },
     {
       id: "african-stars-att-2027",
