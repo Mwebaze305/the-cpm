@@ -18,8 +18,39 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-20",
+  updated: "2026-12-21",
   items: [
+    {
+      id: "five-doctors-kakuma",
+      date: "2026-12-18",
+      for: ["albert", "dominick"],
+      focus: "health",
+      photo: "bidibidi",
+      dispatch: "kakuma-aid-cuts",
+      title: "Five doctors, 800 patients: health care in Kakuma as aid shrinks",
+      story: "At Ammusait Hospital in Kakuma, run by the International Rescue Committee (IRC), staff have been cut and five doctors handle up to 800 consultations a day, AFP reported on 18 December. The IRC told AFP that frontline community health workers number about a quarter of what is needed. The hospital's stabilisation ward had 146 new admissions in November, a record since January 2025, and 11 children died there in November, 7.5 per cent of patients. The UN and many health workers in the camp attribute the rise in malnutrition to aid cuts, and food rations have also been cut. Malaria has surged after recent rains, and new arrivals continue from neighbouring countries including South Sudan. Kakuma, set up in 1992, hosts more than 300,000 refugees, mainly from Burundi, Somalia, South Sudan and Uganda.",
+      why: "A long-term camp is where border health and displacement meet: staffing, nutrition and malaria control for refugees from across the Great Lakes depend on aid that is falling, which bears on migration and humanitarian support and on disease control among mobile populations.",
+      angles: [
+        "Follow one day at Ammusait Hospital through the figures AFP reports: who is seen, who is admitted, and what is left undone.",
+        "What happens to community health work, the first line against malaria and malnutrition, when only a quarter of the workers needed are in place?",
+        "What has worked in Thailand's border camps or Uganda's settlements to keep health care running as aid falls, and could it work in Kakuma?"
+      ],
+      titles: [
+        "Five Doctors, Eight Hundred Patients",
+        "The Stabilisation Ward Is Full Again",
+        "Kakuma After the Cuts"
+      ],
+      outline: [
+        "What AFP found at Ammusait Hospital",
+        "Malnutrition and malaria in the camp",
+        "Who carries the work when staff are cut",
+        "What other camps have tried",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Arab News (AFP)", date: "2026-12-18", url: "https://www.arabnews.com/world/returning-refugee-doctor-shocked-by-aid-cuts-impact-on-kenyan-camp-3016996" }
+      ]
+    },
     {
       id: "thirty-days-of-quiet",
       date: "2026-12-18",
