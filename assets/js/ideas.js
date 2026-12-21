@@ -18,8 +18,73 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-21",
+  updated: "2026-12-22",
   items: [
+    {
+      id: "famine-in-jonglei",
+      date: "2026-12-21",
+      for: ["yidnekachew", "badri"],
+      focus: "health",
+      photo: "juba",
+      dispatch: "south-sudan-hunger",
+      title: "Famine before the lean season: three counties of Jonglei",
+      story: "FAO, UNICEF and WFP warned on 21 December, on the basis of the IPC analysis, that famine is projected, with reasonable evidence, in Nyirol, Uror and Akobo West, three of Jonglei state's nine counties, until the end of March 2027, and that Akobo East is at risk of famine; conditions are unlikely to improve from April to July, UN News reported. Rainfall was up to 60 per cent below average in eastern and southeastern South Sudan. Reuters reported on 20 December, citing four sources, that South Sudan's government had endorsed the findings. A record 8.7 million people are projected to face crisis-level hunger or worse in the April–July 2027 lean season, and the UN's 2026 appeal for South Sudan was 41 per cent funded.",
+      why: "Famine projected before the lean season even begins tests how early warning, public budgets and aid are planned together: it bears on poverty and welfare, on how governments and agencies act on an IPC finding, and on displacement across the Great Lakes and the Nile Basin.",
+      angles: [
+        "Read the IPC finding for the three counties: what the evidence shows, and what it says would change the outlook.",
+        "What can a government and its partners do in the months between a famine projection and the lean season, and who pays for it?",
+        "What has worked in one region, in the Nile Basin, the Great Lakes or Southeast Asia, to act on an early warning of hunger before it turned into famine, and could it work in Jonglei?"
+      ],
+      titles: [
+        "Famine Before the Lean Season",
+        "Three Counties, Three Months",
+        "The Warning Came in December"
+      ],
+      outline: [
+        "What the IPC found in Jonglei",
+        "Why the warning came early",
+        "What a famine finding asks of governments and donors",
+        "What has worked elsewhere",
+        "What should be done"
+      ],
+      sources: [
+        { name: "UN News (FAO, UNICEF, WFP), via APO Group", date: "2026-12-21", url: "https://africa-newsroom.com/press/famine-projected-in-three-areas-of-south-sudan-by-march?lang=en" },
+        { name: "Reuters (via The Spokesman-Review)", date: "2026-12-20", url: "https://www.spokesman.com/stories/2026/dec/20/exclusive-parts-of-south-sudan-could-face-famine-a/" },
+        { name: "UN News (via The European Sting)", date: "2026-12-18", url: "https://europeansting.com/2026/12/18/south-sudan-un-peacekeeping-chief-presses-for-aid-access-as-1-9-billion-appeal-launches/" },
+        { name: "UNICEF (WFP, FAO, UNICEF joint release)", date: "2026-12-10", url: "https://www.unicef.org/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child" }
+      ]
+    },
+    {
+      id: "islands-of-ransom",
+      date: "2026-12-20",
+      for: ["aaron", "ohn"],
+      focus: "peace",
+      photo: "bangkok-river",
+      dispatch: "thai-island-migrants",
+      title: "Islands of ransom: migrants found off Thailand's Andaman coast",
+      story: "Thai border police found 42 migrants, 18 Rohingya and 24 Bangladeshis, on Koh Kam, an uninhabited island off Krabi, on 19 December, and 80 more, 57 from Bangladesh and 23 from Myanmar, on the same island on 20 December, AFP reported. On 18 December police found an abandoned makeshift camp with a barbed-wire perimeter on another island, Koh Tao Than, where scores of people were allegedly held for ransom; no suspected traffickers or captives were found there, and no charges have been filed. Two Bangladeshi men who escaped told officials they had been lured by promises of jobs in Malaysia and held with more than 170 people, including women and children. Police have opened a human trafficking investigation. An IOM survey found that 44 per cent of Rohingya refugees and a third of Bangladeshi migrants in Malaysia had relied on smugglers or informal brokers.",
+      why: "Smuggling routes that turn into ransom camps cross the borders and seas of several countries, so stopping them depends on how governments share information and protect the people found; this bears on trafficking, displacement and cooperation through ASEAN.",
+      angles: [
+        "Trace the route the two Bangladeshi men described, from a job offer to an island camp, using only what AFP and IOM report.",
+        "Who is responsible for the people found on Koh Kam: screening, shelter and return, and how countries along the route cooperate.",
+        "What has worked in one region, in Southeast Asia or in East Africa, to identify and protect victims of trafficking found at sea or at borders, and could it work in the other?"
+      ],
+      titles: [
+        "Islands of Ransom",
+        "A Job in Malaysia, a Camp on Koh Tao Than",
+        "The Route Ends on Koh Kam"
+      ],
+      outline: [
+        "What police found on two islands",
+        "How the route works",
+        "Who protects the people found",
+        "What has worked elsewhere",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Arab News (AFP), Thai border police", date: "2026-12-20", url: "https://www.arabnews.com/world/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island-3017156" }
+      ]
+    },
     {
       id: "five-doctors-kakuma",
       date: "2026-12-18",
@@ -302,67 +367,6 @@ window.CPM_IDEAS = {
       sources: [
         { name: "UNICEF (WFP, FAO, UNICEF joint release)", date: "2026-12-10", url: "https://www.unicef.org/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child" },
         { name: "UN News (WFP, FAO, UNICEF)", date: "2026-12-10", url: "https://news.un.org/en/story/2026/12/1168980" }
-      ]
-    },
-    {
-      id: "truce-for-ebola",
-      date: "2026-12-09",
-      for: ["ohn"],
-      focus: "peace",
-      photo: "goma-kivu",
-      dispatch: "ebola",
-      title: "Six months of quiet: WHO's call for truces to stop Ebola",
-      story: "On 9 December WHO's Director-General, Tedros Adhanom Ghebreyesus, asked the UN Security Council to call for, and work for, truces of at least six months between all parties in all provinces of DR Congo affected by Ebola, so that health and humanitarian workers have safe and sustained access; he said 90 days was \"nowhere near enough\". He said more than 12,700 cases have been confirmed, with more than 6,300 deaths, that WHO has verified 119 attacks on health care since May, and that transmission has stopped in the four affected provinces without violence but continues in the four where violence continues. Two men carrying supplies to an Ebola treatment centre in Biakato were killed in an armed attack at the weekend before.",
-      why: "A truce to fight a disease is a question of conflict resolution and of how the UN, governments and armed groups deal with one another, with health workers' safety at stake.",
-      angles: [
-        "Set out what the Director-General asked of the Security Council, and what a truce between all parties in all provinces would need in practice.",
-        "Compare the four provinces where transmission has stopped with the four where it continues, using only WHO's figures.",
-        "What has worked to secure health or humanitarian truces in conflicts in Southeast Asia or the Nile Basin, and could it work in eastern DR Congo?"
-      ],
-      titles: [
-        "Six Months of Quiet",
-        "The Best Medicine Is Peace: Ebola and the Case for a Truce",
-        "Four Provinces Without Fighting, Four Without an End"
-      ],
-      outline: [
-        "What WHO asked the Security Council",
-        "Where the outbreak has stopped, and where it has not",
-        "How health truces have worked before",
-        "What should be done"
-      ],
-      sources: [
-        { name: "WHO Director-General (UN Security Council briefing)", date: "2026-12-09", url: "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026" },
-        { name: "Al Jazeera (AP, WHO)", date: "2026-12-10", url: "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak" }
-      ]
-    },
-    {
-      id: "half-funded-myanmar",
-      date: "2026-12-09",
-      for: ["aaron"],
-      focus: "health",
-      photo: "mae-la",
-      dispatch: "myanmar-appeal-2027",
-      title: "Half-funded and growing: Myanmar's 2027 humanitarian appeal",
-      story: "The UN and partners launched a $2 billion appeal on 9 December to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027, UN News reported. The plan gives priority to food, health, nutrition, shelter, safe water and education. The UN Humanitarian Coordinator for Myanmar, Gwyn Lewis, said an estimated 14.8 million people will need assistance and protection next year, including 7.5 million facing \"extreme or catastrophic levels of need\", and that this year's response was \"only 52 per cent funded as of 30 November\". More than 4 million people are internally displaced in Myanmar.",
-      why: "How donors, the UN and neighbouring governments share the cost of a long crisis is a question of partnership and policy implementation, and it bears on hosting along Thailand's border.",
-      angles: [
-        "Read the appeal as a set of choices: what it puts first, and what a 52 per cent funded year meant for people in need.",
-        "Who pays for humanitarian plans in Southeast Asia, and how has that changed as aid budgets shrink?",
-        "What has worked to keep underfunded appeals going in the Great Lakes or the Nile Basin, such as pooled funds or regional partners, and could it work for Myanmar?"
-      ],
-      titles: [
-        "Fifty-Two Per Cent: Myanmar's Aid Gap",
-        "Two Billion Dollars for 11 Million People",
-        "When Half an Appeal Is Paid"
-      ],
-      outline: [
-        "What the 2027 appeal asks for",
-        "What a half-funded year meant",
-        "Who pays, and who could",
-        "What should be done"
-      ],
-      sources: [
-        { name: "UN News (UN Humanitarian Coordinator for Myanmar)", date: "2026-12-09", url: "https://news.un.org/en/story/2026/12/1168971" }
       ]
     },
     {

@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-12-21",
+  updated: "2026-12-22",
   items: [
     {
       id: "exchange-of-notes",
@@ -127,7 +127,7 @@ window.CPM_OPPORTUNITIES = {
         th: "นักวิจัยและผู้ปฏิบัติงานด้านภูมิภาคแม่น้ำโขง อาเซียน หรือความสัมพันธ์สหภาพยุโรป–แม่โขง ผู้เข้าร่วมออกค่าเดินทางและที่พักเอง",
         sw: "Watafiti na wataalamu wanaoshughulikia kanda ya Mekong, ASEAN au uhusiano wa EU na Mekong. Washiriki hulipia usafiri na malazi yao wenyewe."
       },
-      checked: "2026-12-17"
+      checked: "2026-12-22"
     },
     {
       id: "codesria-university-2027",
@@ -263,7 +263,7 @@ window.CPM_OPPORTUNITIES = {
         th: "ผู้มีสัญชาติแอฟริกันที่จบปริญญาเอกในสาขาที่เกี่ยวข้อง อายุไม่เกิน 35 ปี ณ วันที่สมัคร (อาจได้รับการยกเว้นเรื่องอายุ ดูประกาศรับสมัคร)",
         sw: "Raia wa nchi za Afrika wenye shahada ya uzamivu katika fani husika, wenye umri wa miaka 35 au chini wakati wa kuomba (msamaha wa umri unawezekana; angalia tangazo)."
       },
-      checked: "2026-12-21"
+      checked: "2026-12-22"
     },
     {
       id: "hfg-african-fellows-2027",
@@ -400,6 +400,34 @@ window.CPM_OPPORTUNITIES = {
         sw: "Wanasayansi na wataalamu walio mwanzoni mwa taaluma, waliozaliwa au wanaoishi Afrika, wenye umri wa miaka 35 au chini, wenye shahada ya uzamili katika fani husika (iliyotolewa kufikia Julai 2027), uzoefu wa angalau miaka mitatu wa utafiti, ubunifu au viwanda, na wanaozungumza Kiingereza au Kifaransa kwa ufasaha."
       },
       checked: "2026-12-18"
+    },
+    {
+      id: "gerda-henkel-forced-migration-2027",
+      type: "fellowship",
+      org: "Gerda Henkel Foundation",
+      region: "global",
+      focus: "health",
+      deadline: "2027-04-29",
+      link: "https://www.gerda-henkel-stiftung.de/en/forced_migration",
+      title: {
+        en: "Gerda Henkel Foundation research scholarships on forced migration, 2027 call",
+        fr: "Bourses de recherche de la Fondation Gerda Henkel sur les migrations forcées, appel 2027",
+        th: "ทุนวิจัยด้านการย้ายถิ่นโดยถูกบังคับของมูลนิธิเกอร์ดา เฮงเคิล ประกาศรับสมัครปี 2027",
+        sw: "Ufadhili wa utafiti wa Wakfu wa Gerda Henkel kuhusu uhamaji wa kulazimishwa, tangazo la 2027"
+      },
+      summary: {
+        en: "Full-time individual research scholarships under the foundation's special programme on forced migration, for one to 24 months: 2,760 euros a month, with family grants and travel and material aid as required. From the 2027 call only postdoctoral scholarships are awarded; funding can start in December 2027 at the earliest.",
+        fr: "Bourses de recherche individuelles à temps plein du programme spécial de la fondation sur les migrations forcées, d'un à 24 mois : 2 760 euros par mois, avec allocations familiales et aides au voyage et au matériel selon les besoins. À partir de l'appel 2027, seules des bourses postdoctorales sont accordées ; le financement peut commencer au plus tôt en décembre 2027.",
+        th: "ทุนวิจัยรายบุคคลแบบเต็มเวลาภายใต้โครงการพิเศษด้านการย้ายถิ่นโดยถูกบังคับของมูลนิธิ ระยะหนึ่งถึง 24 เดือน เดือนละ 2,760 ยูโร พร้อมเงินช่วยเหลือครอบครัว ค่าเดินทาง และค่าวัสดุตามความจำเป็น ตั้งแต่ประกาศปี 2027 จะให้เฉพาะทุนหลังปริญญาเอก และเริ่มรับทุนได้เร็วที่สุดในเดือนธันวาคม 2027",
+        sw: "Ufadhili wa utafiti wa mtu binafsi wa muda wote chini ya programu maalum ya wakfu kuhusu uhamaji wa kulazimishwa, kwa mwezi mmoja hadi 24: euro 2,760 kwa mwezi, pamoja na ruzuku ya familia na msaada wa usafiri na vifaa inapohitajika. Kuanzia tangazo la 2027 ni ufadhili wa baada ya uzamivu pekee unaotolewa; ufadhili unaweza kuanza mapema zaidi Desemba 2027."
+      },
+      who: {
+        en: "Postdoctoral researchers in the humanities, social sciences, cultural studies, law or economics who completed their doctorate no more than eight years before applying, of any nationality or location; no institutional affiliation is needed. Applications in English, online.",
+        fr: "Chercheurs postdoctoraux en sciences humaines, sciences sociales, études culturelles, droit ou économie ayant obtenu leur doctorat au plus huit ans avant la candidature, de toute nationalité et de tout lieu ; aucune affiliation institutionnelle n'est requise. Candidatures en anglais, en ligne.",
+        th: "นักวิจัยหลังปริญญาเอกในสาขามนุษยศาสตร์ สังคมศาสตร์ วัฒนธรรมศึกษา นิติศาสตร์ หรือเศรษฐศาสตร์ ที่จบปริญญาเอกมาไม่เกินแปดปีก่อนวันสมัคร ไม่จำกัดสัญชาติหรือที่อยู่ และไม่จำเป็นต้องสังกัดสถาบัน สมัครออนไลน์เป็นภาษาอังกฤษ",
+        sw: "Watafiti wa baada ya uzamivu katika fani za binadamu, sayansi ya jamii, mafunzo ya utamaduni, sheria au uchumi waliomaliza shahada ya uzamivu si zaidi ya miaka minane kabla ya kuomba, wa uraia au mahali popote; hakuna haja ya kuwa na taasisi. Maombi kwa Kiingereza, mtandaoni."
+      },
+      checked: "2026-12-22"
     }
   ]
 };

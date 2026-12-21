@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-21",
+  updated: "2026-12-22",
   items: {
     "kivu-humanitarian-pause": {
       dept: "gov", focus: "peace", contested: true,
@@ -130,7 +130,7 @@ window.CPM_DESK_QUESTIONS = {
     "south-sudan-hunger": {
       dept: "gov", focus: "health", contested: false,
       questions: [
-        "IPC projections say 8.7 million people in South Sudan will face crisis-level hunger or worse in the April–July 2027 lean season. Which counties are classified in Emergency or at risk of famine, and what drives hunger in each, according to the IPC and the agencies?",
+        "FAO, UNICEF and WFP say famine is projected in Nyirol, Uror and Akobo West until the end of March 2027, and Akobo East is at risk of famine. What does the IPC analysis say drives hunger in these counties, and what has kept aid from reaching them?",
         "This year's UN appeal for South Sudan was 41 per cent funded, and UNICEF says funding shortfalls have forced some nutrition sites to close or merge. How is treatment for severe acute malnutrition funded and delivered in South Sudan, and what happens to children when sites close?",
         "What has worked in one region, in the Great Lakes, the Nile Basin or Southeast Asia, to act on early warnings of hunger before a lean season, and could it work in South Sudan?"
       ]
@@ -141,6 +141,14 @@ window.CPM_DESK_QUESTIONS = {
         "AFP reports that five doctors at Ammusait Hospital in Kakuma handle up to 800 consultations a day after staff cuts. What do UNHCR, the IRC and Kenya's health authorities report about health staffing and services in Kakuma since aid was cut?",
         "Admissions to the hospital's stabilisation ward reached 146 in November, a record since January 2025. What do nutrition surveys and UN reports say about malnutrition among children in Kakuma, and how is treatment organised?",
         "What has worked in one region, in Thailand's border camps or in Uganda's settlements, to keep health care running in a long-term refugee camp as aid falls, and could it work in Kakuma?"
+      ]
+    },
+    "thai-island-migrants": {
+      dept: "gov", focus: "peace", contested: false,
+      questions: [
+        "Thai police found more than 120 migrants from Myanmar and Bangladesh on Koh Kam and an abandoned camp on Koh Tao Than where people were allegedly held for ransom. What have Thai authorities, IOM and UNHCR said about how the people found will be screened, and who may be treated as victims of trafficking?",
+        "Two Bangladeshi men said they were lured by promises of jobs in Malaysia. What do IOM and UNODC reports say about the routes and brokers used by Rohingya refugees and Bangladeshi migrants to reach Malaysia, and how Thailand and Malaysia work together against smuggling?",
+        "What has worked in one region, in Southeast Asia or in East Africa, to identify and protect victims of trafficking found at sea or at borders, and could it work in the other?"
       ]
     }
   }
