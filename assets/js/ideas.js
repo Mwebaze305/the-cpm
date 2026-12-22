@@ -18,7 +18,7 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-22",
+  updated: "2026-12-23",
   items: [
     {
       id: "famine-in-jonglei",
@@ -56,13 +56,13 @@ window.CPM_IDEAS = {
     },
     {
       id: "islands-of-ransom",
-      date: "2026-12-20",
+      date: "2026-12-21",
       for: ["aaron", "ohn"],
       focus: "peace",
       photo: "bangkok-river",
       dispatch: "thai-island-migrants",
-      title: "Islands of ransom: migrants found off Thailand's Andaman coast",
-      story: "Thai border police found 42 migrants, 18 Rohingya and 24 Bangladeshis, on Koh Kam, an uninhabited island off Krabi, on 19 December, and 80 more, 57 from Bangladesh and 23 from Myanmar, on the same island on 20 December, AFP reported. On 18 December police found an abandoned makeshift camp with a barbed-wire perimeter on another island, Koh Tao Than, where scores of people were allegedly held for ransom; no suspected traffickers or captives were found there, and no charges have been filed. Two Bangladeshi men who escaped told officials they had been lured by promises of jobs in Malaysia and held with more than 170 people, including women and children. Police have opened a human trafficking investigation. An IOM survey found that 44 per cent of Rohingya refugees and a third of Bangladeshi migrants in Malaysia had relied on smugglers or informal brokers.",
+      title: "Islands of ransom: 240 migrants rescued off Thailand's Andaman coast",
+      story: "Thai authorities said on 21 December that they had rescued 240 people from islands off Krabi after two Bangladeshi men swam ashore and said they had been held for some 75 days on Koh Tao Than, Reuters reported; warrants were issued for three Thai nationals, and a police document says those who could not pay faced a ransom of 300,000 Bangladesh taka (about $2,400) each. Earlier, Thai border police found 42 migrants, 18 Rohingya and 24 Bangladeshis, on Koh Kam, an uninhabited island off Krabi, on 19 December, and 80 more, 57 from Bangladesh and 23 from Myanmar, on the same island on 20 December, AFP reported. On 18 December police found an abandoned makeshift camp with a barbed-wire perimeter on another island, Koh Tao Than, where scores of people were allegedly held for ransom; no suspected traffickers or captives were found there. Two Bangladeshi men who escaped told officials they had been lured by promises of jobs in Malaysia and held with more than 170 people, including women and children. Police have opened a human trafficking investigation. An IOM survey found that 44 per cent of Rohingya refugees and a third of Bangladeshi migrants in Malaysia had relied on smugglers or informal brokers.",
       why: "Smuggling routes that turn into ransom camps cross the borders and seas of several countries, so stopping them depends on how governments share information and protect the people found; this bears on trafficking, displacement and cooperation through ASEAN.",
       angles: [
         "Trace the route the two Bangladeshi men described, from a job offer to an island camp, using only what AFP and IOM report.",
@@ -82,6 +82,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "DVB (Reuters), Krabi police", date: "2026-12-21", url: "https://english.dvb.no/thailand-rescues-240-migrants-from-island-camps-probes-human-trafficking-ring/" },
         { name: "Arab News (AFP), Thai border police", date: "2026-12-20", url: "https://www.arabnews.com/world/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island-3017156" }
       ]
     },
@@ -241,38 +242,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "eighty-signatures-one-river",
-      date: "2026-12-11",
-      for: ["aaron"],
-      focus: "rivers",
-      photo: "gerd-space",
-      dispatch: "un-water-conference",
-      title: "Eighty signatures, two rivers: shared water at the Abu Dhabi conference",
-      story: "Eighty heads of state and government had endorsed the Abu Dhabi Declaration on Water for Shared Prosperity by 11 December, after the 2026 UN Water Conference in Abu Dhabi on 8–10 December, the UAE's foreign ministry said. The declaration is voluntary and non-binding, and one of its four objectives is international water cooperation. The Earth Negotiations Bulletin reported that several leaders stressed greater cooperation across borders, and that Cambodia spoke of the role of the Mekong and the Tonle Sap. Egypt's water minister, Hani Sewilam, told the conference that Ethiopia's unilateral operation of its Nile dam exposes Egypt and Sudan to drought and flood risks, and renewed Egypt's call for a legally binding agreement, Ahram Online reported; Ahram Online reported no Ethiopian response.",
-      why: "Global water meetings set the language that governments then use with their neighbours; how that language applies to the Nile and the Mekong is a question of intergovernmental relations and policy implementation in two of our regions.",
-      angles: [
-        "Read the declaration's text on international water cooperation against what the Nile and Mekong states actually do: where does a voluntary text help, and where does it stop?",
-        "Lay out, from official statements only, what Egypt, Ethiopia and Sudan each ask of the others on the dam, and where their asks overlap.",
-        "What has worked on the Mekong, such as the Mekong River Commission's notification and data-sharing procedures, that could help Nile Basin states, and what could the Mekong learn from the Nile Basin?"
-      ],
-      titles: [
-        "Eighty Signatures, Two Rivers",
-        "A Voluntary Text for a Binding Problem",
-        "From Abu Dhabi to the Blue Nile: What a Water Declaration Can and Cannot Do"
-      ],
-      outline: [
-        "What was agreed in Abu Dhabi",
-        "What Egypt said, and what is on record from Ethiopia and Sudan",
-        "What the Mekong's experience shows",
-        "What should be done"
-      ],
-      sources: [
-        { name: "UAE Ministry of Foreign Affairs", date: "2026-12-11", url: "https://www.mofa.gov.ae/en/MediaHub/News/2026/12/11/uae-water-declaration" },
-        { name: "Ahram Online (Egypt's water minister)", date: "2026-12-09", url: "https://english.ahram.org.eg/News/585465.aspx" },
-        { name: "Earth Negotiations Bulletin (IISD)", date: "2026-12-08", url: "https://enb.iisd.org/2026-un-water-conference-daily-report-8dec2026" }
-      ]
-    },
-    {
       id: "closed-gates-open-talks",
       date: "2026-12-14",
       for: ["aaron"],
@@ -408,7 +377,7 @@ window.CPM_IDEAS = {
       photo: "mombasa-port",
       dispatch: "ebola",
       title: "Counting to forty-two: how Kenya and Nigeria closed their imported Ebola cases",
-      story: "On 7 December Nigeria declared its Ebola outbreak over, 42 days after its only confirmed patient, a woman who had travelled from Uganda via Addis Ababa, was evacuated to Switzerland on 26 October; she developed symptoms on 7 October, NCDC was notified of the suspected case on 19 October, and all 62 contacts completed monitoring without testing positive, Premium Times reported. Kenya recorded nine cases linked to an imported case, including two deaths; on 11 November WHO said it had discharged its last patient and begun a 42-day countdown to being declared Ebola-free. ECDC said that the outbreak in Uganda has ended, and that as of 2 December DR Congo had reported 12,484 confirmed cases, including 6,162 deaths, in eight provinces.",
+      story: "On 7 December Nigeria declared its Ebola outbreak over, 42 days after its only confirmed patient, a woman who had travelled from Uganda via Addis Ababa, was evacuated to Switzerland on 26 October; she developed symptoms on 7 October, NCDC was notified of the suspected case on 19 October, and all 62 contacts completed monitoring without testing positive, Premium Times reported. Kenya recorded nine cases linked to an imported case, including two deaths; on 11 November WHO said it had discharged its last patient and begun a 42-day countdown to being declared Ebola-free, and on 18 December WHO said Kenya would be declared Ebola-free on 23 December if no new case was recorded. ECDC said that the outbreak in Uganda has ended, and that as of 2 December DR Congo had reported 12,484 confirmed cases, including 6,162 deaths, in eight provinces.",
       why: "Imported cases test the surveillance and contact tracing behind a country's points of entry: WHO says recent imported cases in Kenya and Nigeria show the continuing risk of spread beyond national borders, which is border health in practice.",
       angles: [
         "What tracing 62 contacts involved in Nigeria, and what the gap between the patient's first symptoms on 7 October and NCDC being notified on 19 October says about early detection.",
@@ -428,6 +397,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "WHO Disease Outbreak News", date: "2026-12-18", url: "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636" },
         { name: "Premium Times (Nigeria's health minister, NCDC)", date: "2026-12-07", url: "https://www.premiumtimesng.com/health/health-news/930674-nigeria-declares-end-of-ebola-outbreak.html" },
         { name: "ECDC", date: "2026-12-04", url: "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026" },
         { name: "WHO Director-General", date: "2026-11-11", url: "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo---11-november-2026" }
