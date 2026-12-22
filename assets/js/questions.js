@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-22",
+  updated: "2026-12-23",
   items: {
     "kivu-humanitarian-pause": {
       dept: "gov", focus: "peace", contested: true,
@@ -55,28 +55,12 @@ window.CPM_DESK_QUESTIONS = {
         "What has worked to keep trade and movement going for border communities while two neighbouring governments settle a boundary dispute, in the EAC or along Nile Basin borders, and could it work on the Thai–Cambodian border?"
       ]
     },
-    "myanmar-appeal-2027": {
-      dept: "gov", focus: "health", contested: true,
-      questions: [
-        "The UN and partners appealed for $2 billion to help 11.1 million people in Myanmar in 2027, and say the 2026 response was 52 per cent funded by 30 November. Which services in the plan have been cut or delayed when funding fell short, according to UN reports?",
-        "More than 4 million people are internally displaced in Myanmar. How do UN agencies and local organisations reach displaced people near the Thai border, and what role does Thailand play in that?",
-        "What has worked to keep basic services going for displaced people when appeals are badly underfunded, in the Great Lakes or the Nile Basin, and could it work for Myanmar?"
-      ]
-    },
     "malaria-report-2026": {
       dept: "health", focus: "health", contested: false,
       questions: [
         "WHO says partial resistance to artemisinin is confirmed or suspected in 10 African countries, up from eight. Which countries are they, and how do Rwanda, Uganda and their neighbours test for resistance and share results across borders?",
         "WHO says malaria funding reached $3.55 billion in 2025, 38 per cent of what is needed. How has funding changed in the countries of the Great Lakes and the Nile Basin, and which services have been affected?",
         "What has worked in the Greater Mekong to contain artemisinin-resistant malaria among mobile and border populations, and could it work in the Great Lakes?"
-      ]
-    },
-    "un-water-conference": {
-      dept: "gov", focus: "rivers", contested: true,
-      questions: [
-        "Eighty heads of state and government endorsed the voluntary Abu Dhabi Declaration on Water for Shared Prosperity, one of whose four objectives is international water cooperation. What does the text say about rivers shared between countries, and which Nile Basin and Mekong states are on the published list of endorsements?",
-        "Egypt told the conference that Ethiopia's unilateral operation of its Nile dam exposes Egypt and Sudan to drought and flood risks, and called for a legally binding agreement. What have Egypt, Ethiopia and Sudan each said in official statements about sharing data on the dam's operation, and what has the Nile Basin Initiative done on it?",
-        "What has worked on the Mekong, for example the Mekong River Commission's procedures for notifying and sharing data on projects, that could help Nile Basin states manage a shared river, and what could the Mekong learn from the Nile Basin?"
       ]
     },
     "sudan-sanctions-ethiopia-border": {
@@ -146,7 +130,7 @@ window.CPM_DESK_QUESTIONS = {
     "thai-island-migrants": {
       dept: "gov", focus: "peace", contested: false,
       questions: [
-        "Thai police found more than 120 migrants from Myanmar and Bangladesh on Koh Kam and an abandoned camp on Koh Tao Than where people were allegedly held for ransom. What have Thai authorities, IOM and UNHCR said about how the people found will be screened, and who may be treated as victims of trafficking?",
+        "Thai authorities say they rescued 240 migrants from Bangladesh and Myanmar from islands off Krabi, where people were allegedly held for ransom, and are processing them at a police NRM centre. What have Thai authorities, IOM and UNHCR said about how the people found will be screened, and who may be treated as victims of trafficking?",
         "Two Bangladeshi men said they were lured by promises of jobs in Malaysia. What do IOM and UNODC reports say about the routes and brokers used by Rohingya refugees and Bangladeshi migrants to reach Malaysia, and how Thailand and Malaysia work together against smuggling?",
         "What has worked in one region, in Southeast Asia or in East Africa, to identify and protect victims of trafficking found at sea or at borders, and could it work in the other?"
       ]
