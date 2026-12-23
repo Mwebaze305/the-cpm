@@ -18,8 +18,39 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   items: [
+    {
+      id: "six-leaders-one-river",
+      date: "2026-12-23",
+      for: ["aaron"],
+      focus: "rivers",
+      photo: "golden-triangle",
+      dispatch: "lmc-leaders-guilin",
+      title: "Six leaders, one river: the Lancang–Mekong summit in Guilin",
+      story: "China's Premier, Li Qiang, and Thailand's prime minister, Anutin Charnvirakul, will co-chair the fifth Lancang–Mekong Cooperation Leaders' Meeting in Guilin, in China's Guangxi region, from 27 to 29 December, China's foreign ministry said on 23 December; the leaders of Cambodia, Laos, Myanmar and Viet Nam will attend at China's invitation. The meeting will take stock of progress and discuss cooperation in political security, economic and trade connectivity, innovation-driven development, environmental protection and people-to-people exchanges.",
+      why: "The LMC is one of the forums through which the governments that share the Mekong deal with one another, which bears on intergovernmental relations, partnerships and shared rivers.",
+      angles: [
+        "What the meeting's final documents commit the six governments to on the river, and how those commitments will be followed up.",
+        "How the LMC's work on the river sits beside that of the Mekong River Commission, and whether pollution that crosses borders, such as in the Kok and Sai rivers covered in another dispatch, comes up.",
+        "What has worked in the Nile Basin, for example through the Nile Basin Initiative, to keep upstream and downstream governments talking, and could it work on the Mekong?"
+      ],
+      titles: [
+        "Six Leaders, One River: What Guilin Means for the Mekong",
+        "A Golden Decade for Whom? Reading the Lancang–Mekong Summit from Downstream",
+        "From Guilin to the Golden Triangle: Following a Summit Down the Mekong"
+      ],
+      outline: [
+        "What the summit is and who attends",
+        "What the governments agreed",
+        "How it fits with the Mekong River Commission",
+        "What should be done"
+      ],
+      sources: [
+        { name: "China's Ministry of Foreign Affairs (spokesperson Guo Jiakun)", date: "2026-12-23", url: "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261223_12085118.html" },
+        { name: "VietnamPlus (Viet Nam's foreign ministry)", date: "2026-12-23", url: "https://en.vietnamplus.vn/pm-le-minh-hung-to-attend-5th-mekonglancang-cooperation-leaders-meeting-in-china-post357765.vnp" }
+      ]
+    },
     {
       id: "famine-in-jonglei",
       date: "2026-12-21",
@@ -242,37 +273,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "closed-gates-open-talks",
-      date: "2026-12-14",
-      for: ["aaron"],
-      focus: "peace",
-      photo: "bangkok-river",
-      dispatch: "thai-cambodia-checkpoints",
-      title: "Closed gates, open talks: Thailand and Cambodia's land border",
-      story: "Thailand's prime minister, Anutin Charnvirakul, said on 12 December that border checkpoints with Cambodia \"will not reopen, not yet\", and that reopening must wait for progress on boundary demarcation and maritime benefit-sharing, Khaosod English reported. He cited progress after meeting Cambodia's prime minister, Hun Manet, in Hanoi; land demarcation under a 2000 memorandum of understanding is about 60 to 70 per cent complete, and neither country has an ambassador in the other's capital. On 14 December a Thai military adviser said 822 PMN-2 anti-personnel mines had been found along the border in 2025 and 2026 and urged Cambodia to resume mine clearance; Cambodia's Senior Minister Ly Thuch said demining must respect sovereignty, and Cambodia has called for joint investigations, The Nation reported.",
-      why: "How two ASEAN members settle a boundary dispute between themselves, and what that means for people who live and trade along the border, is intergovernmental relations in practice.",
-      angles: [
-        "Set out what each government has said about the talks and the conditions for reopening, using official statements on both sides.",
-        "Who loses most while the land border is closed: small traders, workers who cross daily, or border towns? Look for figures from official or established sources.",
-        "What has worked in the EAC or along Nile Basin borders to keep trade and movement going for border communities while governments settle a dispute, and could it work here?"
-      ],
-      titles: [
-        "Closed Gates, Open Talks",
-        "Sixty Per Cent of a Border",
-        "Waiting at a Shut Checkpoint"
-      ],
-      outline: [
-        "What the two governments have said",
-        "The talks and what they cover",
-        "Life on a closed border",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Khaosod English", date: "2026-12-12", url: "https://www.khaosodenglish.com/politics/2026/12/12/anutin-rules-out-border-reopening-as-thailand-and-cambodia-pursue-bilateral-talks/" },
-        { name: "The Nation (Thai military, Cambodian officials)", date: "2026-12-14", url: "https://www.nationthailand.com/news/general/40074605" }
-      ]
-    },
-    {
       id: "claims-across-the-border",
       date: "2026-12-17",
       for: ["ohn"],
@@ -371,36 +371,36 @@ window.CPM_IDEAS = {
     },
     {
       id: "forty-two-days",
-      date: "2026-12-07",
+      date: "2026-12-23",
       for: ["dominick"],
       focus: "health",
       photo: "mombasa-port",
-      dispatch: "ebola",
-      title: "Counting to forty-two: how Kenya and Nigeria closed their imported Ebola cases",
-      story: "On 7 December Nigeria declared its Ebola outbreak over, 42 days after its only confirmed patient, a woman who had travelled from Uganda via Addis Ababa, was evacuated to Switzerland on 26 October; she developed symptoms on 7 October, NCDC was notified of the suspected case on 19 October, and all 62 contacts completed monitoring without testing positive, Premium Times reported. Kenya recorded nine cases linked to an imported case, including two deaths; on 11 November WHO said it had discharged its last patient and begun a 42-day countdown to being declared Ebola-free, and on 18 December WHO said Kenya would be declared Ebola-free on 23 December if no new case was recorded. ECDC said that the outbreak in Uganda has ended, and that as of 2 December DR Congo had reported 12,484 confirmed cases, including 6,162 deaths, in eight provinces.",
-      why: "Imported cases test the surveillance and contact tracing behind a country's points of entry: WHO says recent imported cases in Kenya and Nigeria show the continuing risk of spread beyond national borders, which is border health in practice.",
+      dispatch: "kenya-ebola-free",
+      title: "Counting to forty-two: how Kenya and Nigeria ended their imported Ebola outbreaks",
+      story: "Kenya's Ministry of Health declared the country's Ebola outbreak over on 23 December, after 42 consecutive days without a new confirmed case. Kenya recorded nine confirmed cases, two deaths and seven recoveries, all linked to one chain of transmission, and traced all 135 identified contacts, with no evidence of community transmission; its first case, confirmed on 6 October, was a Kenyan who had returned from DR Congo via Uganda, Al Jazeera reported. Kenya will keep enhanced surveillance for 90 more days at points of entry, health facilities and communities. On 7 December Nigeria declared its outbreak over, 42 days after its only confirmed patient, a woman who had travelled from Uganda via Addis Ababa, was evacuated to Switzerland on 26 October; she developed symptoms on 7 October, NCDC was notified of the suspected case on 19 October, and all 62 contacts completed monitoring without testing positive, Premium Times reported. ECDC said that the outbreak in Uganda has ended.",
+      why: "Imported cases test the surveillance and contact tracing behind a country's points of entry: both of these outbreaks began with one traveller, and Kenya's 90 days of extra checks at its points of entry are border health in practice.",
       angles: [
-        "What tracing 62 contacts involved in Nigeria, and what the gap between the patient's first symptoms on 7 October and NCDC being notified on 19 October says about early detection.",
-        "How Kenya and Nigeria each ran their 42-day countdowns, and what a country must show before it declares an outbreak over.",
+        "How Kenya traced all 135 contacts and Nigeria all 62, and what each country had to show before it declared its outbreak over.",
+        "What the gap between the Nigerian patient's first symptoms on 7 October and NCDC being notified on 19 October says about early detection, and what Kenya's 90 days of extra surveillance at points of entry involve.",
         "What has worked to catch imported cases early at border crossings in the Greater Mekong, for example at Thai crossings such as Mae Sai or Mae Sot, that could help countries receiving travellers from the Great Lakes?"
       ],
       titles: [
-        "Forty-Two Days in Abuja: Ending an Imported Ebola Outbreak",
+        "Forty-Two Days and 135 Contacts: How Kenya Closed Its Ebola Outbreak",
         "Twelve Days Before the Call: What Nigeria's Ebola Case Teaches About Early Warning",
-        "One Traveller, Sixty-Two Contacts"
+        "One Traveller, One Chain: Ebola at East Africa's Points of Entry"
       ],
       outline: [
-        "What happened in Nigeria and Kenya",
+        "What happened in Kenya and Nigeria",
         "How contacts were traced and the countdown ran",
         "Where detection was slow",
         "What has worked elsewhere",
         "What should be done"
       ],
       sources: [
-        { name: "WHO Disease Outbreak News", date: "2026-12-18", url: "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636" },
+        { name: "Kenya Ministry of Health", date: "2026-12-23", url: "https://health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak" },
+        { name: "Al Jazeera (Kenya Ministry of Health, WHO)", date: "2026-12-23", url: "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry" },
         { name: "Premium Times (Nigeria's health minister, NCDC)", date: "2026-12-07", url: "https://www.premiumtimesng.com/health/health-news/930674-nigeria-declares-end-of-ebola-outbreak.html" },
-        { name: "ECDC", date: "2026-12-04", url: "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026" },
-        { name: "WHO Director-General", date: "2026-11-11", url: "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo---11-november-2026" }
+        { name: "ECDC", date: "2026-12-04", url: "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026" }
       ]
     },
     {
@@ -661,36 +661,6 @@ window.CPM_IDEAS = {
       sources: [
         { name: "Bloomberg (via Free Malaysia Today)", date: "2026-11-22", url: "https://www.freemalaysiatoday.com/category/business/2026/11/22/thailand-plans-to-ban-exports-of-chemicals-as-it-tackles-pollution" },
         { name: "Al Jazeera (AFP)", date: "2026-11-18", url: "https://www.aljazeera.com/news/2026/11/18/arsenic-pollution-linked-to-myanmar-mining-prompts-water-alert-in-thailand" }
-      ]
-    },
-    {
-      id: "two-basins-three-countries",
-      date: "2026-12-16",
-      for: ["badri"],
-      focus: "rivers",
-      photo: "lake-victoria",
-      dispatch: "mara-sio-basins",
-      title: "Two basins, three countries: a new programme for the Mara and Sio-Malaba-Malakisi rivers",
-      story: "Kenya, Tanzania and Uganda launched CREATES, a five-year programme on climate and water security, IUCN said in Kisumu on 16 December. It covers the Mara basin, shared by Kenya and Tanzania, and the Sio-Malaba-Malakisi basin, shared by Kenya and Uganda, from 2026 to 2030. Denmark is funding it with 300 million Danish kroner, about $43 million. IUCN and the UNEP-DHI Centre carry it out with the three countries, the Lake Victoria Basin Commission coordinates, and the Nile Basin Initiative supports.",
-      why: "Managing a river that crosses a border depends on public administration: who decides, who pays and who answers for results when several governments and regional bodies share the work.",
-      angles: [
-        "Map who does what: the three governments, the Lake Victoria Basin Commission, the Nile Basin Initiative, IUCN and the UNEP-DHI Centre.",
-        "Ask how a programme funded from outside for five years can leave behind institutions that the countries keep running.",
-        "What has worked in the Mekong countries to manage shared water through a regional commission, and could it work around Lake Victoria?"
-      ],
-      titles: [
-        "Two Rivers, Three Governments, Five Years",
-        "Who Answers for the Mara?",
-        "After 2030: Keeping a Shared River Programme Alive"
-      ],
-      outline: [
-        "Two basins and who shares them",
-        "Who decides, who pays, who carries it out",
-        "What the Mekong's experience offers",
-        "What should be done"
-      ],
-      sources: [
-        { name: "IUCN", date: "2026-12-16", url: "https://iucn.org/news/202612/kenya-tanzania-and-uganda-launch-usd-43-million-climate-and-water-security-programme" }
       ]
     },
     {
