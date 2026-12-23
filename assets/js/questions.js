@@ -13,8 +13,24 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   items: {
+    "kenya-ebola-free": {
+      dept: "health", focus: "health",
+      questions: [
+        "Kenya traced all 135 identified contacts of its nine cases, all linked to one chain of transmission. How did its contact tracing work, and what do the Ministry of Health's reports say about how the first case, a traveller who came from DR Congo through Uganda, was found?",
+        "Kenya will keep enhanced surveillance for 90 more days at points of entry, health facilities and communities. What does that surveillance involve at its land crossings with Uganda, and who pays for it?",
+        "What has worked at Thailand's land borders in screening travellers for infectious disease that could strengthen screening at East African crossings while DR Congo's outbreak continues?"
+      ]
+    },
+    "lmc-leaders-guilin": {
+      dept: "gov", focus: "rivers",
+      questions: [
+        "The fifth Lancang–Mekong Cooperation Leaders' Meeting is to discuss cooperation including environmental protection. What does the meeting's final declaration or action plan say about the Mekong's water, data sharing and pollution?",
+        "How do the Lancang–Mekong Cooperation and the Mekong River Commission divide their work on the river, and which of them do member governments use when a pollution problem crosses a border?",
+        "What has worked in the Nile Basin Initiative or the Lake Victoria Basin Commission to bring upstream and downstream countries to the same table, and could it work under the Lancang–Mekong framework?"
+      ]
+    },
     "kivu-humanitarian-pause": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
@@ -37,22 +53,6 @@ window.CPM_DESK_QUESTIONS = {
         "What do the 2005 peace agreement and later agreements between Sudan and South Sudan say about Abyei's final status and who may take part in a vote there?",
         "South Sudan says its electoral arrangements do not determine Abyei's final status, and Sudan says unilateral measures could complicate the dispute. What have the AU, the UN and IGAD said about voting in Abyei?",
         "What has worked to run public services or local administration in a disputed border area while its status is open, in Southeast Asia or elsewhere in our regions, and could it work in Abyei?"
-      ]
-    },
-    "mara-sio-basins": {
-      dept: "gov", focus: "rivers", contested: false,
-      questions: [
-        "CREATES covers the Mara and Sio-Malaba-Malakisi basins from 2026 to 2030. What agreements and joint bodies already govern these two basins, and what do their published documents say has been done so far?",
-        "The Lake Victoria Basin Commission coordinates the programme, with support from the Nile Basin Initiative. How do the two bodies share the work, and how do communities along the rivers take part in decisions?",
-        "What has worked in the Mekong countries, for example through the Mekong River Commission, to share flood and drought information across borders, and could it work in the Mara or Sio-Malaba-Malakisi basins?"
-      ]
-    },
-    "thai-cambodia-checkpoints": {
-      dept: "gov", focus: "trade", contested: true,
-      questions: [
-        "Thailand's prime minister says border checkpoints with Cambodia will stay closed until boundary demarcation and maritime talks progress. Which checkpoints are closed, since when, and what do Thai and Cambodian official sources say about the effect on cross-border trade?",
-        "What do the 2000 memorandum of understanding on land boundary demarcation and the joint bodies set up under it provide for, and how far has demarcation gone, according to both governments?",
-        "What has worked to keep trade and movement going for border communities while two neighbouring governments settle a boundary dispute, in the EAC or along Nile Basin borders, and could it work on the Thai–Cambodian border?"
       ]
     },
     "malaria-report-2026": {
