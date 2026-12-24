@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-24",
+  updated: "2026-12-25",
   items: {
     "kenya-ebola-free": {
       dept: "health", focus: "health",
@@ -29,22 +29,6 @@ window.CPM_DESK_QUESTIONS = {
         "The fifth Lancang–Mekong Cooperation Leaders' Meeting is to discuss cooperation including environmental protection. What does the meeting's final declaration or action plan say about the Mekong's water, data sharing and pollution?",
         "How do the Lancang–Mekong Cooperation and the Mekong River Commission divide their work on the river, and which of them do member governments use when a pollution problem crosses a border?",
         "What has worked in the Nile Basin Initiative or the Lake Victoria Basin Commission to bring upstream and downstream countries to the same table, and could it work under the Lancang–Mekong framework?"
-      ]
-    },
-    "kivu-humanitarian-pause": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "A one-month humanitarian pause in eastern DR Congo is meant to let aid reach about 500,000 people. What have the Congolese government, the FRN, Rwanda and the International Contact Group each said about it in their own published statements, and where do they differ?",
-        "The FRN accuses the government of blocking aid to Minembwe, in the South Kivu highlands. What do OCHA, the ICRC and other humanitarian organisations report about who and what has kept aid from reaching the area?",
-        "What has made a short humanitarian pause hold, and allowed it to be renewed, in Southeast Asia or the Nile Basin, and could it work in eastern DR Congo?"
-      ]
-    },
-    "monusco-renewal": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "The Security Council extended MONUSCO's mandate to 20 December 2027, with ceasefire monitoring and verification among its priorities. What does the adopted text ask the mission to do, and how does it differ from resolution 2808 of December 2025?",
-        "MONUSCO left South Kivu in June 2024 and now works in North Kivu and Ituri. What do UN reports say about how civilians have been protected in South Kivu since then?",
-        "What has worked to monitor a ceasefire in one region, in Southeast Asia through ASEAN or in the Great Lakes through the ICGLR, and could it work in the other?"
       ]
     },
     "abyei-vote": {
@@ -67,7 +51,7 @@ window.CPM_DESK_QUESTIONS = {
       dept: "gov", focus: "peace", contested: true,
       questions: [
         "The Security Council extended the Sudan sanctions regime for two months on 11 December, without the proposed limits on drone supplies. What does the regime cover, how has it been renewed since 2005, and what have the Panel of Experts' published reports said about enforcement?",
-        "Sudan says RSF fighters are gathering in Ethiopia's Amhara and Benishangul-Gumuz regions, next to Gedaref and Blue Nile states; Ethiopia denies supporting the RSF. What do UN and humanitarian reports say about civilians and displacement on both sides of this border?",
+        "Sudan's army says drones launched from inside Ethiopia hit border areas of Gedaref on 22 and 23 December; Ethiopia's prime minister says no attack on Sudan will be launched from Ethiopian territory, and Ethiopia denies supporting the RSF. What do UN and humanitarian reports say about civilians and displacement on both sides of this border?",
         "What has worked to monitor arms embargoes or to ease tensions between neighbouring governments in the Great Lakes, for example through the ICGLR, or in Southeast Asia through ASEAN, and could it work between Sudan and Ethiopia?"
       ]
     },
@@ -101,6 +85,14 @@ window.CPM_DESK_QUESTIONS = {
         "OCHA says more than 323,000 people fled in Kalehe and Kabare territories and no aid had reached them by 11 November. What blocks humanitarian access on the roads around Bunyakiri and Hombo, and who negotiates it?",
         "At least 6,000 Congolese refugees had crossed into Burundi through the Gatumba border post by 2 December, local officials told AP, and refugees said they had not yet received assistance. How are people crossing there received, and what screening and assistance do they find on each side of the border?",
         "What can the AU, the EAC and other mediators do when fighting resumes after a peace deal has been signed, and what has helped ceasefires hold elsewhere, in the Great Lakes or Southeast Asia?"
+      ]
+    },
+    "eac-trade-barriers": {
+      dept: "gov", focus: "trade", contested: false,
+      questions: [
+        "The East African Business Council heard that trade among EAC countries is about 12 per cent of their trade. How is that share measured, and how has it changed since the EAC Common Market began?",
+        "EABC cited a directive to eliminate 27 non-tariff barriers by 30 June 2026 and new rules for the Simplified Trade Regime at the Kobero–Kabanga border post. What do EAC and EABC reports say about which barriers have been removed, and how small traders at such posts are affected?",
+        "What has worked in ASEAN to reduce non-tariff barriers or to ease clearance for small traders at land borders, for example at Mae Sot, and could it work at EAC border posts?"
       ]
     },
     "border-rivers": {
