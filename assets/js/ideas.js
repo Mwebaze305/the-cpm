@@ -18,7 +18,7 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-24",
+  updated: "2026-12-25",
   items: [
     {
       id: "six-leaders-one-river",
@@ -149,69 +149,6 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "thirty-days-of-quiet",
-      date: "2026-12-18",
-      for: ["aaron"],
-      focus: "peace",
-      photo: "bukavu",
-      dispatch: "kivu-humanitarian-pause",
-      title: "Thirty days for aid: the humanitarian pause proposed for eastern DR Congo",
-      story: "A renewable one-month humanitarian pause has been proposed for eastern DR Congo, to let aid reach about 500,000 people, Critical Threats reported on 18 December, citing a source close to the Doha talks who spoke to RFI. The International Contact Group for the Great Lakes, chaired by France, called on 5 December on the government and the rebel coalition FRN, which includes the M23, to accept a pause. Government spokesperson Patrick Muyaya said on 12 December that Kinshasa agreed to the idea but needed a public commitment from Rwanda. Rwanda's foreign minister, Olivier Nduhungirehe, rejected that condition on 14 December and said on 17 December that the proposal concerned only the government and the FRN. The FRN accused the government on 13 December of blocking aid to Minembwe, in the South Kivu highlands, and called for humanitarian corridors to be opened immediately.",
-      why: "How governments, an armed coalition and mediators deal with one another over a short pause is a question of intergovernmental relations and policy implementation: who must agree, who must commit, and who checks.",
-      angles: [
-        "Set out what each party has said, in its own words, about the pause, and where the positions differ.",
-        "What would a one-month pause need to work in practice: who opens the roads, who monitors, and what happens on day thirty-one?",
-        "What has worked to open humanitarian corridors in Southeast Asia or the Nile Basin, and could it work in the South Kivu highlands?"
-      ],
-      titles: [
-        "Thirty Days for Aid",
-        "A Pause Waiting for a Yes",
-        "The Road to Minembwe"
-      ],
-      outline: [
-        "What has been proposed, and by whom",
-        "What each party says",
-        "What a pause needs to hold",
-        "Pauses that worked elsewhere",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Critical Threats (citing RFI)", date: "2026-12-18", url: "https://www.criticalthreats.org/briefs/congo-war-security-review/december-18-2026" },
-        { name: "Democrata", date: "2026-12-14", url: "https://www.democrata.es/en/international/rdc-accepts-a-one-month-humanitarian-pause-in-the-east-if-rwanda-commits-to-respecting-it/" }
-      ]
-    },
-    {
-      id: "one-more-year-monusco",
-      date: "2026-12-18",
-      for: ["ohn"],
-      focus: "peace",
-      photo: "goma-kivu",
-      dispatch: "monusco-renewal",
-      title: "One more year for MONUSCO, and a ceasefire to watch",
-      story: "The UN Security Council voted unanimously on 18 December to extend MONUSCO, the UN peacekeeping mission in DR Congo, until 20 December 2027, Actualité.cd reported, with protecting civilians and strengthening the monitoring and verification of the ceasefire among the priorities. The final draft allowed the mission to monitor the ceasefire in South Kivu, which it left in June 2024, only once conditions are met and the Council has been notified in writing, Security Council Report said before the vote. The mission now works in North Kivu and Ituri. The rebel coalition FRN, which includes the M23, opposed the renewal, Actualité.cd said.",
-      why: "How a ceasefire is watched, and by whom, is a central question of conflict resolution and of security arrangements between neighbouring states.",
-      angles: [
-        "Set out what ceasefire monitoring and verification involve: who reports, to whom, and what happens after a violation.",
-        "Compare what the mission was asked to do in December 2025 with what it is asked to do now, using the published texts.",
-        "What has worked to monitor a ceasefire in Southeast Asia, for example through ASEAN, and could it work in eastern DR Congo?"
-      ],
-      titles: [
-        "Who Watches the Ceasefire in Eastern Congo?",
-        "One More Year: MONUSCO and the Question of South Kivu",
-        "Another Year, With Conditions"
-      ],
-      outline: [
-        "What the Council decided",
-        "What monitoring a ceasefire takes",
-        "South Kivu: the conditions for a return",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Actualité.cd", date: "2026-12-18", url: "https://actualite.cd/2026/12/18/rdc-le-conseil-de-securite-de-lonu-renouvelle-dune-annee-le-mandat-de-la-monusco" },
-        { name: "Security Council Report", date: "2026-12-17", url: "https://www.securitycouncilreport.org/whatsinblue/2026/12/democratic-republic-of-the-congo-vote-on-monusco-mandate-renewal-4.php" }
-      ]
-    },
-    {
       id: "a-vote-in-abyei",
       date: "2026-12-18",
       for: ["aaron"],
@@ -270,6 +207,71 @@ window.CPM_IDEAS = {
       ],
       sources: [
         { name: "UN News (via The European Sting)", date: "2026-12-18", url: "https://europeansting.com/2026/12/18/south-sudan-un-peacekeeping-chief-presses-for-aid-access-as-1-9-billion-appeal-launches/" }
+      ]
+    },
+    {
+      id: "assurances-at-the-border",
+      date: "2026-12-24",
+      for: ["ohn", "aaron"],
+      focus: "peace",
+      photo: "khartoum-confluence",
+      dispatch: "sudan-sanctions-ethiopia-border",
+      title: "Drones and assurances: what Sudan and Ethiopia said about their border on 24 December",
+      story: "Sudan's army said on 24 December that drones launched from inside Ethiopia hit border areas of Gedaref state: four missiles at military and civilian sites in Basinda on 22 December, and three at civilian sites near Doka on 23 December; it said this gave it the right to take \"all necessary measures\", Sudan Tribune reported. The same day Ethiopia's prime minister, Abiy Ahmed, said Ethiopia would not allow attacks on Sudan from its territory; his office told RSF elements along the border to move away from it, said Ethiopia remains neutral and renewed its offer to host talks, Radio Tamazuj and Al Jazeera reported. Sudan's foreign ministry welcomed the pledge but urged Ethiopia to expel RSF fighters it says are on its soil, Al Jazeera said. Ethiopia calls such accusations baseless, and the UAE denies supporting the RSF, Radio Tamazuj noted. On 21 December a UN Assistant Secretary-General told the Security Council there was \"a significant risk of the regionalization of the conflict\".",
+      why: "Public assurances, claims and offers to host talks are the everyday tools of relations between neighbouring governments; how they are made, answered and checked shapes whether a war crosses a border in the Nile Basin.",
+      angles: [
+        "Set the two governments' statements of 24 December side by side, and note what each asks of the other.",
+        "Which bodies could verify claims about cross-border attacks: the AU, IGAD, the UN Panel of Experts, or a joint border mechanism?",
+        "What has worked elsewhere to verify claims and lower tension along a contested border, for example joint border committees between ASEAN members or the ICGLR's verification mechanism in the Great Lakes, and could it work between Sudan and Ethiopia?"
+      ],
+      titles: [
+        "Drones Over Gedaref, Words From Addis Ababa",
+        "A Pledge at the Border: Testing Ethiopia's Assurance to Sudan",
+        "Who Checks the Claims on the Sudan–Ethiopia Border?"
+      ],
+      outline: [
+        "What each government said on 24 December",
+        "What the UN has warned",
+        "How claims at a border can be verified",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Sudan Tribune (Sudanese army)", date: "2026-12-24", url: "https://sudantribune.com/article/322695" },
+        { name: "Radio Tamazuj (Ethiopian Prime Minister's office)", date: "2026-12-24", url: "https://www.radiotamazuj.org/en/news/article/ethiopia-tells-sudans-rsf-to-leave-border-area" },
+        { name: "Al Jazeera (via Yahoo News)", date: "2026-12-24", url: "https://www.yahoo.com/news/world/articles/ethiopia-abiy-warns-sudan-paramilitary-180152043.html" },
+        { name: "The National (UN Security Council briefing)", date: "2026-12-21", url: "https://www.thenationalnews.com/news/2026/12/21/un-warns-of-sudan-war-drawing-in-neighbouring-countries-as-fighting-intensifies/" }
+      ]
+    },
+    {
+      id: "twelve-per-cent",
+      date: "2026-12-11",
+      for: ["yidnekachew", "badri"],
+      focus: "trade",
+      photo: "mombasa-port",
+      dispatch: "eac-trade-barriers",
+      title: "Twelve per cent: why EAC countries trade so little with each other",
+      story: "At the East African Business Council's annual general meeting in Nairobi on 8 December, its outgoing vice-chair, Jas Bedi, said trade among EAC countries is about 12 per cent of their trade, against about 70 per cent in Europe and more than 55 per cent in Asia, The Standard reported. EABC's executive director, Ahmed Farah, cited a directive to eliminate 27 non-tariff barriers by 30 June 2026, and the gazetting of goods eligible for clearance under the Simplified Trade Regime at the Kobero–Kabanga border post between Burundi and Tanzania. Kenya's cabinet secretary Beatrice Askul Moe said doubling trade within the EAC needs action from governments and the private sector. On 7 and 8 December the EAC launched regional digital transformation and artificial intelligence strategies in Dar es Salaam; its Deputy Secretary General, Andrea Malueth, said \"the full potential of the EAC Common Market cannot be realised without digital integration\".",
+      why: "Trade within a region affects prices, jobs and incomes for traders and households near borders, and removing non-tariff barriers is a question of public policy and administration at each border post.",
+      angles: [
+        "Which non-tariff barriers matter most to small traders at EAC border posts, and which of the 27 have been removed?",
+        "How the Simplified Trade Regime works at a post such as Kobero–Kabanga, and who administers it on each side.",
+        "What has worked in ASEAN to raise trade among its members or ease clearance at land borders such as Mae Sot, and could it work in the EAC?"
+      ],
+      titles: [
+        "Twelve Per Cent: The Trade East Africa Leaves on the Table",
+        "Twenty-Seven Barriers and a Border Post at Kobero–Kabanga",
+        "What ASEAN's Border Posts Could Teach the EAC"
+      ],
+      outline: [
+        "How much EAC countries trade with each other",
+        "The barriers traders name",
+        "What has been promised, and by when",
+        "Lessons from ASEAN",
+        "What should be done"
+      ],
+      sources: [
+        { name: "The Standard (East African Business Council)", date: "2026-12-11", url: "https://www.standardmedia.co.ke/business/article/2001564063/karera-takes-eabc-helm-pledges-action-on-barriers-to-regional-trade" },
+        { name: "The Standard (EAC Secretariat)", date: "2026-12-09", url: "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade" }
       ]
     },
     {
