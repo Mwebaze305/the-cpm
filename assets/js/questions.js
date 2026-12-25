@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-25",
+  updated: "2026-12-26",
   items: {
     "kenya-ebola-free": {
       dept: "health", focus: "health",
@@ -29,6 +29,14 @@ window.CPM_DESK_QUESTIONS = {
         "The fifth Lancang–Mekong Cooperation Leaders' Meeting is to discuss cooperation including environmental protection. What does the meeting's final declaration or action plan say about the Mekong's water, data sharing and pollution?",
         "How do the Lancang–Mekong Cooperation and the Mekong River Commission divide their work on the river, and which of them do member governments use when a pollution problem crosses a border?",
         "What has worked in the Nile Basin Initiative or the Lake Victoria Basin Commission to bring upstream and downstream countries to the same table, and could it work under the Lancang–Mekong framework?"
+      ]
+    },
+    "jonglei-cattle-raid": {
+      dept: "gov", focus: "peace", contested: false,
+      questions: [
+        "Local officials say 115 people were killed after raiders stole about 175 cattle in Bor County and ambushed those who pursued them. What do UNMISS, OCHA and South Sudan's authorities report about cattle raids in Jonglei this year, and what has been done to stop them?",
+        "How do cattle raids affect displacement, livelihoods and access to food in Jonglei, where famine is projected in three counties until March 2027?",
+        "What has worked in one region, in the Great Lakes, the Nile Basin or Southeast Asia, to reduce deadly violence between communities over livestock or land, and could it work in Jonglei?"
       ]
     },
     "abyei-vote": {
@@ -51,7 +59,7 @@ window.CPM_DESK_QUESTIONS = {
       dept: "gov", focus: "peace", contested: true,
       questions: [
         "The Security Council extended the Sudan sanctions regime for two months on 11 December, without the proposed limits on drone supplies. What does the regime cover, how has it been renewed since 2005, and what have the Panel of Experts' published reports said about enforcement?",
-        "Sudan's army says drones launched from inside Ethiopia hit border areas of Gedaref on 22 and 23 December; Ethiopia's prime minister says no attack on Sudan will be launched from Ethiopian territory, and Ethiopia denies supporting the RSF. What do UN and humanitarian reports say about civilians and displacement on both sides of this border?",
+        "Sudan's army says drones from Ethiopia hit Gedaref on 22 and 23 December and that the RSF attacked from Ethiopia on 25 December, when the Gallabat crossing was closed; Ethiopia's prime minister had pledged on 24 December that no attack would come from Ethiopian territory, and Ethiopia denies supporting the RSF. What do UN and humanitarian reports say about civilians, displacement and cross-border movement at Gallabat and elsewhere on this border?",
         "What has worked to monitor arms embargoes or to ease tensions between neighbouring governments in the Great Lakes, for example through the ICGLR, or in Southeast Asia through ASEAN, and could it work between Sudan and Ethiopia?"
       ]
     },

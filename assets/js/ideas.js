@@ -18,7 +18,7 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-25",
+  updated: "2026-12-26",
   items: [
     {
       id: "six-leaders-one-river",
@@ -49,6 +49,38 @@ window.CPM_IDEAS = {
       sources: [
         { name: "China's Ministry of Foreign Affairs (spokesperson Guo Jiakun)", date: "2026-12-23", url: "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261223_12085118.html" },
         { name: "VietnamPlus (Viet Nam's foreign ministry)", date: "2026-12-23", url: "https://en.vietnamplus.vn/pm-le-minh-hung-to-attend-5th-mekonglancang-cooperation-leaders-meeting-in-china-post357765.vnp" }
+      ]
+    },
+    {
+      id: "raid-in-bor",
+      date: "2026-12-23",
+      for: ["ohn", "aaron"],
+      focus: "peace",
+      photo: "juba",
+      dispatch: "jonglei-cattle-raid",
+      title: "175 cattle, 115 lives: a raid in Bor County",
+      story: "Raiders stole about 175 cattle in Bor County, Jonglei state, and local people who pursued them were ambushed; 115 people were killed in all, the county's caretaker commissioner, Daniel Deng, told AFP on 22 December, and Jonglei's caretaker information minister, Rejoice John, confirmed his account. Earlier in December, raiders killed 16 people in another part of Jonglei, the minister said. In the same state, famine is projected in three counties until the end of March 2027, FAO, UNICEF and WFP said on 21 December. South Sudan is due to hold its first elections on 11 February 2027.",
+      why: "Violence between communities over cattle is a question of security, local governance and conflict resolution: how it is prevented, mediated and policed bears on displacement and hunger in Jonglei and on stability in the Great Lakes and the Nile Basin.",
+      angles: [
+        "Trace what is reported about how the raid and the ambush happened, and what local and state authorities have said they will do.",
+        "Which local, state and national bodies, and which UN missions, are responsible for preventing and mediating cattle raids in Jonglei, and how do they work together?",
+        "What has worked in one region, in the Great Lakes, the Nile Basin or Southeast Asia, to reduce deadly violence between communities over livestock or land, and could it work in Jonglei?"
+      ],
+      titles: [
+        "175 Cattle, 115 Lives",
+        "After the Ambush in Bor County",
+        "Cattle, Hunger and Guns in Jonglei"
+      ],
+      outline: [
+        "What happened in Bor County",
+        "Cattle, livelihoods and violence in Jonglei",
+        "Who is meant to prevent it",
+        "What has worked elsewhere",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Ahram Online (AFP, Bor County commissioner)", date: "2026-12-23", url: "https://english.ahram.org.eg/News/586599.aspx" },
+        { name: "UN News (FAO, UNICEF, WFP), via APO Group", date: "2026-12-21", url: "https://africa-newsroom.com/press/famine-projected-in-three-areas-of-south-sudan-by-march?lang=en" }
       ]
     },
     {
@@ -211,31 +243,33 @@ window.CPM_IDEAS = {
     },
     {
       id: "assurances-at-the-border",
-      date: "2026-12-24",
+      date: "2026-12-25",
       for: ["ohn", "aaron"],
       focus: "peace",
       photo: "khartoum-confluence",
       dispatch: "sudan-sanctions-ethiopia-border",
-      title: "Drones and assurances: what Sudan and Ethiopia said about their border on 24 December",
-      story: "Sudan's army said on 24 December that drones launched from inside Ethiopia hit border areas of Gedaref state: four missiles at military and civilian sites in Basinda on 22 December, and three at civilian sites near Doka on 23 December; it said this gave it the right to take \"all necessary measures\", Sudan Tribune reported. The same day Ethiopia's prime minister, Abiy Ahmed, said Ethiopia would not allow attacks on Sudan from its territory; his office told RSF elements along the border to move away from it, said Ethiopia remains neutral and renewed its offer to host talks, Radio Tamazuj and Al Jazeera reported. Sudan's foreign ministry welcomed the pledge but urged Ethiopia to expel RSF fighters it says are on its soil, Al Jazeera said. Ethiopia calls such accusations baseless, and the UAE denies supporting the RSF, Radio Tamazuj noted. On 21 December a UN Assistant Secretary-General told the Security Council there was \"a significant risk of the regionalization of the conflict\".",
+      title: "A pledge, then an attack: the Sudan–Ethiopia border on 24 and 25 December",
+      story: "Sudan's army said RSF fighters crossed from Ethiopia at dawn on 25 December and attacked its positions in Gedaref state, and that it repelled them, AFP and Anadolu Agency reported. Three bodies reached the hospital morgue after a drone struck a house in Gedaref city, a medical source told AFP, and Sudanese military sources told Anadolu that the Gallabat border crossing with Ethiopia had been completely closed; neither Ethiopia nor the RSF commented immediately. Sudan's army had said on 24 December that drones launched from inside Ethiopia hit border areas of Gedaref state: four missiles at military and civilian sites in Basinda on 22 December, and three at civilian sites near Doka on 23 December; it said this gave it the right to take \"all necessary measures\", Sudan Tribune reported. The same day Ethiopia's prime minister, Abiy Ahmed, said Ethiopia would not allow attacks on Sudan from its territory; his office told RSF elements along the border to move away from it, said Ethiopia remains neutral and renewed its offer to host talks, Radio Tamazuj and Al Jazeera reported. Sudan's foreign ministry welcomed the pledge but urged Ethiopia to expel RSF fighters it says are on its soil, Al Jazeera said. Ethiopia calls such accusations baseless, and the UAE denies supporting the RSF, Radio Tamazuj noted. On 21 December a UN Assistant Secretary-General told the Security Council there was \"a significant risk of the regionalization of the conflict\".",
       why: "Public assurances, claims and offers to host talks are the everyday tools of relations between neighbouring governments; how they are made, answered and checked shapes whether a war crosses a border in the Nile Basin.",
       angles: [
-        "Set the two governments' statements of 24 December side by side, and note what each asks of the other.",
+        "Set the two governments' statements of 24 and 25 December side by side, and note what each asks of the other.",
         "Which bodies could verify claims about cross-border attacks: the AU, IGAD, the UN Panel of Experts, or a joint border mechanism?",
         "What has worked elsewhere to verify claims and lower tension along a contested border, for example joint border committees between ASEAN members or the ICGLR's verification mechanism in the Great Lakes, and could it work between Sudan and Ethiopia?"
       ],
       titles: [
-        "Drones Over Gedaref, Words From Addis Ababa",
+        "A Pledge on Thursday, an Attack on Friday: The Gedaref Border",
         "A Pledge at the Border: Testing Ethiopia's Assurance to Sudan",
         "Who Checks the Claims on the Sudan–Ethiopia Border?"
       ],
       outline: [
-        "What each government said on 24 December",
+        "What each side said and reported on 24 and 25 December",
         "What the UN has warned",
         "How claims at a border can be verified",
         "What should be done"
       ],
       sources: [
+        { name: "AFP (via Free Malaysia Today)", date: "2026-12-25", url: "https://www.freemalaysiatoday.com/category/world/2026/12/25/sudan-s-army-says-rsf-attacked-from-ethiopia-as-drones-strike-eastern-city" },
+        { name: "Anadolu Agency (Sudanese army, Gedaref governor)", date: "2026-12-25", url: "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-eastern-sudan-forced-fighters-to-flee-into-ethiopia-/4170545" },
         { name: "Sudan Tribune (Sudanese army)", date: "2026-12-24", url: "https://sudantribune.com/article/322695" },
         { name: "Radio Tamazuj (Ethiopian Prime Minister's office)", date: "2026-12-24", url: "https://www.radiotamazuj.org/en/news/article/ethiopia-tells-sudans-rsf-to-leave-border-area" },
         { name: "Al Jazeera (via Yahoo News)", date: "2026-12-24", url: "https://www.yahoo.com/news/world/articles/ethiopia-abiy-warns-sudan-paramilitary-180152043.html" },
@@ -272,41 +306,6 @@ window.CPM_IDEAS = {
       sources: [
         { name: "The Standard (East African Business Council)", date: "2026-12-11", url: "https://www.standardmedia.co.ke/business/article/2001564063/karera-takes-eabc-helm-pledges-action-on-barriers-to-regional-trade" },
         { name: "The Standard (EAC Secretariat)", date: "2026-12-09", url: "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade" }
-      ]
-    },
-    {
-      id: "claims-across-the-border",
-      date: "2026-12-17",
-      for: ["ohn"],
-      focus: "peace",
-      photo: "khartoum-confluence",
-      dispatch: "sudan-sanctions-ethiopia-border",
-      title: "Two more months: Sudan's sanctions, and the claims about camps across the Ethiopian border",
-      story: "On 16 December the G7 countries, the EU and Sweden urged all parties to show restraint over the military build-up on the border between Ethiopia and Sudan, without saying which groups were responsible, and UN Secretary-General António Guterres warned of serious consequences for the region if the conflict widens, Sudan Tribune reported. The UN Security Council unanimously extended the Sudan sanctions regime on 11 December until 12 February 2027, and its Panel of Experts until 12 March 2027; proposals to extend the arms embargo beyond Darfur and to restrict drone supplies were not adopted, Radio Tamazuj and Sudan Tribune reported. Latvia told the Council that drone strikes killed more than 1,630 civilians between January and October, citing the UN human rights office. Sudan's representative accused the UAE of financing RSF training camps in Ethiopia near the Sudanese border; Radio Tamazuj noted the allegations were not independently verified at the meeting. Sudan's army reports RSF concentrations in Ethiopia's Amhara region and reinforcements in Benishangul-Gumuz, Sudan Tribune reported. On 10 December Egypt's foreign minister discussed the situation with Sudan's foreign minister and a US adviser, and also spoke with the UAE's foreign minister about containing the tensions. Ethiopia denies supporting the RSF and accuses Khartoum of supporting Ethiopian rebel groups, Sudan Tribune reported.",
-      why: "A war that crosses borders is managed between governments: through the Security Council, neighbours' diplomacy and border arrangements. How those tools work, and where they fall short, is the core of intergovernmental relations in the Nile Basin.",
-      angles: [
-        "Set out what the sanctions regime covers and what was proposed but not adopted, using the Council's own records.",
-        "Map who has spoken to whom since the claims were made, and which regional bodies (the AU, IGAD) could take the matter up.",
-        "What has worked to ease tensions between neighbouring governments in the Great Lakes, for example through the ICGLR's joint mechanisms, or between ASEAN members, and could it work on the Sudan–Ethiopia border?"
-      ],
-      titles: [
-        "Two More Months for Sudan's Sanctions",
-        "Claims Across the Gedaref Border",
-        "What a Rollover Leaves Undone"
-      ],
-      outline: [
-        "What the Council decided on 11 December",
-        "The claims about the Sudan–Ethiopia border",
-        "Who has responded, and how",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Sudan Tribune (UN Secretary-General)", date: "2026-12-17", url: "https://sudantribune.com/article/322474" },
-        { name: "Sudan Tribune (G7, EU and Sweden)", date: "2026-12-16", url: "https://sudantribune.com/article/322441" },
-        { name: "The Defense Post", date: "2026-12-13", url: "https://thedefensepost.com/2026/12/13/sudan-accuses-ethiopia-uae-at-un-of-backing-rsf-border-buildup/" },
-        { name: "Radio Tamazuj", date: "2026-12-11", url: "https://www.radiotamazuj.org/en/news/article/un-security-council-extends-sudan-sanctions-for-two-months" },
-        { name: "Sudan Tribune", date: "2026-12-11", url: "https://sudantribune.com/article/322261" },
-        { name: "Sudan Tribune", date: "2026-12-10", url: "https://sudantribune.com/article/322222" }
       ]
     },
     {

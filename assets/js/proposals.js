@@ -33,7 +33,7 @@
    outlines and briefs are suggestions the team edits. Proposals whose
    deadline has passed hide themselves. English only. */
 window.CPM_DESK_PROPOSALS = {
-  updated: "2026-12-21",
+  updated: "2026-12-26",
   items: [
     {
       id: "aseas-2027",
@@ -241,6 +241,46 @@ window.CPM_DESK_PROPOSALS = {
       ],
       link: "https://www.paragoniu.edu.kh/call-for-papers-2nd-international-conference/",
       checked: "2026-12-14"
+    },
+    {
+      id: "utrecht-migration-2027",
+      apply: "paper",
+      dept: "gov",
+      contested: false,
+      deadline: "2027-01-15",
+      due: "2027-01-08",
+      title: "A paper on how migrants and refugees are supported where they live: Myanmar workers in northern Thailand and refugees in East Africa",
+      ask: "An abstract of up to 300 words for an individual paper (or a panel of up to five papers) on migration, sent by email to migration@uu.nl by 15 January 2027. Decisions are planned by 15 February 2027, and the conference is in Utrecht, the Netherlands, on 24 and 25 June 2027.",
+      fit: "The call is open to researchers from around the world and sets no other conditions. Registration is free and required; registration opens on 15 January 2027.",
+      ideas: [
+        {
+          title: "Who helps when the state does not",
+          problem: "Migrant workers and refugees often rely on community groups and local organisations for help that public services do not give them.",
+          solution: "Compare how community support reaches Myanmar migrant workers in northern Thailand and refugees in an East African host country, and propose how local governments could work with these groups."
+        },
+        {
+          title: "Welfare across a border",
+          problem: "People who move for work or safety can lose access to welfare and services in both the country they left and the one they live in.",
+          solution: "Set out which services migrants and refugees can use in one Southeast Asian and one East African host country, and suggest one practical step to close the gap."
+        }
+      ],
+      pair: [
+        { id: "albert", role: "Writes the abstract and the paper" },
+        { id: "yidnekachew", role: "Co-writes, on welfare and development" }
+      ],
+      why: "Albert works on migration and development, migrant workers and humanitarian support; Yidnekachew, the department's expert, works on development economics, poverty and welfare.",
+      outline: [
+        "Title",
+        "The question, and why it matters",
+        "Where and how it is studied (data and method)",
+        "What we expect to find",
+        "What should be done: the policy step the paper proposes"
+      ],
+      briefs: [
+        { title: "Help that arrives from neighbours", angle: "How do community groups support migrant workers and refugees when public services fall short, and what has worked in Southeast Asia that could work in East Africa?", contested: false }
+      ],
+      link: "https://www.uu.nl/en/news/call-for-papers-migration-and-societal-change-conference-june-2027",
+      checked: "2026-12-26"
     },
     {
       id: "african-stars-att-2027",
