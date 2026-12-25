@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-12-22",
+  updated: "2026-12-26",
   items: [
     {
       id: "exchange-of-notes",
@@ -263,7 +263,7 @@ window.CPM_OPPORTUNITIES = {
         th: "ผู้มีสัญชาติแอฟริกันที่จบปริญญาเอกในสาขาที่เกี่ยวข้อง อายุไม่เกิน 35 ปี ณ วันที่สมัคร (อาจได้รับการยกเว้นเรื่องอายุ ดูประกาศรับสมัคร)",
         sw: "Raia wa nchi za Afrika wenye shahada ya uzamivu katika fani husika, wenye umri wa miaka 35 au chini wakati wa kuomba (msamaha wa umri unawezekana; angalia tangazo)."
       },
-      checked: "2026-12-22"
+      checked: "2026-12-26"
     },
     {
       id: "hfg-african-fellows-2027",
@@ -400,6 +400,33 @@ window.CPM_OPPORTUNITIES = {
         sw: "Wanasayansi na wataalamu walio mwanzoni mwa taaluma, waliozaliwa au wanaoishi Afrika, wenye umri wa miaka 35 au chini, wenye shahada ya uzamili katika fani husika (iliyotolewa kufikia Julai 2027), uzoefu wa angalau miaka mitatu wa utafiti, ubunifu au viwanda, na wanaozungumza Kiingereza au Kifaransa kwa ufasaha."
       },
       checked: "2026-12-18"
+    },
+    {
+      id: "utrecht-migration-2027",
+      type: "event",
+      org: "Utrecht University (Migration and Societal Change)",
+      region: "global",
+      deadline: "2027-01-15",
+      link: "https://www.uu.nl/en/news/call-for-papers-migration-and-societal-change-conference-june-2027",
+      title: {
+        en: "Call for papers: Migration and Societal Change Conference, Utrecht, June 2027",
+        fr: "Appel à communications : conférence Migration and Societal Change, Utrecht, juin 2027",
+        th: "ประกาศรับบทความ: การประชุม Migration and Societal Change ที่อูเทรกต์ เดือนมิถุนายน 2027",
+        sw: "Mwaliko wa kuwasilisha makala: Mkutano wa Migration and Societal Change, Utrecht, Juni 2027"
+      },
+      summary: {
+        en: "Send an abstract of up to 300 words, or a panel of up to five papers, on migration, by email to migration@uu.nl by 15 January 2027. Decisions are planned by 15 February. The conference is in Utrecht, the Netherlands, on 24 and 25 June 2027; registration is free and required.",
+        fr: "Envoyez un résumé de 300 mots au plus, ou un panel de cinq communications au plus, sur les migrations, par courriel à migration@uu.nl avant le 15 janvier 2027. Les décisions sont prévues d'ici le 15 février. La conférence a lieu à Utrecht, aux Pays-Bas, les 24 et 25 juin 2027 ; l'inscription est gratuite et obligatoire.",
+        th: "ส่งบทคัดย่อไม่เกิน 300 คำ หรือข้อเสนอคณะผู้นำเสนอไม่เกินห้าบทความ ในหัวข้อการย้ายถิ่น ทางอีเมลไปที่ migration@uu.nl ภายในวันที่ 15 มกราคม 2027 คาดว่าจะแจ้งผลภายในวันที่ 15 กุมภาพันธ์ การประชุมจัดที่เมืองอูเทรกต์ ประเทศเนเธอร์แลนด์ ในวันที่ 24 และ 25 มิถุนายน 2027 การลงทะเบียนไม่มีค่าใช้จ่ายและเป็นข้อบังคับ",
+        sw: "Tuma muhtasari wa hadi maneno 300, au jopo la hadi makala tano, kuhusu uhamiaji, kwa barua pepe kwenda migration@uu.nl kabla ya tarehe 15 Januari 2027. Maamuzi yanatarajiwa kufikia tarehe 15 Februari. Mkutano utafanyika Utrecht, Uholanzi, tarehe 24 na 25 Juni 2027; usajili ni bure na ni lazima."
+      },
+      who: {
+        en: "Researchers from around the world working on migration; the page sets no other conditions.",
+        fr: "Chercheurs du monde entier travaillant sur les migrations ; la page ne fixe pas d'autre condition.",
+        th: "นักวิจัยจากทั่วโลกที่ทำงานด้านการย้ายถิ่น หน้าประกาศไม่ได้กำหนดเงื่อนไขอื่น",
+        sw: "Watafiti kutoka kote duniani wanaoshughulikia uhamiaji; ukurasa hauweki masharti mengine."
+      },
+      checked: "2026-12-26"
     },
     {
       id: "gerda-henkel-forced-migration-2027",
