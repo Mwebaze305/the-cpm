@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-26",
+  updated: "2026-12-27",
   items: {
     "kenya-ebola-free": {
       dept: "health", focus: "health",
@@ -29,6 +29,14 @@ window.CPM_DESK_QUESTIONS = {
         "The fifth Lancang–Mekong Cooperation Leaders' Meeting is to discuss cooperation including environmental protection. What does the meeting's final declaration or action plan say about the Mekong's water, data sharing and pollution?",
         "How do the Lancang–Mekong Cooperation and the Mekong River Commission divide their work on the river, and which of them do member governments use when a pollution problem crosses a border?",
         "What has worked in the Nile Basin Initiative or the Lake Victoria Basin Commission to bring upstream and downstream countries to the same table, and could it work under the Lancang–Mekong framework?"
+      ]
+    },
+    "nile-compensation-claim": {
+      dept: "gov", focus: "rivers", contested: true,
+      questions: [
+        "Ethiopia says Egypt blocked foreign funding for more than 20 water projects and claims more than $22.5 billion, on the basis of a draft study not yet published. What does the public record, such as lenders' published project decisions and the Nile Basin Initiative's reports, show about how Nile projects have been financed and on what conditions?",
+        "Egypt and Sudan agreed on 2 November to set up a joint committee to assess the GERD's effects and seek compensation, and Ethiopia has now made its own claim. What mechanisms do Nile Basin agreements and international water law offer for assessing harm and settling claims between states that share a river?",
+        "What has worked on the Mekong, for example the Mekong River Commission's procedure for notifying and consulting on new mainstream dams, that could help Nile Basin states handle disputes over new dams and their financing, and what are its limits?"
       ]
     },
     "jonglei-cattle-raid": {
