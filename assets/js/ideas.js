@@ -18,7 +18,7 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-26",
+  updated: "2026-12-27",
   items: [
     {
       id: "six-leaders-one-river",
@@ -239,6 +239,37 @@ window.CPM_IDEAS = {
       ],
       sources: [
         { name: "UN News (via The European Sting)", date: "2026-12-18", url: "https://europeansting.com/2026/12/18/south-sudan-un-peacekeeping-chief-presses-for-aid-access-as-1-9-billion-appeal-launches/" }
+      ]
+    },
+    {
+      id: "a-bill-for-the-nile",
+      date: "2026-12-24",
+      for: ["aaron", "ohn"],
+      focus: "rivers",
+      photo: "gerd-space",
+      dispatch: "nile-compensation-claim",
+      title: "A bill for the Nile: Ethiopia's $22.5 billion claim against Egypt",
+      story: "Ethiopia has demanded more than $22.5 billion in compensation from Egypt, which it accuses of blocking foreign funding for more than 20 water projects, Al Jazeera reported on 24 December. The claim rests on a draft study, not yet published, presented on 22 December at a forum organised by Ethiopia's water and energy ministry; Ethiopia also asks Egypt to stop obstructing its hydropower projects and to guarantee that it will not block future financing. Al Jazeera said there had been no official response from Cairo; Egypt's irrigation minister had called Ethiopia's claims \"false allegations\" at the UN Water Conference in early December. Ethiopia plans three more dams on the Blue Nile, and talks with Egypt and Sudan on the GERD have stalled since 2024. Ahram Online reported that Egypt and Sudan agreed on 2 November to set up a joint committee to assess the dam's effects and seek compensation.",
+      why: "Claims for compensation, and the financing of dams, are part of how governments that share a river deal with one another; they bear on whether the Nile Basin states return to talks and on how shared rivers are governed in both of our river basins.",
+      angles: [
+        "Set out what Ethiopia claims, what Egypt and Sudan claim, and what each asks the other to do.",
+        "Which bodies could assess claims of harm or obstruction on the Nile: the Nile Basin Initiative, the AU, lenders, or a joint technical committee?",
+        "What has worked on the Mekong, for example the Mekong River Commission's consultation on new mainstream dams, that could help Nile Basin states settle disputes over dams and their financing?"
+      ],
+      titles: [
+        "Who Pays for a Dam That Was Never Funded? Ethiopia's Claim on the Nile",
+        "Claims Across the Nile: Ethiopia's Bill and Egypt's Committee",
+        "From Stalled Talks to a Compensation Claim: The Nile at the End of 2026"
+      ],
+      outline: [
+        "What Ethiopia claims and on what basis",
+        "What Egypt and Sudan have said and agreed",
+        "How claims between states that share a river can be assessed",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Al Jazeera (Ethiopia's water and energy ministry)", date: "2026-12-24", url: "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects" },
+        { name: "Ahram Online", date: "2026-12-24", url: "https://english.ahram.org.eg/News/586318.aspx" }
       ]
     },
     {
