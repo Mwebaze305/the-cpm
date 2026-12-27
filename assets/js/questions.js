@@ -13,14 +13,14 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-27",
+  updated: "2026-12-28",
   items: {
-    "kenya-ebola-free": {
-      dept: "health", focus: "health",
+    "gallabat-displacement": {
+      dept: "gov", focus: "health", contested: true,
       questions: [
-        "Kenya traced all 135 identified contacts of its nine cases, all linked to one chain of transmission. How did its contact tracing work, and what do the Ministry of Health's reports say about how the first case, a traveller who came from DR Congo through Uganda, was found?",
-        "Kenya will keep enhanced surveillance for 90 more days at points of entry, health facilities and communities. What does that surveillance involve at its land crossings with Uganda, and who pays for it?",
-        "What has worked at Thailand's land borders in screening travellers for infectious disease that could strengthen screening at East African crossings while DR Congo's outbreak continues?"
+        "IOM says an estimated 4,975 people left Gallabat on 25 December and 5,750 people have been displaced in Basunda since 5 December. What do IOM's displacement tracking reports say about where they went, and what aid has reached them?",
+        "The UN warns that the fighting threatens more than 55,000 refugees and 150,000 displaced people already in Gedaref, and people are fleeing into Ethiopia's Aftit camp. How are refugees protected when fighting reaches the area that hosts them, and what do UNHCR's reports say about relocating them?",
+        "What has worked on the Thai–Myanmar border to shelter people who flee fighting across a border and help them return safely, and could it help on the Sudan–Ethiopia border?"
       ]
     },
     "lmc-leaders-guilin": {
