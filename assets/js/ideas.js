@@ -18,8 +18,41 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-27",
+  updated: "2026-12-28",
   items: [
+    {
+      id: "fleeing-gallabat",
+      date: "2026-12-27",
+      for: ["albert", "ohn"],
+      focus: "health",
+      photo: "khartoum-confluence",
+      dispatch: "gallabat-displacement",
+      title: "Fleeing Gallabat: when a border war reaches a region that already hosts refugees",
+      story: "An estimated 4,975 people left the border town of Gallabat, in Gedaref state's Basunda locality, on 25 December, IOM said, Al Jazeera reported; 5,750 people have been displaced in Basunda since 5 December, and about 500 more fled Douka, in East Gallabat locality, according to Radio Dabanga. On 27 December the UN's humanitarian coordinator for Sudan, Denise Brown, said thousands of civilians had fled the violence over the past few days and warned that the fighting threatened more than 55,000 refugees and 150,000 displaced people already in Gedaref, The New Arab reported. A resident of Aftit refugee camp in Ethiopia, about 30 km inland from Metema, told Al Jazeera that hundreds had fled further into Ethiopia, some wounded, and Sudanese authorities closed the Gallabat crossing, a major trade route, indefinitely.",
+      why: "Gedaref already hosts refugees and displaced people, so new fighting at the border tests how hosting areas protect people on the move, which bears on migration, humanitarian support and displacement in Sudan.",
+      angles: [
+        "Where the people who left Gallabat and Douka have gone, and what IOM's and UNHCR's reports say about the aid reaching them.",
+        "What happens to refugees and displaced people already living in Gedaref when fighting comes close, and how relocation is decided.",
+        "What has worked on the Thai–Myanmar border, or in Uganda's settlements, to shelter people who flee fighting across a border and help them return safely, and could it work on the Sudan–Ethiopia border?"
+      ],
+      titles: [
+        "Five Thousand in a Day: The Flight from Gallabat",
+        "Refuge Under Fire: Gedaref's Refugees When the War Reaches the Border",
+        "A Closed Crossing at Gallabat: Families Caught Between Sudan and Ethiopia"
+      ],
+      outline: [
+        "Who fled Gallabat, and where they went",
+        "The refugees and displaced people already in Gedaref",
+        "What the closed crossing means for families",
+        "What has worked elsewhere",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Al Jazeera (IOM, Anadolu)", date: "2026-12-27", url: "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border" },
+        { name: "The New Arab (UN humanitarian coordinator, IOM)", date: "2026-12-27", url: "https://www.newarab.com/news/sudan-declares-ethiopia-aggressor-thousands-flee-fighting" },
+        { name: "Al Jazeera", date: "2026-12-26", url: "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of" }
+      ]
+    },
     {
       id: "six-leaders-one-river",
       date: "2026-12-23",
@@ -54,7 +87,7 @@ window.CPM_IDEAS = {
     {
       id: "raid-in-bor",
       date: "2026-12-23",
-      for: ["ohn", "aaron"],
+      for: ["ohn"],
       focus: "peace",
       photo: "juba",
       dispatch: "jonglei-cattle-raid",
@@ -120,7 +153,7 @@ window.CPM_IDEAS = {
     {
       id: "islands-of-ransom",
       date: "2026-12-21",
-      for: ["aaron", "ohn"],
+      for: ["aaron"],
       focus: "peace",
       photo: "bangkok-river",
       dispatch: "thai-island-migrants",
@@ -244,7 +277,7 @@ window.CPM_IDEAS = {
     {
       id: "a-bill-for-the-nile",
       date: "2026-12-24",
-      for: ["aaron", "ohn"],
+      for: ["aaron"],
       focus: "rivers",
       photo: "gerd-space",
       dispatch: "nile-compensation-claim",
@@ -407,7 +440,7 @@ window.CPM_IDEAS = {
       for: ["dominick"],
       focus: "health",
       photo: "mombasa-port",
-      dispatch: "kenya-ebola-free",
+      dispatch: "ebola",
       title: "Counting to forty-two: how Kenya and Nigeria ended their imported Ebola outbreaks",
       story: "Kenya's Ministry of Health declared the country's Ebola outbreak over on 23 December, after 42 consecutive days without a new confirmed case. Kenya recorded nine confirmed cases, two deaths and seven recoveries, all linked to one chain of transmission, and traced all 135 identified contacts, with no evidence of community transmission; its first case, confirmed on 6 October, was a Kenyan who had returned from DR Congo via Uganda, Al Jazeera reported. Kenya will keep enhanced surveillance for 90 more days at points of entry, health facilities and communities. On 7 December Nigeria declared its outbreak over, 42 days after its only confirmed patient, a woman who had travelled from Uganda via Addis Ababa, was evacuated to Switzerland on 26 October; she developed symptoms on 7 October, NCDC was notified of the suspected case on 19 October, and all 62 contacts completed monitoring without testing positive, Premium Times reported. ECDC said that the outbreak in Uganda has ended.",
       why: "Imported cases test the surveillance and contact tracing behind a country's points of entry: both of these outbreaks began with one traveller, and Kenya's 90 days of extra checks at its points of entry are border health in practice.",
