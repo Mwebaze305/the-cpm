@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-28",
+  updated: "2026-12-29",
   items: {
     "gallabat-displacement": {
       dept: "gov", focus: "health", contested: true,
@@ -26,7 +26,7 @@ window.CPM_DESK_QUESTIONS = {
     "lmc-leaders-guilin": {
       dept: "gov", focus: "rivers",
       questions: [
-        "The fifth Lancang–Mekong Cooperation Leaders' Meeting is to discuss cooperation including environmental protection. What does the meeting's final declaration or action plan say about the Mekong's water, data sharing and pollution?",
+        "The six Lancang–Mekong leaders adopted nine documents in Guilin on 28 December, including the Guilin Declaration and a leaders' statement on managing Mekong water resources. What do these documents say about the Mekong's water, data sharing and pollution, and how will they be followed up?",
         "How do the Lancang–Mekong Cooperation and the Mekong River Commission divide their work on the river, and which of them do member governments use when a pollution problem crosses a border?",
         "What has worked in the Nile Basin Initiative or the Lake Victoria Basin Commission to bring upstream and downstream countries to the same table, and could it work under the Lancang–Mekong framework?"
       ]
