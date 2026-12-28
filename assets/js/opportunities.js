@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-12-26",
+  updated: "2026-12-29",
   items: [
     {
       id: "exchange-of-notes",
@@ -127,7 +127,7 @@ window.CPM_OPPORTUNITIES = {
         th: "นักวิจัยและผู้ปฏิบัติงานด้านภูมิภาคแม่น้ำโขง อาเซียน หรือความสัมพันธ์สหภาพยุโรป–แม่โขง ผู้เข้าร่วมออกค่าเดินทางและที่พักเอง",
         sw: "Watafiti na wataalamu wanaoshughulikia kanda ya Mekong, ASEAN au uhusiano wa EU na Mekong. Washiriki hulipia usafiri na malazi yao wenyewe."
       },
-      checked: "2026-12-22"
+      checked: "2026-12-29"
     },
     {
       id: "codesria-university-2027",
@@ -263,7 +263,7 @@ window.CPM_OPPORTUNITIES = {
         th: "ผู้มีสัญชาติแอฟริกันที่จบปริญญาเอกในสาขาที่เกี่ยวข้อง อายุไม่เกิน 35 ปี ณ วันที่สมัคร (อาจได้รับการยกเว้นเรื่องอายุ ดูประกาศรับสมัคร)",
         sw: "Raia wa nchi za Afrika wenye shahada ya uzamivu katika fani husika, wenye umri wa miaka 35 au chini wakati wa kuomba (msamaha wa umri unawezekana; angalia tangazo)."
       },
-      checked: "2026-12-26"
+      checked: "2026-12-29"
     },
     {
       id: "hfg-african-fellows-2027",
@@ -345,7 +345,7 @@ window.CPM_OPPORTUNITIES = {
         th: "นักวิจัยและนักศึกษาที่ศึกษาเกี่ยวกับเอเชียตะวันออกเฉียงใต้หรือภูมิภาคอื่นของโลก หน้าเว็บไม่ได้จำกัดสัญชาติหรือถิ่นที่อยู่",
         sw: "Watafiti na wanafunzi ambao kazi zao zinahusu Kusini-Mashariki mwa Asia au kanda nyingine za dunia; ukurasa hauweki kikomo cha uraia au makazi."
       },
-      checked: "2026-12-17"
+      checked: "2026-12-29"
     },
     {
       id: "stias-iso-lomso-2027",

@@ -33,7 +33,7 @@
    outlines and briefs are suggestions the team edits. Proposals whose
    deadline has passed hide themselves. English only. */
 window.CPM_DESK_PROPOSALS = {
-  updated: "2026-12-26",
+  updated: "2026-12-29",
   items: [
     {
       id: "aseas-2027",
@@ -115,7 +115,7 @@ window.CPM_DESK_PROPOSALS = {
         { title: "Who tests a shared river?", angle: "What has worked in the Nile Basin or the Great Lakes to share water data between neighbours, and could it work on the Kok and Sai?" }
       ],
       link: "https://www.seaga.org/news/international-conference-2027/",
-      checked: "2026-12-14"
+      checked: "2026-12-29"
     },
     {
       id: "nus-stanford-sea-2027",
@@ -240,7 +240,7 @@ window.CPM_DESK_PROPOSALS = {
         { title: "Corridors for trucks, not for workers?", angle: "What do migrant workers on the Mekong's cross-border corridors need, and what could East Africa's one-stop border posts teach the Mekong?" }
       ],
       link: "https://www.paragoniu.edu.kh/call-for-papers-2nd-international-conference/",
-      checked: "2026-12-14"
+      checked: "2026-12-29"
     },
     {
       id: "utrecht-migration-2027",

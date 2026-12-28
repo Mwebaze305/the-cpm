@@ -18,7 +18,7 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-28",
+  updated: "2026-12-29",
   items: [
     {
       id: "fleeing-gallabat",
@@ -55,16 +55,16 @@ window.CPM_IDEAS = {
     },
     {
       id: "six-leaders-one-river",
-      date: "2026-12-23",
+      date: "2026-12-28",
       for: ["aaron"],
       focus: "rivers",
       photo: "golden-triangle",
       dispatch: "lmc-leaders-guilin",
       title: "Six leaders, one river: the Lancang–Mekong summit in Guilin",
-      story: "China's Premier, Li Qiang, and Thailand's prime minister, Anutin Charnvirakul, will co-chair the fifth Lancang–Mekong Cooperation Leaders' Meeting in Guilin, in China's Guangxi region, from 27 to 29 December, China's foreign ministry said on 23 December; the leaders of Cambodia, Laos, Myanmar and Viet Nam will attend at China's invitation. The meeting will take stock of progress and discuss cooperation in political security, economic and trade connectivity, innovation-driven development, environmental protection and people-to-people exchanges.",
+      story: "The leaders of Cambodia, China, Laos, Myanmar, Thailand and Viet Nam met in Guilin on 28 December for the fifth Lancang–Mekong Cooperation Leaders' Meeting, the group's tenth anniversary, and adopted nine documents, including the Guilin Declaration, a concept paper on \"LMC 2.0\" and leaders' statements on managing Mekong water resources, clean air and cross-border crime, The Nation Thailand reported. China's Premier, Li Qiang, co-chair with Thailand's prime minister, Anutin Charnvirakul, said China would strengthen comprehensive governance of river basin water resources, according to China's account of the meeting. Thailand handed its co-chairmanship to Viet Nam.",
       why: "The LMC is one of the forums through which the governments that share the Mekong deal with one another, which bears on intergovernmental relations, partnerships and shared rivers.",
       angles: [
-        "What the meeting's final documents commit the six governments to on the river, and how those commitments will be followed up.",
+        "What the leaders' statement on Mekong water resources and the Guilin Declaration commit the six governments to, and how those commitments will be followed up.",
         "How the LMC's work on the river sits beside that of the Mekong River Commission, and whether pollution that crosses borders, such as in the Kok and Sai rivers covered in another dispatch, comes up.",
         "What has worked in the Nile Basin, for example through the Nile Basin Initiative, to keep upstream and downstream governments talking, and could it work on the Mekong?"
       ],
@@ -74,14 +74,14 @@ window.CPM_IDEAS = {
         "From Guilin to the Golden Triangle: Following a Summit Down the Mekong"
       ],
       outline: [
-        "What the summit is and who attends",
+        "What the summit is and who attended",
         "What the governments agreed",
         "How it fits with the Mekong River Commission",
         "What should be done"
       ],
       sources: [
-        { name: "China's Ministry of Foreign Affairs (spokesperson Guo Jiakun)", date: "2026-12-23", url: "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261223_12085118.html" },
-        { name: "VietnamPlus (Viet Nam's foreign ministry)", date: "2026-12-23", url: "https://en.vietnamplus.vn/pm-le-minh-hung-to-attend-5th-mekonglancang-cooperation-leaders-meeting-in-china-post357765.vnp" }
+        { name: "The Nation Thailand", date: "2026-12-28", url: "https://www.nationthailand.com/news/asean/40075154" },
+        { name: "Chinese Embassy in Sierra Leone (China's account of the meeting)", date: "2026-12-28", url: "https://sl.china-embassy.gov.cn/eng/zgyw/202612/t20261228_12087557.htm" }
       ]
     },
     {
