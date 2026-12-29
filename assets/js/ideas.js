@@ -48,6 +48,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "Al Jazeera (IOM)", date: "2026-12-29", url: "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf" },
         { name: "Al Jazeera (IOM, Anadolu)", date: "2026-12-27", url: "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border" },
         { name: "The New Arab (UN humanitarian coordinator, IOM)", date: "2026-12-27", url: "https://www.newarab.com/news/sudan-declares-ethiopia-aggressor-thousands-flee-fighting" },
         { name: "Al Jazeera", date: "2026-12-26", url: "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of" }

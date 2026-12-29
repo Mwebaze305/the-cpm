@@ -18,7 +18,7 @@ window.CPM_DESK_QUESTIONS = {
     "gallabat-displacement": {
       dept: "gov", focus: "health", contested: true,
       questions: [
-        "IOM says an estimated 4,975 people left Gallabat on 25 December, at least 3,550 more were displaced in Gedaref over the next two days, and about 8,300 have been displaced from Basunda since 5 December. What do IOM's displacement tracking reports say about where they went, and what aid has reached them?",
+        "IOM says an estimated 4,975 people left Gallabat on 25 December, it later counted at least 3,550 more displaced in Gedaref over two days, and about 8,300 have been displaced from Basunda since 5 December. What do IOM's displacement tracking reports say about where they went, and what aid has reached them?",
         "The UN warns that the fighting threatens more than 55,000 refugees and 150,000 displaced people already in Gedaref, and people are fleeing into Ethiopia's Aftit camp. How are refugees protected when fighting reaches the area that hosts them, and what do UNHCR's reports say about relocating them?",
         "What has worked on the Thai–Myanmar border to shelter people who flee fighting across a border and help them return safely, and could it help on the Sudan–Ethiopia border?"
       ]
