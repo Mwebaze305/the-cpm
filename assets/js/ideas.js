@@ -18,7 +18,7 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-29",
+  updated: "2026-12-30",
   items: [
     {
       id: "fleeing-gallabat",
@@ -28,7 +28,7 @@ window.CPM_IDEAS = {
       photo: "khartoum-confluence",
       dispatch: "gallabat-displacement",
       title: "Fleeing Gallabat: when a border war reaches a region that already hosts refugees",
-      story: "An estimated 4,975 people left the border town of Gallabat, in Gedaref state's Basunda locality, on 25 December, IOM said, Al Jazeera reported; 5,750 people have been displaced in Basunda since 5 December, and about 500 more fled Douka, in East Gallabat locality, according to Radio Dabanga. On 27 December the UN's humanitarian coordinator for Sudan, Denise Brown, said thousands of civilians had fled the violence over the past few days and warned that the fighting threatened more than 55,000 refugees and 150,000 displaced people already in Gedaref, The New Arab reported. A resident of Aftit refugee camp in Ethiopia, about 30 km inland from Metema, told Al Jazeera that hundreds had fled further into Ethiopia, some wounded, and Sudanese authorities closed the Gallabat crossing, a major trade route, indefinitely.",
+      story: "IOM said at least 3,550 more people were displaced over two days from towns and villages in Gedaref state, mostly Basunda and eight neighbouring villages, Al Jazeera reported on 29 December; about 8,300 people have been displaced from Basunda since 5 December. Earlier, an estimated 4,975 people left the border town of Gallabat, in Gedaref state's Basunda locality, on 25 December, IOM said, Al Jazeera reported; 5,750 people have been displaced in Basunda since 5 December, and about 500 more fled Douka, in East Gallabat locality, according to Radio Dabanga. On 27 December the UN's humanitarian coordinator for Sudan, Denise Brown, said thousands of civilians had fled the violence over the past few days and warned that the fighting threatened more than 55,000 refugees and 150,000 displaced people already in Gedaref, The New Arab reported. A resident of Aftit refugee camp in Ethiopia, about 30 km inland from Metema, told Al Jazeera that hundreds had fled further into Ethiopia, some wounded, and Sudanese authorities closed the Gallabat crossing, a major trade route, indefinitely.",
       why: "Gedaref already hosts refugees and displaced people, so new fighting at the border tests how hosting areas protect people on the move, which bears on migration, humanitarian support and displacement in Sudan.",
       angles: [
         "Where the people who left Gallabat and Douka have gone, and what IOM's and UNHCR's reports say about the aid reaching them.",
@@ -48,6 +48,7 @@ window.CPM_IDEAS = {
         "What should be done"
       ],
       sources: [
+        { name: "Al Jazeera (IOM)", date: "2026-12-29", url: "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf" },
         { name: "Al Jazeera (IOM, Anadolu)", date: "2026-12-27", url: "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border" },
         { name: "The New Arab (UN humanitarian coordinator, IOM)", date: "2026-12-27", url: "https://www.newarab.com/news/sudan-declares-ethiopia-aggressor-thousands-flee-fighting" },
         { name: "Al Jazeera", date: "2026-12-26", url: "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of" }
