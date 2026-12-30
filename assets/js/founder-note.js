@@ -19,7 +19,7 @@ window.CPM_FOUNDER_NOTE = {
         { ul: [
           "names its sources, so that you can check them;",
           "is reviewed before it is published, and corrected openly if we get something wrong;",
-          "takes no political side and does not speak for any government or institution;",
+          "takes no political side and does not speak for any institution;",
           "treats all three regions, and everyone who writes with us, as equals."
         ] },
         { p: "Trust is not given once. Each letter, each dispatch and each briefing has to earn it again. If we fall short, tell us." }
