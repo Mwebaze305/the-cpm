@@ -242,4 +242,4 @@ tools/photos/            photo captions and the Commons tool
 
 ---
 
-The Credence Letters is an independent think tank. It takes no institutional positions and does not speak for any government or institution.
+The Credence Letters is an independent think tank. It takes no institutional positions and does not speak for any institution.

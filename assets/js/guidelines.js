@@ -24,7 +24,7 @@ window.CPM_GUIDELINES = {
     },
     {
       h: "4. Be fair",
-      p: ["Report what each side says and what the evidence shows. We take no institutional positions: your conclusions are your own, and you speak for no government or institution."]
+      p: ["Report what each side says and what the evidence shows. We take no institutional positions: your conclusions are your own, and you speak for no institution."]
     },
     {
       h: "5. End with what should be done",
