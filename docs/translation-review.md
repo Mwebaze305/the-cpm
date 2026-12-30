@@ -1,3 +1,43 @@
+# Translations to check (pull request of 30 December 2026: partners and funders)
+
+The site now welcomes partners and funders. Same rules as below: the English prevails; fix a line in `assets/js/i18n/fr.js`, `th.js` or `sw.js`, then tick it off.
+
+### `about.fund.2.t`
+- EN: We take no institutional positions and do not speak for any institution. We welcome partners and funders, and we publish who they are.
+- [ ] FR: Nous ne prenons aucune position institutionnelle et ne parlons au nom d'aucune institution. Nous accueillons volontiers partenaires et bailleurs de fonds, et nous publions leurs noms.
+- [ ] TH: เราไม่มีจุดยืนในนามองค์กร และไม่ได้พูดในนามของสถาบันใด เรายินดีต้อนรับพันธมิตรและผู้ให้ทุน และเราเปิดเผยว่าพวกเขาคือใคร
+- [ ] SW: Hatuchukui msimamo wa kitaasisi na hatuzungumzi kwa niaba ya taasisi yoyote. Tunawakaribisha washirika na wafadhili, na tunachapisha wao ni nani.
+
+### `std.fund.h`
+- EN: Partners and funding
+- [ ] FR: Partenaires et financement
+- [ ] TH: พันธมิตรและแหล่งเงินทุน
+- [ ] SW: Washirika na ufadhili
+
+### `std.fund.1`
+- EN: We welcome partners and funders, and we publish who they are.
+- [ ] FR: Nous accueillons volontiers partenaires et bailleurs de fonds, et nous publions leurs noms.
+- [ ] TH: เรายินดีต้อนรับพันธมิตรและผู้ให้ทุน และเราเปิดเผยว่าพวกเขาคือใคร
+- [ ] SW: Tunawakaribisha washirika na wafadhili, na tunachapisha wao ni nani.
+
+### `std.fund.2`
+- EN: This page will name every partner and funder, with the amount each funder gives and what it pays for. There are no funders yet: our team volunteers its time.
+- [ ] FR: Cette page nommera chaque partenaire et chaque bailleur, avec le montant versé par chaque bailleur et ce qu'il finance. Il n'y a pas encore de bailleur : notre équipe donne de son temps bénévolement.
+- [ ] TH: หน้านี้จะระบุชื่อพันธมิตรและผู้ให้ทุนทุกราย พร้อมจำนวนเงินที่ผู้ให้ทุนแต่ละรายมอบให้และสิ่งที่เงินนั้นใช้สนับสนุน ขณะนี้ยังไม่มีผู้ให้ทุน ทีมงานของเราอาสาสละเวลาทำงาน
+- [ ] SW: Ukurasa huu utamtaja kila mshirika na kila mfadhili, pamoja na kiasi anachotoa kila mfadhili na kile kinachofadhiliwa. Bado hakuna wafadhili: timu yetu inajitolea muda wake.
+
+### `std.fund.3`
+- EN: We do not accept money from a source we cannot identify, or money that comes with conditions on what we find or publish. Funders have no say over our conclusions.
+- [ ] FR: Nous n'acceptons pas d'argent d'une source que nous ne pouvons pas identifier, ni d'argent assorti de conditions sur ce que nous constatons ou publions. Les bailleurs n'ont aucun droit de regard sur nos conclusions.
+- [ ] TH: เราไม่รับเงินจากแหล่งที่ระบุตัวตนไม่ได้ หรือเงินที่มีเงื่อนไขต่อสิ่งที่เราค้นพบหรือเผยแพร่ ผู้ให้ทุนไม่มีสิทธิ์กำหนดข้อสรุปของเรา
+- [ ] SW: Hatupokei fedha kutoka chanzo tusichoweza kukitambua, wala fedha zenye masharti juu ya tunachogundua au kuchapisha. Wafadhili hawana sauti juu ya hitimisho letu.
+
+### `footer.funders`
+- EN: Partners and funders
+- [ ] FR: Partenaires et bailleurs
+- [ ] TH: พันธมิตรและผู้ให้ทุน
+- [ ] SW: Washirika na wafadhili
+
 # Translations to check (pull request of 10 November 2026: team pages)
 
 Three lines changed because dispatches left the public site and experts now approve pieces. Same rules as below: the English prevails; fix a line in `assets/js/i18n/fr.js`, `th.js` or `sw.js`, then tick it off.
