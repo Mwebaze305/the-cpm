@@ -16,7 +16,7 @@
    Rules: list only calls whose details were checked on the organiser's page or
    a reliable listing; never guess a deadline. */
 window.CPM_OPPORTUNITIES = {
-  updated: "2026-12-29",
+  updated: "2026-12-31",
   items: [
     {
       id: "exchange-of-notes",
@@ -399,7 +399,7 @@ window.CPM_OPPORTUNITIES = {
         th: "นักวิทยาศาสตร์และผู้ประกอบวิชาชีพช่วงต้นที่เกิดหรืออาศัยอยู่ในแอฟริกา อายุไม่เกิน 35 ปี มีปริญญาโทในสาขาที่เกี่ยวข้อง (ได้รับภายในเดือนกรกฎาคม 2027) มีประสบการณ์ด้านวิจัย นวัตกรรม หรืออุตสาหกรรมอย่างน้อยสามปี และใช้ภาษาอังกฤษหรือฝรั่งเศสได้คล่อง",
         sw: "Wanasayansi na wataalamu walio mwanzoni mwa taaluma, waliozaliwa au wanaoishi Afrika, wenye umri wa miaka 35 au chini, wenye shahada ya uzamili katika fani husika (iliyotolewa kufikia Julai 2027), uzoefu wa angalau miaka mitatu wa utafiti, ubunifu au viwanda, na wanaozungumza Kiingereza au Kifaransa kwa ufasaha."
       },
-      checked: "2026-12-18"
+      checked: "2026-12-31"
     },
     {
       id: "utrecht-migration-2027",

@@ -18,8 +18,73 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-30",
+  updated: "2026-12-31",
   items: [
+    {
+      id: "forty-arrests",
+      date: "2026-12-23",
+      for: ["albert", "ohn"],
+      focus: "health",
+      photo: "bukavu",
+      dispatch: "burundi-banyamulenge-arrests",
+      title: "Forty arrests and no judge: Banyamulenge refugees in Burundi",
+      story: "UN human rights experts said on 22 December that about 40 Banyamulenge refugees, including 10 religious leaders, had been arrested in Burundi by intelligence and police officers since September 2026, and that none had been brought before a judge, Mirage News reported, reproducing the OHCHR release. On 9 October, 13 handcuffed detainees were shown to the media, accused of spying for Rwanda and of links to armed groups; the whereabouts of at least one person are unknown, and at least three places of worship have been closed or suspended, KT Press reported. The experts asked Burundi to clarify the fate of the missing, release anyone detained arbitrarily, give detainees access to judges, lawyers, families, medical care and UNHCR, and respect the principle of non-refoulement. No response from Burundi's government was reported in these sources. UNHCR reports new arrivals in Burundi from South Kivu since early December.",
+      why: "The case bears on how host countries protect refugees during a conflict that crosses borders, which touches migration and humanitarian support, security and conflict resolution, and hosting refugees for years in the Great Lakes.",
+      angles: [
+        "What the UN experts asked of Burundi, and what international and African refugee law require of a host state that suspects refugees of security links.",
+        "How arrests and closures of places of worship affect refugees' access to community and humanitarian support.",
+        "What has worked in Uganda's settlements or on the Thai–Myanmar border to protect refugees from arbitrary arrest while host governments address security concerns, and could it work in Burundi?"
+      ],
+      titles: [
+        "Forty Arrests and No Judge: Banyamulenge Refugees in Burundi",
+        "Refuge Without Protection? Burundi's Detained Banyamulenge",
+        "Fled the War, Held in Exile: What the UN Experts Asked of Burundi"
+      ],
+      outline: [
+        "What the UN experts reported",
+        "What refugee law asks of host states",
+        "Effects on refugees and their communities",
+        "What has worked elsewhere",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Mirage News (OHCHR, UN human rights experts)", date: "2026-12-22", url: "https://www.miragenews.com/un-experts-denounce-arrests-ethnic-profiling-of-1799082/" },
+        { name: "KT Press (UN human rights experts)", date: "2026-12-22", url: "https://www.ktpress.rw/2026/12/un-experts-raise-alarm-over-arrests-ethnic-profiling-of-banyamulenge-refugees-in-burundi/" },
+        { name: "UNHCR (Burundi flash update)", date: "2026-12-25", url: "https://data.unhcr.org/en/documents/details/125366" }
+      ]
+    },
+    {
+      id: "thirty-three-mines",
+      date: "2026-12-30",
+      for: ["badri", "aaron"],
+      focus: "rivers",
+      photo: "mae-sai-towns",
+      dispatch: "border-rivers",
+      title: "Thirty-three mines on the list: Thailand takes its river evidence to Myanmar",
+      story: "Thailand's prime minister, Anutin Charnvirakul, gave Myanmar's military leader, Min Aung Hlaing, a Thai report identifying 33 mining sites, and proposed suspending operations at mines suspected of causing cross-border river pollution, at a meeting in China on 28 December, a Thai government spokesman, Ekkapob Pianpises, said; Thailand also proposed joint water-quality monitoring, six testing sites in Myanmar and automatic monitoring stations, DVB (Reuters) reported on 30 December. No response from Myanmar was reported. Earlier, The Nation reported that China agreed on 18 December to follow up three Thai proposals about 50 mines in Myanmar, 33 on the Sai and 17 on the Kok, and that Thailand had proposed suspending suspected mining for at least six months if joint tests confirm arsenic above the standard.",
+      why: "Turning test results into a report another government can act on is a question of public administration and of relations between governments, and it bears on how neighbours govern a shared, polluted river.",
+      angles: [
+        "What Thailand's report and proposals ask for, and how joint monitoring and suspensions would be decided and checked.",
+        "How evidence on cross-border pollution moves between agencies and governments, and which forums carry it.",
+        "What has worked on Lake Victoria or in the Nile Basin to share water-quality data across borders and act on it, and could it work on the Kok and Sai rivers?"
+      ],
+      titles: [
+        "Thirty-Three Mines on the List: Thailand Takes Its River Evidence to Myanmar",
+        "From Test Tube to Treaty Table: Evidence on the Kok and Sai",
+        "Six Stations Upstream: Can Joint Monitoring Clean a Border River?"
+      ],
+      outline: [
+        "What Thailand handed over, and what it proposed",
+        "How joint monitoring would work",
+        "The forums that carry the issue",
+        "What has worked elsewhere",
+        "What should be done"
+      ],
+      sources: [
+        { name: "DVB (Reuters), Thai government spokesman", date: "2026-12-30", url: "https://english.dvb.no/thailand-hands-myanmar-report-on-33-sites-tied-to-river-pollution/" },
+        { name: "The Nation Thailand (Thai Deputy Prime Minister)", date: "2026-12-18", url: "https://www.nationthailand.com/news/general/40074789" }
+      ]
+    },
     {
       id: "fleeing-gallabat",
       date: "2026-12-27",
@@ -564,71 +629,6 @@ window.CPM_IDEAS = {
         { name: "Radio Okapi", date: "2026-12-03", url: "https://www.radiookapi.net/2026/12/03/actualite/securite/combats-fardc-frn-les-prix-galopent-sur-le-marche-duvira" },
         { name: "Radio Okapi", date: "2026-12-01", url: "https://www.radiookapi.net/2026/12/01/actualite/securite/combats-frn-fardc-dans-la-ruzizi-des-milliers-de-deplaces-se" },
         { name: "Actualité.cd (OCHA)", date: "2026-11-12", url: "https://actualite.cd/2026/11/12/rdc-la-suite-dintenses-combats-au-sud-kivu-plus-de-323-000-deplaces-enregistres-en" }
-      ]
-    },
-    {
-      id: "kordofan-again",
-      date: "2026-12-18",
-      for: ["albert", "ohn"],
-      focus: "peace",
-      photo: "khartoum-confluence",
-      dispatch: "kordofan-displacement",
-      title: "Fleeing time and again: Kordofan's displaced families",
-      story: "The war in Sudan has forcibly displaced 11.4 million people since 15 April 2023, according to UNHCR's latest weekly report, Sudan Tribune reported on 18 December. RSF raids on villages in the Al-Mureib area of South Kordofan killed at least 14 civilians and drove thousands of villagers westwards towards Al-Abbasiya Tagali, military and government sources told Al Jazeera on 8 December. More than 383,000 people have fled Sudan's Kordofan region in the past year, and renewed insecurity forced a further 15,000 to flee in November alone, IOM said on 26 November, UN News reported. Nearly nine in ten of those uprooted came from West Kordofan, including more than 12,700 people from Abu Zabad locality. IOM's chief of mission in Sudan, Mohamed Refaat, said families across Kordofan \"are being forced to flee time and again\", and called for greater protection of civilians and more humanitarian access. FAO and WFP said on 27 November that up to 13 areas in North Darfur and South Kordofan could face famine conditions by January 2027. In Blue Nile state, IOM said on 8 December, more than 257,000 people have been forced from their homes since the start of the year, more than double the nearly 120,000 recorded in mid-October, and thousands of families have sought safety in 16 localities in four other states, UN News reported.",
-      why: "Repeated displacement tests how humanitarian and community support reaches people who keep moving, and how security and conflict shape where they can go, in a war whose effects cross Sudan's borders.",
-      angles: [
-        "Follow what repeated displacement means for a family's shelter, food and services, using IOM's figures for Kordofan.",
-        "Set out what IOM and the UN agencies say is needed, protection, access and funding, and what stands in the way of each.",
-        "What has helped families displaced again and again keep access to support, in the Great Lakes or on the Thai–Myanmar border, and could it work in Kordofan?"
-      ],
-      titles: [
-        "Fleeing Time and Again: Kordofan's Year on the Move",
-        "383,000 Departures: What Kordofan's Displaced Need",
-        "No Second Shelter: Repeated Displacement in West Kordofan"
-      ],
-      outline: [
-        "Who has fled, and from where",
-        "What repeated displacement costs a family",
-        "Famine warnings for Kordofan and Darfur",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Sudan Tribune (UNHCR)", date: "2026-12-18", url: "https://sudantribune.com/article/322491" },
-        { name: "UN News (IOM)", date: "2026-12-09", url: "https://news.un.org/en/story/2026/12/1168971" },
-        { name: "Al Jazeera (OCHA, military and government sources)", date: "2026-12-08", url: "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee" },
-        { name: "UN News (IOM, FAO, WFP)", date: "2026-11-27", url: "https://news.un.org/en/story/2026/11/1168893" }
-      ]
-    },
-    {
-      id: "tigray-border-front",
-      date: "2026-12-11",
-      for: ["ohn"],
-      focus: "peace",
-      photo: "au-addis",
-      dispatch: "ethiopia-tigray-border",
-      title: "Near Badme again: fighting on Ethiopia's border with Eritrea",
-      story: "Ethiopian military and allied forces unlawfully shelled the towns of Alamata and Maichew, in Southern Tigray, during fighting with TPLF forces in late September, killing and wounding at least 62 civilians, Human Rights Watch said on 11 December, calling on Ethiopian authorities to investigate. Clashes between Ethiopian federal forces and Tigrayan troops have been reported near the Eritrean border, in Gual Gemhalo and Nafra, Ethiopia Observer reported on 28 November. Citing ACLED, it said federal forces took control of Gual Gemhalo, between Shiraro and Badme, on 26 November, and that Ethiopian drones struck suspected Eritrean positions near Badme on 12 November, prompting Eritrean artillery fire. Fighting in Tigray resumed in September, undermining the November 2022 Pretoria agreement, Anadolu Agency reported; Ethiopia and Eritrea have reinforced their forces along their shared border, and Prime Minister Abiy Ahmed accused Eritrea of arming groups hostile to his government while dismissing claims that Ethiopia intended to invade.",
-      why: "Fighting near a border that two governments once went to war over is a question of intergovernmental relations, peace agreements and conflict resolution in the Nile Basin.",
-      angles: [
-        "Set out what the Pretoria agreement provided for, and which parts the sources say the renewed fighting has undermined.",
-        "Map the reported clashes, the shelling of Alamata and Maichew that Human Rights Watch documented, and what each side has said, without taking a side.",
-        "What has helped keep tensions between neighbouring governments from becoming open war, in the Great Lakes or in Southeast Asia, and could it apply here?"
-      ],
-      titles: [
-        "Near Badme Again: Ethiopia, Eritrea and a Fragile Border",
-        "After Pretoria: Fighting Returns to Tigray's Northern Edge",
-        "One Border, Two Armies, a Peace Deal Under Strain"
-      ],
-      outline: [
-        "What has been reported along the border",
-        "What the Pretoria agreement set out",
-        "What neighbours and mediators can do",
-        "What should be done"
-      ],
-      sources: [
-        { name: "Human Rights Watch", date: "2026-12-11", url: "https://www.hrw.org/news/2026/12/11/ethiopia-unlawful-shelling-kills-civilians-in-southern-tigray" },
-        { name: "Ethiopia Observer (ACLED, BBC Amharic)", date: "2026-11-28", url: "https://www.ethiopiaobserver.com/2026/11/28/fighting-intensifies-near-eritrean-border-between-federal-forces-tigrayan-troops/" },
-        { name: "Anadolu Agency", date: "2026-11-28", url: "https://www.aa.com.tr/en/africa/fighting-intensifies-between-ethiopian-federal-forces-tigrayan-troops-near-eritrean-border/4141394" }
       ]
     },
     {

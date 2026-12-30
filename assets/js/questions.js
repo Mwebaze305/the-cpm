@@ -13,8 +13,16 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-30",
+  updated: "2026-12-31",
   items: {
+    "burundi-banyamulenge-arrests": {
+      dept: "gov", focus: "health", contested: true,
+      questions: [
+        "UN human rights experts say about 40 Banyamulenge refugees, including 10 religious leaders, have been arrested in Burundi since September 2026 and none has been brought before a judge. What do UNHCR's and OHCHR's published reports say about the legal protection of refugees in Burundi and about access to detained refugees?",
+        "The experts asked Burundi to respect the principle of non-refoulement and to give detainees access to UNHCR. What does the 1951 Refugee Convention, and the OAU's 1969 Refugee Convention, require of a host state when it suspects refugees of security links, and how have courts or regional bodies applied these rules?",
+        "What has worked in Uganda's settlements or on the Thai–Myanmar border to protect refugees from arbitrary arrest while host governments address security concerns, and could it work in Burundi?"
+      ]
+    },
     "gallabat-displacement": {
       dept: "gov", focus: "health", contested: true,
       questions: [
@@ -69,22 +77,6 @@ window.CPM_DESK_QUESTIONS = {
         "The Security Council extended the Sudan sanctions regime for two months on 11 December, without the proposed limits on drone supplies. What does the regime cover, how has it been renewed since 2005, and what have the Panel of Experts' published reports said about enforcement?",
         "Sudan's army says drones from Ethiopia hit Gedaref on 22 and 23 December and that the RSF attacked from Ethiopia on 25 December, when the Gallabat crossing was closed; Ethiopia's prime minister had pledged on 24 December that no attack would come from Ethiopian territory, and Ethiopia denies supporting the RSF. What do UN and humanitarian reports say about civilians, displacement and cross-border movement at Gallabat and elsewhere on this border?",
         "What has worked to monitor arms embargoes or to ease tensions between neighbouring governments in the Great Lakes, for example through the ICGLR, or in Southeast Asia through ASEAN, and could it work between Sudan and Ethiopia?"
-      ]
-    },
-    "kordofan-displacement": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "UNHCR's latest weekly report counts 11.4 million people displaced by Sudan's war, with 1.5 million new arrivals in Egypt, 94,309 in Uganda and 77,219 in Ethiopia, and is reported to be lower than earlier estimates. How is this figure built, and what explains the difference from earlier ones?",
-        "FAO and WFP say up to 13 areas in North Darfur and South Kordofan could face famine conditions by January 2027. What early warning and anticipatory action is planned for those areas, and how is it funded?",
-        "What has helped families displaced again and again keep access to food and services, in the Great Lakes or on the Thai–Myanmar border, and could any of it work in Kordofan?"
-      ]
-    },
-    "ethiopia-tigray-border": {
-      dept: "gov", focus: "peace", contested: true,
-      questions: [
-        "What did the November 2022 Pretoria agreement provide for, and which of its mechanisms for monitoring and dialogue are still in place?",
-        "Which regional and international bodies have spoken on the renewed fighting in northern Ethiopia and along the Ethiopia–Eritrea border, and what have they proposed?",
-        "What has helped keep tensions between neighbouring governments from turning into open war, in the Great Lakes or in Southeast Asia, and could any of it apply to Ethiopia and Eritrea?"
       ]
     },
     "ebola": {
