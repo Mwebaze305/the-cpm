@@ -387,6 +387,7 @@
   "std.ind.3": "Les membres de l'équipe écrivent à titre personnel. Leurs opinions sont les leurs, et non celles de leur employeur ou d'un gouvernement.",
   "std.fund.h": "Partenaires et financement",
   "std.fund.1": "Nous accueillons volontiers partenaires et bailleurs de fonds, et nous publions leurs noms.",
+  "std.fund.gov": "Le développement durable a besoin des gouvernements, et nous travaillons volontiers avec eux. Nos conclusions restent les nôtres.",
   "std.fund.2": "Cette page nommera chaque partenaire et chaque bailleur, avec le montant versé par chaque bailleur et ce qu'il finance. Il n'y a pas encore de bailleur : notre équipe donne de son temps bénévolement.",
   "std.fund.3": "Nous n'acceptons pas d'argent d'une source que nous ne pouvons pas identifier, ni d'argent assorti de conditions sur ce que nous constatons ou publions. Les bailleurs n'ont aucun droit de regard sur nos conclusions.",
   "std.q.h": "Sources et relecture",

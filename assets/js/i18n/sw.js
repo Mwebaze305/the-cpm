@@ -387,6 +387,7 @@
   "std.ind.3": "Wanatimu huandika kwa nafasi yao binafsi. Maoni yao ni yao wenyewe, si ya waajiri wao wala ya serikali yoyote.",
   "std.fund.h": "Washirika na ufadhili",
   "std.fund.1": "Tunawakaribisha washirika na wafadhili, na tunachapisha wao ni nani.",
+  "std.fund.gov": "Maendeleo endelevu yanahitaji serikali, na tuko tayari kushirikiana nazo. Hitimisho letu linabaki kuwa letu wenyewe.",
   "std.fund.2": "Ukurasa huu utamtaja kila mshirika na kila mfadhili, pamoja na kiasi anachotoa kila mfadhili na kile kinachofadhiliwa. Bado hakuna wafadhili: timu yetu inajitolea muda wake.",
   "std.fund.3": "Hatupokei fedha kutoka chanzo tusichoweza kukitambua, wala fedha zenye masharti juu ya tunachogundua au kuchapisha. Wafadhili hawana sauti juu ya hitimisho letu.",
   "std.q.h": "Ushahidi na mapitio",

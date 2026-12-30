@@ -1,3 +1,11 @@
+# Translations to check (30 December 2026: working with governments)
+
+### `std.fund.gov`
+- EN: Sustainable development needs governments, and we are glad to work with them. Our conclusions stay our own.
+- [ ] FR: Le développement durable a besoin des gouvernements, et nous travaillons volontiers avec eux. Nos conclusions restent les nôtres.
+- [ ] TH: การพัฒนาที่ยั่งยืนต้องอาศัยรัฐบาล และเรายินดีทำงานร่วมกับรัฐบาล โดยข้อสรุปยังคงเป็นของเราเอง
+- [ ] SW: Maendeleo endelevu yanahitaji serikali, na tuko tayari kushirikiana nazo. Hitimisho letu linabaki kuwa letu wenyewe.
+
 # Translations to check (pull request of 30 December 2026: partners and funders)
 
 The site now welcomes partners and funders. Same rules as below: the English prevails; fix a line in `assets/js/i18n/fr.js`, `th.js` or `sw.js`, then tick it off.

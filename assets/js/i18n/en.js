@@ -386,6 +386,7 @@
   "std.ind.3": "Team members write in a personal capacity. Their views are their own, not those of their employers or of any government.",
   "std.fund.h": "Partners and funding",
   "std.fund.1": "We welcome partners and funders, and we publish who they are.",
+  "std.fund.gov": "Sustainable development needs governments, and we are glad to work with them. Our conclusions stay our own.",
   "std.fund.2": "This page will name every partner and funder, with the amount each funder gives and what it pays for. There are no funders yet: our team volunteers its time.",
   "std.fund.3": "We do not accept money from a source we cannot identify, or money that comes with conditions on what we find or publish. Funders have no say over our conclusions.",
   "std.q.h": "Evidence and review",
