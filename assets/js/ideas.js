@@ -18,7 +18,7 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2026-12-31",
+  updated: "2027-01-01",
   items: [
     {
       id: "forty-arrests",
@@ -407,35 +407,34 @@ window.CPM_IDEAS = {
       ]
     },
     {
-      id: "twelve-per-cent",
-      date: "2026-12-11",
-      for: ["yidnekachew", "badri"],
-      focus: "trade",
-      photo: "mombasa-port",
-      dispatch: "eac-trade-barriers",
-      title: "Twelve per cent: why EAC countries trade so little with each other",
-      story: "At the East African Business Council's annual general meeting in Nairobi on 8 December, its outgoing vice-chair, Jas Bedi, said trade among EAC countries is about 12 per cent of their trade, against about 70 per cent in Europe and more than 55 per cent in Asia, The Standard reported. EABC's executive director, Ahmed Farah, cited a directive to eliminate 27 non-tariff barriers by 30 June 2026, and the gazetting of goods eligible for clearance under the Simplified Trade Regime at the Kobero–Kabanga border post between Burundi and Tanzania. Kenya's cabinet secretary Beatrice Askul Moe said doubling trade within the EAC needs action from governments and the private sector. On 7 and 8 December the EAC launched regional digital transformation and artificial intelligence strategies in Dar es Salaam; its Deputy Secretary General, Andrea Malueth, said \"the full potential of the EAC Common Market cannot be realised without digital integration\".",
-      why: "Trade within a region affects prices, jobs and incomes for traders and households near borders, and removing non-tariff barriers is a question of public policy and administration at each border post.",
+      id: "mines-on-the-line",
+      date: "2026-12-30",
+      for: ["aaron", "ohn"],
+      focus: "peace",
+      photo: "bangkok-river",
+      dispatch: "thai-cambodia-mines",
+      title: "3,162 explosive items: clearing the Thai–Cambodian border after the fighting",
+      story: "The Thailand Mine Action Centre (TMAC) said on 30 December that it recovered 3,162 explosive items along the Thai–Cambodian border in 2026: 2,907 anti-personnel landmines, four anti-vehicle mines and 251 pieces of unexploded ordnance, The Nation and Khaosod English reported. Clearance continues in Surin, Buri Ram, Si Sa Ket, Ubon Ratchathani, Sa Kaeo and Trat in the 2027 fiscal year. The Nation recalled that the two countries fought in July 2025 and for 20 days in December 2025, when more than half a million people were displaced on both sides, before a ceasefire on 27 December 2025, and that both sides agreed to a joint task force to speed up mine clearance.",
+      why: "Mine clearance after a border conflict touches security and conflict resolution, relations between two ASEAN governments and the return of displaced people, which are part of the peace and conflict focus area.",
       angles: [
-        "Which non-tariff barriers matter most to small traders at EAC border posts, and which of the 27 have been removed?",
-        "How the Simplified Trade Regime works at a post such as Kobero–Kabanga, and who administers it on each side.",
-        "What has worked in ASEAN to raise trade among its members or ease clearance at land borders such as Mae Sot, and could it work in the EAC?"
+        "What the TMAC figures show about where clearance has advanced, and what is still unknown about the land left to clear.",
+        "How a joint task force between two governments that fought in 2025 can work on mines while their border talks continue.",
+        "What has worked in one region, in Southeast Asia or in the Great Lakes and the Nile Basin, to clear mines along a border after fighting and help families return, and could it work in the other?"
       ],
       titles: [
-        "Twelve Per Cent: The Trade East Africa Leaves on the Table",
-        "Twenty-Seven Barriers and a Border Post at Kobero–Kabanga",
-        "What ASEAN's Border Posts Could Teach the EAC"
+        "3,162 Explosive Items: Clearing the Thai–Cambodian Border",
+        "Mines on the Line: What Follows the Ceasefire Between Thailand and Cambodia",
+        "Safe Ground First: Mine Clearance and Return on the Thai–Cambodian Border"
       ],
       outline: [
-        "How much EAC countries trade with each other",
-        "The barriers traders name",
-        "What has been promised, and by when",
-        "Lessons from ASEAN",
+        "What TMAC found in 2026",
+        "Mines, displacement and the 2025 fighting",
+        "Working together across a disputed border",
         "What should be done"
       ],
       sources: [
-        { name: "The Standard (East African Business Council)", date: "2026-12-11", url: "https://www.standardmedia.co.ke/business/article/2001564063/karera-takes-eabc-helm-pledges-action-on-barriers-to-regional-trade" },
-        { name: "The Standard (EAC Secretariat)", date: "2026-12-09", url: "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade" }
+        { name: "The Nation Thailand (Thailand Mine Action Centre)", date: "2026-12-30", url: "https://www.nationthailand.com/news/asean/40075242" },
+        { name: "Khaosod English (Thailand Mine Action Centre)", date: "2026-12-30", url: "https://www.khaosodenglish.com/news/international/2026/12/30/thailand-clears-over-3100-explosive-items-along-cambodian-border-in-2026/" }
       ]
     },
     {

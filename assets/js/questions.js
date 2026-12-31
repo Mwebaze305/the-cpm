@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2026-12-31",
+  updated: "2027-01-01",
   items: {
     "burundi-banyamulenge-arrests": {
       dept: "gov", focus: "health", contested: true,
@@ -95,12 +95,12 @@ window.CPM_DESK_QUESTIONS = {
         "What can the AU, the EAC and other mediators do when fighting resumes after a peace deal has been signed, and what has helped ceasefires hold elsewhere, in the Great Lakes or Southeast Asia?"
       ]
     },
-    "eac-trade-barriers": {
-      dept: "gov", focus: "trade", contested: false,
+    "thai-cambodia-mines": {
+      dept: "gov", focus: "peace", contested: true,
       questions: [
-        "The East African Business Council heard that trade among EAC countries is about 12 per cent of their trade. How is that share measured, and how has it changed since the EAC Common Market began?",
-        "EABC cited a directive to eliminate 27 non-tariff barriers by 30 June 2026 and new rules for the Simplified Trade Regime at the Kobero–Kabanga border post. What do EAC and EABC reports say about which barriers have been removed, and how small traders at such posts are affected?",
-        "What has worked in ASEAN to reduce non-tariff barriers or to ease clearance for small traders at land borders, for example at Mae Sot, and could it work at EAC border posts?"
+        "The Thailand Mine Action Centre says it recovered 3,162 explosive items along the Thai–Cambodian border in 2026, most of them anti-personnel landmines. What do TMAC's reports and the Landmine Monitor say about where the mines are, how much land remains to be cleared, and how residents of the six border provinces are affected?",
+        "The Nation says both sides agreed to a joint task force to speed up mine clearance after the ceasefire of 27 December 2025. What have the two governments published about this task force, and how does it fit with the mine-ban treaty's obligations on both countries?",
+        "What has worked in one region, in Southeast Asia or in the Great Lakes and the Nile Basin, to clear mines along a border after fighting and help displaced people return safely, and could it work in the other?"
       ]
     },
     "border-rivers": {
