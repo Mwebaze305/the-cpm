@@ -18,8 +18,39 @@
    suggestions only. Everything is copied into the expert's draft as editable
    text when they start writing. English only: the desk is in English. */
 window.CPM_IDEAS = {
-  updated: "2027-01-01",
+  updated: "2027-01-02",
   items: [
+    {
+      id: "a-month-without-fighting",
+      date: "2026-12-31",
+      for: ["aaron", "ohn"],
+      focus: "peace",
+      photo: "bukavu",
+      dispatch: "drc-south-kivu",
+      title: "A month without fighting? The Doha humanitarian pause in eastern DR Congo",
+      story: "DR Congo's government and the FRN, a rebel alliance that includes the M23, agreed during talks in Qatar to a month-long humanitarian pause, with hostilities to cease on all active fronts in eastern DR Congo from 10pm local time on 31 December, Al Jazeera (AP, Reuters) reported. Their joint statement, released in Doha, says the parties agree to \"facilitate humanitarian access and the free movement of people and their goods\"; parts of North and South Kivu are priority areas, the pause can be extended by agreement, and it does not cover Ituri. Qatar, the United States, Togo, Switzerland, the African Union, the UN and the International Conference on the Great Lakes Region helped broker it. The ICRC says 82 per cent of hospitals in North and South Kivu face shortages of medical supplies, and UN humanitarian chief Tom Fletcher said more than 665,000 people have fled fighting in South Kivu since November. The night before, residents of Uvira reported heavy gunfire; calm returned on the morning of 31 December, Africanews (AP) reported.",
+      why: "A pause agreed by two warring parties, with the AU, the ICGLR and outside states as brokers, is a test of intergovernmental mediation and of how aid can reach people in a conflict that crosses borders in the Great Lakes.",
+      angles: [
+        "Set out what the joint statement commits each side to, which areas it covers and leaves out, and who is meant to watch whether it holds.",
+        "Ask what aid agencies need during the month, from medical supplies for hospitals in the Kivus to safe roads for people and goods, and what would show the pause is working.",
+        "What has helped ceasefires and humanitarian pauses hold in Southeast Asia, for example on the Thai–Cambodian border, and could any of it help in eastern DR Congo?"
+      ],
+      titles: [
+        "Thirty Days in the Kivus: What the Doha Pause Promises",
+        "A Pause That Stops at Ituri",
+        "From Doha to Uvira: Will Aid Get Through?"
+      ],
+      outline: [
+        "What was agreed in Doha",
+        "Where the pause applies, and where it does not",
+        "What aid needs to reach people during the month",
+        "What should be done"
+      ],
+      sources: [
+        { name: "Al Jazeera (AP, Reuters), joint statement", date: "2026-12-31", url: "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting" },
+        { name: "Africanews (AP)", date: "2026-12-31", url: "https://www.africanews.com/2026/12/31/uvira-residents-describe-panic-after-overnight-gunfire-in-eastern-dr-congo/" }
+      ]
+    },
     {
       id: "forty-arrests",
       date: "2026-12-23",
@@ -56,7 +87,7 @@ window.CPM_IDEAS = {
     {
       id: "thirty-three-mines",
       date: "2026-12-30",
-      for: ["badri", "aaron"],
+      for: ["badri"],
       focus: "rivers",
       photo: "mae-sai-towns",
       dispatch: "border-rivers",
@@ -374,7 +405,7 @@ window.CPM_IDEAS = {
     {
       id: "assurances-at-the-border",
       date: "2026-12-25",
-      for: ["ohn", "aaron"],
+      for: ["ohn"],
       focus: "peace",
       photo: "khartoum-confluence",
       dispatch: "sudan-sanctions-ethiopia-border",
@@ -409,7 +440,7 @@ window.CPM_IDEAS = {
     {
       id: "mines-on-the-line",
       date: "2026-12-30",
-      for: ["aaron", "ohn"],
+      for: ["aaron"],
       focus: "peace",
       photo: "bangkok-river",
       dispatch: "thai-cambodia-mines",

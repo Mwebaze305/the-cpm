@@ -13,7 +13,7 @@
    department taken from its topic and a note that questions are on the way.
    English only: the team pages are in English. */
 window.CPM_DESK_QUESTIONS = {
-  updated: "2027-01-01",
+  updated: "2027-01-02",
   items: {
     "burundi-banyamulenge-arrests": {
       dept: "gov", focus: "health", contested: true,
@@ -26,8 +26,8 @@ window.CPM_DESK_QUESTIONS = {
     "gallabat-displacement": {
       dept: "gov", focus: "health", contested: true,
       questions: [
-        "IOM says an estimated 4,975 people left Gallabat on 25 December, it later counted at least 3,550 more displaced in Gedaref over two days, and about 8,300 have been displaced from Basunda since 5 December. What do IOM's displacement tracking reports say about where they went, and what aid has reached them?",
-        "The UN warns that the fighting threatens more than 55,000 refugees and 150,000 displaced people already in Gedaref, and people are fleeing into Ethiopia's Aftit camp. How are refugees protected when fighting reaches the area that hosts them, and what do UNHCR's reports say about relocating them?",
+        "The UN human rights office says more than 7,000 people have fled border villages in Sudan and at least 50,000 more risk displacement, and OCHA says about 9,500 people had been displaced from the locality since the recent escalation. What do IOM's displacement tracking reports say about where they went, and what aid has reached them?",
+        "The UN warns that the fighting threatens more than 55,000 refugees and 150,000 displaced people already in Gedaref, and more than 8,000 displaced people are reportedly sheltering in warehouses in Gendawuha, in Ethiopia. How are refugees protected when fighting reaches the area that hosts them, and what do UNHCR's reports say about relocating them?",
         "What has worked on the Thai–Myanmar border to shelter people who flee fighting across a border and help them return safely, and could it help on the Sudan–Ethiopia border?"
       ]
     },
@@ -90,7 +90,7 @@ window.CPM_DESK_QUESTIONS = {
     "drc-south-kivu": {
       dept: "gov", focus: "peace", contested: true,
       questions: [
-        "OCHA says more than 323,000 people fled in Kalehe and Kabare territories and no aid had reached them by 11 November. What blocks humanitarian access on the roads around Bunyakiri and Hombo, and who negotiates it?",
+        "The government and the FRN alliance agreed in Doha on 31 December to a month-long humanitarian pause on all active fronts in eastern DR Congo, except Ituri, to facilitate humanitarian access and the free movement of people and goods. How is a pause of this kind monitored, who verifies violations, and what do OCHA's and the ICRC's reports say about aid reaching North and South Kivu while it lasts?",
         "At least 6,000 Congolese refugees had crossed into Burundi through the Gatumba border post by 2 December, local officials told AP, and refugees said they had not yet received assistance. How are people crossing there received, and what screening and assistance do they find on each side of the border?",
         "What can the AU, the EAC and other mediators do when fighting resumes after a peace deal has been signed, and what has helped ceasefires hold elsewhere, in the Great Lakes or Southeast Asia?"
       ]
